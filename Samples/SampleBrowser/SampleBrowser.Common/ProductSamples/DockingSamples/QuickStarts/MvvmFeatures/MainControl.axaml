@@ -93,7 +93,7 @@
 			</actipro:Workspace>
 
 			<actipro:ToolWindowContainer>
-				<actipro:ToolWindow Title="Documents List" Icon="/Images/Icons/DocumentOutline16.png" ContainerDockedSize="200, 200">
+				<actipro:ToolWindow Title="Documents List" Icon="{StaticResource IconDocumentOutline16}" ContainerDockedSize="200, 200">
 					<DataGrid ItemsSource="{Binding #dockSite.DocumentItemsSource}" BorderThickness="0" SelectedIndex="0">
 						<DataGrid.Columns>
 							<DataGridTextColumn x:DataType="viewmodels:DocumentItemViewModel" Header="Title" Binding="{Binding Title}" />
@@ -421,7 +421,7 @@ public class ImageDocumentItemViewModel : DocumentItemViewModel {
 
 	public ImageDocumentItemViewModel() {
 		Description = "Image document";
-		Icon = ImageLoader.GetIcon("Picture16.png");
+		Icon = ImageLoader.GetIcon("IconPicture16");
 	}
 
 	// --------------------------------------------------------------------------------------------------
@@ -471,7 +471,7 @@ public class TextDocumentItemViewModel : DocumentItemViewModel {
 
 	public TextDocumentItemViewModel() {
 		Description = "Text document";
-		Icon = ImageLoader.GetIcon("TextDocument16.png");
+		Icon = ImageLoader.GetIcon("IconTextDocument16");
 	}
 
 	// --------------------------------------------------------------------------------------------------
@@ -568,7 +568,7 @@ public class TextDocumentItemViewModel : DocumentItemViewModel {
 		<actipro:Workspace>
 			<actipro:TabbedMdiHost>
 				<actipro:TabbedMdiContainer>
-					<actipro:DocumentWindow Title="Tools List" Icon="/Images/Icons/DocumentOutline16.png">
+					<actipro:DocumentWindow Title="Tools List" Icon="{StaticResource IconDocumentOutline16}">
 						<DataGrid ItemsSource="{Binding #dockSite.ToolItemsSource}" BorderThickness="0" SelectedIndex="0">
 							<DataGrid.Columns>
 								<DataGridTextColumn x:DataType="viewmodels:ToolItemViewModel" Header="Title" Binding="{Binding Title}" />

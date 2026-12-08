@@ -88,7 +88,7 @@
 
 							<actipro:ToolWindow x:Name="documentOutlineToolWindow" Title="Document Outline"
 								Description="Displays the primary document's document outline"
-								Icon="/Images/Icons/ClassView16.png">
+								Icon="{StaticResource IconClassView16}">
 
 								<TextBox x:Name="documentOutlineTextBox"
 										 Grid.Row="1"
@@ -116,7 +116,7 @@
 					<actipro:ToolWindow x:Name="outputToolWindow" Title="Output"
 						ContainerDockedSize="300, 200"
 						Description="Displays docking-related events"
-						Icon="/Images/Icons/Output16.png">
+						Icon="{StaticResource IconOutput16}">
 						<ListBox x:Name="eventsListBox" BorderThickness="0" />
 					</actipro:ToolWindow>
 					
@@ -126,7 +126,7 @@
 					<actipro:ToolWindow x:Name="toolWindowsToolWindow" Title="Tool Windows"
 						ContainerDockedSize="300, 200"
 						Description="Allows for modification of all registered tool windows"
-						Icon="/Images/Icons/Properties16.png">
+						Icon="{StaticResource IconProperties16}">
 
 						<Grid RowDefinitions="Auto,*">
 

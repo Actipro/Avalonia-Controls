@@ -132,7 +132,7 @@ public partial class SampleRootControl : UserControl {
 			KeyTipText = "C",
 			Label = $"Custom Action (Created @ {DateTime.Now.ToLongTimeString()})",
 			ScreenTipHeader = "Custom Action",
-			SmallIcon = ImageLoader.GetIcon("QuickStartGreen16.png"),
+			SmallIcon = ImageLoader.GetIcon("IconQuickStartGreen16"),
 		};
 
 		// Block the built-in context menu (with commands like "Add to Quick Access Toolbar") from

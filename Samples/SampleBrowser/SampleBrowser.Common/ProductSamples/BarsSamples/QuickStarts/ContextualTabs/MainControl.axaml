@@ -46,28 +46,28 @@
 							<actipro:BarToggleButton Key="TogglePictureTools"
 								Label="Picture Tools"
 								IsChecked="{Binding IsPictureToolsContextualTabGroupVisible}"
-								LargeIcon="/Images/Icons/Picture32.png"
-								SmallIcon="/Images/Icons/Picture16.png"
+								LargeIcon="{StaticResource IconPicture32}"
+								SmallIcon="{StaticResource IconPicture16}"
 								ToolBarItemVariantBehavior="All"
 								ToolTip.Tip="Click to toggle the visibility of the Picture Tools contextual tab group." />
 							<actipro:BarToggleButton Key="ToggleTableTools"
 								Label="Table Tools"
 								IsChecked="{Binding IsTableToolsContextualTabGroupVisible}"
-								LargeIcon="/Images/Icons/Table32.png"
-								SmallIcon="/Images/Icons/Table16.png"
+								LargeIcon="{StaticResource IconTable32}"
+								SmallIcon="{StaticResource IconTable16}"
 								ToolBarItemVariantBehavior="All"
 								ToolTip.Tip="Click to toggle the visibility of the Table Tools contextual tab group." />
 						</actipro:RibbonGroup>
 					</actipro:RibbonTabItem>
 					<actipro:RibbonTabItem Key="Home">
 						<actipro:RibbonGroup Key="Placeholder">
-							<actipro:BarButton Key="Placeholder" Label="Non-Contextual Tab for Demo" LargeIcon="/Images/Icons/QuickStart32.png" SmallIcon="/Images/Icons/QuickStart16.png" ToolBarItemVariantBehavior="All" />
+							<actipro:BarButton Key="Placeholder" Label="Non-Contextual Tab for Demo" LargeIcon="{StaticResource IconQuickStart32}" SmallIcon="{StaticResource IconQuickStart16}" ToolBarItemVariantBehavior="All" />
 						</actipro:RibbonGroup>
 					</actipro:RibbonTabItem>
 
 					<!-- Picture Tools Contextual Tabs -->
 					<actipro:RibbonTabItem Key="PictureFormat" ContextualTabGroupKey="{x:Static local:ContextualTabGroupKeys.PictureTools}">
-						<actipro:RibbonGroup Key="ImageSize" LargeIcon="/Images/Icons/Height32.png" SmallIcon="/Images/Icons/Height16.png" >
+						<actipro:RibbonGroup Key="ImageSize" LargeIcon="{StaticResource IconHeight32}" SmallIcon="{StaticResource IconHeight16}" >
 							<actipro:RibbonControlGroup ItemVariantBehavior="NeverLarge" >
 								<actipro:BarTextBox Key="PictureHeight" Label="Height" RequestedWidth="75" Text='3.5"' />
 								<actipro:BarTextBox Key="PictureWidth" Label="Width" RequestedWidth="75" Text='5.0"' />
@@ -77,7 +77,7 @@
 
 					<!-- Table Tools Contextual Tabs -->
 					<actipro:RibbonTabItem Key="TableDesign" ContextualTabGroupKey="{x:Static local:ContextualTabGroupKeys.TableTools}">
-						<actipro:RibbonGroup Key="TableStyleOptions" LargeIcon="/Images/Icons/Table32.png" SmallIcon="/Images/Icons/Table16.png">
+						<actipro:RibbonGroup Key="TableStyleOptions" LargeIcon="{StaticResource IconTable32}" SmallIcon="{StaticResource IconTable16}">
 							<actipro:RibbonControlGroup ItemVariantBehavior="NeverLarge">
 								<actipro:BarCheckBox Key="HeaderRow" />
 								<actipro:BarCheckBox Key="TotalRow" />
@@ -89,17 +89,17 @@
 						</actipro:RibbonGroup>
 					</actipro:RibbonTabItem>
 					<actipro:RibbonTabItem Key="Layout" ContextualTabGroupKey="{x:Static local:ContextualTabGroupKeys.TableTools}">
-						<actipro:RibbonGroup Key="CellSize" LargeIcon="/Images/Icons/Height32.png" SmallIcon="/Images/Icons/Height16.png" >
+						<actipro:RibbonGroup Key="CellSize" LargeIcon="{StaticResource IconHeight32}" SmallIcon="{StaticResource IconHeight16}" >
 							<actipro:RibbonControlGroup ItemVariantBehavior="NeverLarge">
 								<actipro:BarTextBox Key="TableCellHeight" Label="Height" RequestedWidth="75" Text='0.20"' />
 								<actipro:BarTextBox Key="TableCellWidth" Label="Width" RequestedWidth="75" Text='2.15"' />
 							</actipro:RibbonControlGroup>
 						</actipro:RibbonGroup>
-						<actipro:RibbonGroup Key="Alignment" LargeIcon="/Images/Icons/AlignTextCenter32.png" SmallIcon="/Images/Icons/AlignTextCenter16.png">
+						<actipro:RibbonGroup Key="Alignment" LargeIcon="{StaticResource IconAlignTextCenter32}" SmallIcon="{StaticResource IconAlignTextCenter16}">
 							<actipro:RibbonControlGroup ItemVariantBehavior="NeverLarge">
-								<actipro:BarToggleButton Key="Left" SmallIcon="/Images/Icons/AlignTextLeft16.png" />
-								<actipro:BarToggleButton Key="Center" SmallIcon="/Images/Icons/AlignTextCenter16.png" />
-								<actipro:BarToggleButton Key="Right" SmallIcon="/Images/Icons/AlignTextRight16.png" />
+								<actipro:BarToggleButton Key="Left" SmallIcon="{StaticResource IconAlignTextLeft16}" />
+								<actipro:BarToggleButton Key="Center" SmallIcon="{StaticResource IconAlignTextCenter16}" />
+								<actipro:BarToggleButton Key="Right" SmallIcon="{StaticResource IconAlignTextRight16}" />
 							</actipro:RibbonControlGroup>
 						</actipro:RibbonGroup>
 					</actipro:RibbonTabItem>

@@ -51,19 +51,19 @@ public class SampleBarManager {
 	/// Creates an <see cref="IImage"/> based on the given options.
 	/// </summary>
 	/// <param name="options">The options which define the image to be created.</param>
-	/// <param name="smallFileName">The name of the resource file that represents the small image (e.g., 16x16).</param>
-	/// <param name="largeFileName">The name of the resource file that represents the large image (e.g., 32x32).</param>
+	/// <param name="smallResourceKey">The resource key for the small image (e.g., 16x16).</param>
+	/// <param name="largeResourceKey">The resource key for the large image (e.g., 32x32).</param>
 	/// <seealso cref="RegisterImages"/>
-	private static IImage? CreateBitmapImage(BarImageOptions options, string? smallFileName, string? largeFileName) {
-		// Determine the name of the resource file that is appropriate for the requested image size
-		var fileNameResolved = options.Size switch {
-			BarImageSize.Small => smallFileName,
+	private static IImage? CreateIconImage(BarImageOptions options, string? smallResourceKey, string? largeResourceKey) {
+		// Select the resource key for the requested image size
+		var resourceKeyResolved = options.Size switch {
+			BarImageSize.Small => smallResourceKey,
 			BarImageSize.Medium => null,   // Medium images not supported by this sample
-			BarImageSize.Large => largeFileName,
+			BarImageSize.Large => largeResourceKey,
 			_ => null
 		};
-		if (!string.IsNullOrEmpty(fileNameResolved))
-			return ImageLoader.GetIcon(fileNameResolved);
+		if (!string.IsNullOrEmpty(resourceKeyResolved))
+			return ImageLoader.GetIcon(resourceKeyResolved);
 
 		return null;
 	}
@@ -105,7 +105,7 @@ public class SampleBarManager {
 	/// Registers images with <see cref="ImageProvider"/>.
 	/// </summary>
 	private void RegisterImages() {
-		ImageProvider.Register(SampleBarControlKeys.Help, options => CreateBitmapImage(options, "Help16.png", "Help32.png"));
+		ImageProvider.Register(SampleBarControlKeys.Help, options => CreateIconImage(options, "IconHelp16", "IconHelp32"));
 	}
 
 	// --------------------------------------------------------------------------------------------------

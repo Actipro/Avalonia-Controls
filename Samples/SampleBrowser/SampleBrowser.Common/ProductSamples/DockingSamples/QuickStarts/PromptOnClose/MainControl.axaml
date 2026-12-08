@@ -37,13 +37,13 @@
 						<actipro:Workspace>
 							<actipro:TabbedMdiHost>
 								<actipro:TabbedMdiContainer>
-									<actipro:DocumentWindow Title="Document1.txt" Description="Text document" FileName="Document1.txt" Icon="/Images/Icons/TextDocument16.png">
+									<actipro:DocumentWindow Title="Document1.txt" Description="Text document" FileName="Document1.txt" Icon="{StaticResource IconTextDocument16}">
 										<TextBox BorderThickness="0" Text="The first document." TextWrapping="Wrap" />
 									</actipro:DocumentWindow>
-									<actipro:DocumentWindow Title="Document2.txt" Description="Text document" FileName="Document2.txt" Icon="/Images/Icons/TextDocument16.png">
+									<actipro:DocumentWindow Title="Document2.txt" Description="Text document" FileName="Document2.txt" Icon="{StaticResource IconTextDocument16}">
 										<TextBox BorderThickness="0" Text="The second document." TextWrapping="Wrap" />
 									</actipro:DocumentWindow>
-									<actipro:DocumentWindow Title="Document3.txt" Description="Text document" FileName="Document3.txt" Icon="/Images/Icons/TextDocument16.png">
+									<actipro:DocumentWindow Title="Document3.txt" Description="Text document" FileName="Document3.txt" Icon="{StaticResource IconTextDocument16}">
 										<TextBox BorderThickness="0" Text="The third document." TextWrapping="Wrap" />
 									</actipro:DocumentWindow>
 								</actipro:TabbedMdiContainer>
@@ -51,7 +51,7 @@
 						</actipro:Workspace>
 
 						<actipro:ToolWindowContainer>
-							<actipro:ToolWindow Title="Tool Window" Icon="/Images/Icons/Properties16.png">
+							<actipro:ToolWindow Title="Tool Window" Icon="{StaticResource IconProperties16}">
 								<TextBox BorderThickness="0" Text="This is a tool window." TextWrapping="Wrap" />
 							</actipro:ToolWindow>
 						</actipro:ToolWindowContainer>

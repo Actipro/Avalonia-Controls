@@ -47,19 +47,19 @@ public class SampleBarManager {
 	/// Creates an <see cref="IImage"/> based on the given options.
 	/// </summary>
 	/// <param name="options">The options which define the image to be created.</param>
-	/// <param name="smallFileName">The name of the resource file that represents the small image (e.g., 16x16).</param>
-	/// <param name="largeFileName">The name of the resource file that represents the large image (e.g., 32x32).</param>
+	/// <param name="smallResourceKey">The resource key for the small image (e.g., 16x16).</param>
+	/// <param name="largeResourceKey">The resource key for the large image (e.g., 32x32).</param>
 	/// <seealso cref="RegisterImages"/>
-	private static IImage? CreateBitmapImage(BarImageOptions options, string? smallFileName, string? largeFileName) {
-		// Determine the name of the resource file that is appropriate for the requested image size
-		var fileNameResolved = options.Size switch {
-			BarImageSize.Small => smallFileName,
+	private static IImage? CreateIconImage(BarImageOptions options, string? smallResourceKey, string? largeResourceKey) {
+		// Select the resource key for the requested image size
+		var resourceKeyResolved = options.Size switch {
+			BarImageSize.Small => smallResourceKey,
 			BarImageSize.Medium => null,   // Medium images not supported by this sample
-			BarImageSize.Large => largeFileName,
+			BarImageSize.Large => largeResourceKey,
 			_ => null
 		};
-		if (!string.IsNullOrEmpty(fileNameResolved))
-			return ImageLoader.GetIcon(fileNameResolved);
+		if (!string.IsNullOrEmpty(resourceKeyResolved))
+			return ImageLoader.GetIcon(resourceKeyResolved);
 
 		return null;
 	}
@@ -133,19 +133,19 @@ public class SampleBarManager {
 	/// Registers images with <see cref="ImageProvider"/>.
 	/// </summary>
 	private void RegisterImages() {
-		/*(New)*/ ImageProvider.Register(SampleBarControlKeys.BackstageTabHome, options => CreateBitmapImage(options, "HomeMono16.png", largeFileName: null));
-		/*(New)*/ ImageProvider.Register(SampleBarControlKeys.BackstageTabNew, options => CreateBitmapImage(options, "New16.png", largeFileName: null));
-		ImageProvider.Register(SampleBarControlKeys.Copy, options => CreateBitmapImage(options, "Copy16.png", largeFileName: null));
-		ImageProvider.Register(SampleBarControlKeys.Cut, options => CreateBitmapImage(options, "Cut16.png", largeFileName: null));
-		ImageProvider.Register(SampleBarControlKeys.GroupClipboard, options => CreateBitmapImage(options, "Paste16.png", largeFileName: null));
-		ImageProvider.Register(SampleBarControlKeys.GroupUndo, options => CreateBitmapImage(options, "Undo16.png", largeFileName: null));
-		ImageProvider.Register(SampleBarControlKeys.Help, options => CreateBitmapImage(options, "Help16.png", "Help32.png"));
-		ImageProvider.Register(SampleBarControlKeys.Paste, options => CreateBitmapImage(options, "Paste16.png", "Paste32.png"));
-		ImageProvider.Register(SampleBarControlKeys.PasteMenu, options => CreateBitmapImage(options, "Paste16.png", "Paste32.png"));
-		ImageProvider.Register(SampleBarControlKeys.PasteSpecial, options => CreateBitmapImage(options, "PasteSpecial16.png", largeFileName: null));
-		ImageProvider.Register(SampleBarControlKeys.Redo, options => CreateBitmapImage(options, "Redo16.png", largeFileName: null));
-		ImageProvider.Register(SampleBarControlKeys.SelectAll, options => CreateBitmapImage(options, "SelectAll16.png", largeFileName: null));
-		ImageProvider.Register(SampleBarControlKeys.Undo, options => CreateBitmapImage(options, "Undo16.png", largeFileName: null));
+		/*(New)*/ ImageProvider.Register(SampleBarControlKeys.BackstageTabHome, options => CreateIconImage(options, "IconHomeMono16", largeResourceKey: null));
+		/*(New)*/ ImageProvider.Register(SampleBarControlKeys.BackstageTabNew, options => CreateIconImage(options, "IconNew16", largeResourceKey: null));
+		ImageProvider.Register(SampleBarControlKeys.Copy, options => CreateIconImage(options, "IconCopy16", largeResourceKey: null));
+		ImageProvider.Register(SampleBarControlKeys.Cut, options => CreateIconImage(options, "IconCut16", largeResourceKey: null));
+		ImageProvider.Register(SampleBarControlKeys.GroupClipboard, options => CreateIconImage(options, "IconPaste16", largeResourceKey: null));
+		ImageProvider.Register(SampleBarControlKeys.GroupUndo, options => CreateIconImage(options, "IconUndo16", largeResourceKey: null));
+		ImageProvider.Register(SampleBarControlKeys.Help, options => CreateIconImage(options, "IconHelp16", "IconHelp32"));
+		ImageProvider.Register(SampleBarControlKeys.Paste, options => CreateIconImage(options, "IconPaste16", "IconPaste32"));
+		ImageProvider.Register(SampleBarControlKeys.PasteMenu, options => CreateIconImage(options, "IconPaste16", "IconPaste32"));
+		ImageProvider.Register(SampleBarControlKeys.PasteSpecial, options => CreateIconImage(options, "IconPasteSpecial16", largeResourceKey: null));
+		ImageProvider.Register(SampleBarControlKeys.Redo, options => CreateIconImage(options, "IconRedo16", largeResourceKey: null));
+		ImageProvider.Register(SampleBarControlKeys.SelectAll, options => CreateIconImage(options, "IconSelectAll16", largeResourceKey: null));
+		ImageProvider.Register(SampleBarControlKeys.Undo, options => CreateIconImage(options, "IconUndo16", largeResourceKey: null));
 	}
 
 	// --------------------------------------------------------------------------------------------------

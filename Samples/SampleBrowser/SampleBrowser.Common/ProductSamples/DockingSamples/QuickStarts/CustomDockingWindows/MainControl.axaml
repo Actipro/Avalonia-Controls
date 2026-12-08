@@ -83,7 +83,7 @@ xmlns:local="using:ActiproSoftware.ProductSamples.DockingSamples.QuickStarts.Cus
 	x:Class="ActiproSoftware.ProductSamples.DockingSamples.QuickStarts.CustomDockingWindows.CustomToolWindow"
 	xmlns:actipro="http://schemas.actiprosoftware.com/avaloniaui"
 	...
-	Icon="/Images/Icons/Properties16.png"
+	Icon="{StaticResource IconProperties16}"
 	>
 
 	<TextBox BorderThickness="0" TextWrapping="Wrap">
@@ -121,7 +121,7 @@ namespace ActiproSoftware.ProductSamples.DockingSamples.QuickStarts.CustomDockin
 	x:Class="ActiproSoftware.ProductSamples.DockingSamples.QuickStarts.CustomDockingWindows.CustomDocumentWindow"
 	xmlns:actipro="http://schemas.actiprosoftware.com/avaloniaui"
 	...
-	Icon="/Images/Icons/TextDocument16.png"
+	Icon="{StaticResource IconTextDocument16}"
 	>
 
 	<TextBox BorderThickness="0" TextWrapping="Wrap">

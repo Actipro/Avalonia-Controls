@@ -334,15 +334,15 @@ public partial class MainControl : UserControl {
 		switch (extension.ToLowerInvariant()) {
 			case ".txt":
 				description = "A text file";
-				icon = ImageLoader.GetIcon("TextDocument16.png");
+				icon = ImageLoader.GetIcon("IconTextDocument16");
 				break;
 			case ".rtf":
 				description = "A rich text file";
-				icon = ImageLoader.GetIcon("RichTextDocument16.png");
+				icon = ImageLoader.GetIcon("IconRichTextDocument16");
 				break;
 			default:
 				description = $"A {extension.ToUpperInvariant()} file";
-				icon = ImageLoader.GetIcon("BlankPage16.png");
+				icon = ImageLoader.GetIcon("IconBlankPage16");
 				break;
 		}
 

@@ -33,13 +33,13 @@ public partial class MainControl : UserControl {
 	private RibbonViewModel CreateBasicUsageRibbonViewModel() {
 
 		var openControlViewModel = new BarButtonViewModel("Open", "Open Document") {
-			LargeIcon = ImageLoader.GetIcon("Open32.png"),
-			SmallIcon = ImageLoader.GetIcon("Open16.png"),
+			LargeIcon = ImageLoader.GetIcon("IconOpen32"),
+			SmallIcon = ImageLoader.GetIcon("IconOpen16"),
 			ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 		};
 		var saveControlViewModel = new BarButtonViewModel("Save", "Save Document") {
-			LargeIcon = ImageLoader.GetIcon("Save32.png"),
-			SmallIcon = ImageLoader.GetIcon("Save16.png"),
+			LargeIcon = ImageLoader.GetIcon("IconSave32"),
+			SmallIcon = ImageLoader.GetIcon("IconSave16"),
 			ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 		};
 
@@ -80,15 +80,15 @@ public partial class MainControl : UserControl {
 	private static RibbonViewModel CreateCommonItemsRibbonViewModel() {
 
 		var cutControlViewModel = new BarButtonViewModel("Cut") {
-			SmallIcon = ImageLoader.GetIcon("Cut16.png"),
+			SmallIcon = ImageLoader.GetIcon("IconCut16"),
 			ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 		};
 		var copyControlViewModel = new BarButtonViewModel("Copy") {
-			SmallIcon = ImageLoader.GetIcon("Copy16.png"),
+			SmallIcon = ImageLoader.GetIcon("IconCopy16"),
 			ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 		};
 		var pasteControlViewModel = new BarButtonViewModel("Paste") {
-			SmallIcon = ImageLoader.GetIcon("Paste16.png"),
+			SmallIcon = ImageLoader.GetIcon("IconPaste16"),
 			ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 		};
 
@@ -115,13 +115,13 @@ public partial class MainControl : UserControl {
 						new RibbonGroupViewModel("Documents") {
 							Items = {
 								new BarButtonViewModel("Open", "Open Document") {
-									LargeIcon = ImageLoader.GetIcon("Open32.png"),
-									SmallIcon = ImageLoader.GetIcon("Open16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconOpen32"),
+									SmallIcon = ImageLoader.GetIcon("IconOpen16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 								},
 								new BarButtonViewModel("Save", "Save Document") {
-									LargeIcon = ImageLoader.GetIcon("Save32.png"),
-									SmallIcon = ImageLoader.GetIcon("Save16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconSave32"),
+									SmallIcon = ImageLoader.GetIcon("IconSave16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 								},
 							},
@@ -145,27 +145,27 @@ public partial class MainControl : UserControl {
 
 			QuickAccessToolBar = new RibbonQuickAccessToolBarViewModel() {
 				Items = {
-					new BarButtonViewModel("Save") { SmallIcon = ImageLoader.GetIcon("Save16.png") },
-					new BarButtonViewModel("Open") { SmallIcon = ImageLoader.GetIcon("Open16.png") },
-					new BarButtonViewModel("Cut") { SmallIcon = ImageLoader.GetIcon("Cut16.png") },
-					new BarButtonViewModel("Copy") { SmallIcon = ImageLoader.GetIcon("Copy16.png") },
-					new BarButtonViewModel("Paste") { SmallIcon = ImageLoader.GetIcon("Paste16.png") },
-					new BarButtonViewModel("Delete") { SmallIcon = ImageLoader.GetIcon("Delete16.png") },
-					new BarButtonViewModel("Bold") { SmallIcon = ImageLoader.GetIcon("Bold16.png") },
-					new BarButtonViewModel("Italic") { SmallIcon = ImageLoader.GetIcon("Italic16.png") },
-					new BarButtonViewModel("Underline") { SmallIcon = ImageLoader.GetIcon("Underline16.png") },
-					new BarButtonViewModel("AlignTextLeft") { SmallIcon = ImageLoader.GetIcon("AlignTextLeft16.png") },
-					new BarButtonViewModel("AlignTextCenter") { SmallIcon = ImageLoader.GetIcon("AlignTextCenter16.png") },
-					new BarButtonViewModel("AlignTextRight") { SmallIcon = ImageLoader.GetIcon("AlignTextRight16.png") },
-					new BarButtonViewModel("AlignTextJustify") { SmallIcon = ImageLoader.GetIcon("AlignTextJustify16.png") },
-					new BarButtonViewModel("Chart") { SmallIcon = ImageLoader.GetIcon("Chart16.png") },
-					new BarButtonViewModel("Bookmark") { SmallIcon = ImageLoader.GetIcon("Bookmark16.png") },
-					new BarButtonViewModel("CoverPage") { SmallIcon = ImageLoader.GetIcon("CoverPage16.png") },
-					new BarButtonViewModel("CrossReference") { SmallIcon = ImageLoader.GetIcon("CrossReference16.png") },
-					new BarButtonViewModel("DecreaseIndent") { SmallIcon = ImageLoader.GetIcon("DecreaseIndent16.png") },
-					new BarButtonViewModel("IncreaseIndent") { SmallIcon = ImageLoader.GetIcon("IncreaseIndent16.png") },
-					new BarButtonViewModel("Footer") { SmallIcon = ImageLoader.GetIcon("Footer16.png") },
-					new BarButtonViewModel("Header") { SmallIcon = ImageLoader.GetIcon("Header16.png") },
+					new BarButtonViewModel("Save") { SmallIcon = ImageLoader.GetIcon("IconSave16") },
+					new BarButtonViewModel("Open") { SmallIcon = ImageLoader.GetIcon("IconOpen16") },
+					new BarButtonViewModel("Cut") { SmallIcon = ImageLoader.GetIcon("IconCut16") },
+					new BarButtonViewModel("Copy") { SmallIcon = ImageLoader.GetIcon("IconCopy16") },
+					new BarButtonViewModel("Paste") { SmallIcon = ImageLoader.GetIcon("IconPaste16") },
+					new BarButtonViewModel("Delete") { SmallIcon = ImageLoader.GetIcon("IconDelete16") },
+					new BarButtonViewModel("Bold") { SmallIcon = ImageLoader.GetIcon("IconBold16") },
+					new BarButtonViewModel("Italic") { SmallIcon = ImageLoader.GetIcon("IconItalic16") },
+					new BarButtonViewModel("Underline") { SmallIcon = ImageLoader.GetIcon("IconUnderline16") },
+					new BarButtonViewModel("AlignTextLeft") { SmallIcon = ImageLoader.GetIcon("IconAlignTextLeft16") },
+					new BarButtonViewModel("AlignTextCenter") { SmallIcon = ImageLoader.GetIcon("IconAlignTextCenter16") },
+					new BarButtonViewModel("AlignTextRight") { SmallIcon = ImageLoader.GetIcon("IconAlignTextRight16") },
+					new BarButtonViewModel("AlignTextJustify") { SmallIcon = ImageLoader.GetIcon("IconAlignTextJustify16") },
+					new BarButtonViewModel("Chart") { SmallIcon = ImageLoader.GetIcon("IconChart16") },
+					new BarButtonViewModel("Bookmark") { SmallIcon = ImageLoader.GetIcon("IconBookmark16") },
+					new BarButtonViewModel("CoverPage") { SmallIcon = ImageLoader.GetIcon("IconCoverPage16") },
+					new BarButtonViewModel("CrossReference") { SmallIcon = ImageLoader.GetIcon("IconCrossReference16") },
+					new BarButtonViewModel("DecreaseIndent") { SmallIcon = ImageLoader.GetIcon("IconDecreaseIndent16") },
+					new BarButtonViewModel("IncreaseIndent") { SmallIcon = ImageLoader.GetIcon("IconIncreaseIndent16") },
+					new BarButtonViewModel("Footer") { SmallIcon = ImageLoader.GetIcon("IconFooter16") },
+					new BarButtonViewModel("Header") { SmallIcon = ImageLoader.GetIcon("IconHeader16") },
 				},
 			},
 
@@ -176,13 +176,13 @@ public partial class MainControl : UserControl {
 						new RibbonGroupViewModel("Documents") {
 							Items = {
 								new BarButtonViewModel("Open", "Open Document") {
-									LargeIcon = ImageLoader.GetIcon("Open32.png"),
-									SmallIcon = ImageLoader.GetIcon("Open16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconOpen32"),
+									SmallIcon = ImageLoader.GetIcon("IconOpen16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 								},
 								new BarButtonViewModel("Save", "Save Document") {
-									LargeIcon = ImageLoader.GetIcon("Save32.png"),
-									SmallIcon = ImageLoader.GetIcon("Save16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconSave32"),
+									SmallIcon = ImageLoader.GetIcon("IconSave16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 								},
 							},

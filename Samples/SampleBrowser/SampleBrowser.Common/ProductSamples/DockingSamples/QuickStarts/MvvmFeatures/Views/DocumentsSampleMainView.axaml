@@ -63,7 +63,7 @@
 				</actipro:Workspace>
 
 				<actipro:ToolWindowContainer>
-					<actipro:ToolWindow Title="Documents List" Icon="/Images/Icons/DocumentOutline16.png" ContainerDockedSize="200, 200">
+					<actipro:ToolWindow Title="Documents List" Icon="{StaticResource IconDocumentOutline16}" ContainerDockedSize="200, 200">
 						<DataGrid
 							BorderThickness="0"
 							SelectedIndex="0"

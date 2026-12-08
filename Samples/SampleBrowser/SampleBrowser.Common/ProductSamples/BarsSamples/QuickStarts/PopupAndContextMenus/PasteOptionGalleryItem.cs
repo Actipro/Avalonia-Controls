@@ -35,9 +35,9 @@ public class PasteOptionGalleryItem : BarGalleryItemViewModel<PasteSpecialKind> 
 	public static ICollectionView CreateDefaultCollectionView() {
 		// NOTE: An ICollectionView is necessary to support the display of categories
 		return BarGalleryViewModel.CreateCollectionView(new PasteOptionGalleryItem[] {
-			new(PasteSpecialKind.MergeFormatting) { Label = "Merge Formatting", KeyTipText = "M", Image = ImageLoader.GetIcon("PasteGalleryMerge24.png") },
-			new(PasteSpecialKind.TextOnly) { Label = "Keep Text Only", KeyTipText = "T", Image = ImageLoader.GetIcon("PasteGalleryTextOnly24.png") },
-			new(PasteSpecialKind.Picture) { Label = "Picture", KeyTipText = "U", Image = ImageLoader.GetIcon("PasteGalleryPicture24.png") },
+			new(PasteSpecialKind.MergeFormatting) { Label = "Merge Formatting", KeyTipText = "M", Image = ImageLoader.GetIcon("IconPasteGalleryMerge24") },
+			new(PasteSpecialKind.TextOnly) { Label = "Keep Text Only", KeyTipText = "T", Image = ImageLoader.GetIcon("IconPasteGalleryTextOnly24") },
+			new(PasteSpecialKind.Picture) { Label = "Picture", KeyTipText = "U", Image = ImageLoader.GetIcon("IconPasteGalleryPicture24") },
 		}, categorize: true);
 	}
 

@@ -61,7 +61,7 @@
 					<actipro:BarButton Grid.Row="1" Margin="0,0,15,0"
 						Label="Protect Document" KeyTipText="P"
 						Command="{Binding NotImplementedCommand}"
-						LargeIcon="/Images/Icons/ProtectDocument32.png"
+						LargeIcon="{StaticResource IconProtectDocument32}"
 						Theme="{actipro:ControlTheme RibbonBackstageBarButtonOutline}" />
 					
 					<StackPanel Grid.Row="1" Grid.Column="1">
@@ -72,7 +72,7 @@
 					<actipro:BarButton Grid.Row="3" Margin="0,0,15,0"
 						Label="Check for Issues" KeyTipText="I"
 						Command="{Binding NotImplementedCommand}"
-						LargeIcon="/Images/Icons/CheckIssues32.png"
+						LargeIcon="{StaticResource IconCheckIssues32}"
 						Theme="{actipro:ControlTheme RibbonBackstageBarButtonOutline}" />
 					<StackPanel Grid.Row="3" Grid.Column="1">
 						<TextBlock Theme="{StaticResource BackstageSubHeadingTextBlockTheme}" Text="Prepare for Sharing" />
@@ -82,13 +82,13 @@
 
 					<actipro:BarPopupButton Grid.Row="5" Margin="0,0,15,0"
 						Label="Manage Document" KeyTipText="M"
-						LargeIcon="/Images/Icons/ManageVersions32.png"
+						LargeIcon="{StaticResource IconManageVersions32}"
 						Theme="{actipro:ControlTheme RibbonBackstageBarPopupButtonOutline}"
 						>
-						<actipro:BarMenuItem UseLargeSize="True" LargeIcon="/Images/Icons/RecoverUnsavedDocuments32.png" Label="Recover Unsaved Documents"
+						<actipro:BarMenuItem UseLargeSize="True" LargeIcon="{StaticResource IconRecoverUnsavedDocuments32}" Label="Recover Unsaved Documents"
 											 Description="Browse recent copies of unsaved files." KeyTipText="B" 
 											 Command="{Binding NotImplementedCommand}" />
-						<actipro:BarMenuItem UseLargeSize="True" LargeIcon="/Images/Icons/DeleteUnsavedDocuments32.png" Label="Delete All Unsaved Documents"
+						<actipro:BarMenuItem UseLargeSize="True" LargeIcon="{StaticResource IconDeleteUnsavedDocuments32}" Label="Delete All Unsaved Documents"
 											 Description="Delete all recent copies of unsaved files." KeyTipText="D" 
 											 Command="{Binding NotImplementedCommand}" />
 					</actipro:BarPopupButton>
@@ -136,7 +136,7 @@
 					<actipro:BarButton Grid.Row="1" Margin="0,0,15,0"
 						Label="Blank Document" KeyTipText="B"
 						Command="{Binding NewBlankDocumentCommand}"
-						LargeIcon="/Images/Icons/BlankPage32.png"
+						LargeIcon="{StaticResource IconBlankPage32}"
 					Theme="{actipro:ControlTheme RibbonBackstageBarButtonOutline}" />
 					<StackPanel Grid.Row="1" Grid.Column="1">
 						<TextBlock Theme="{StaticResource BackstageSubHeadingTextBlockTheme}" Text="No Content" />
@@ -146,7 +146,7 @@
 					<actipro:BarButton Grid.Row="3" Margin="0,0,15,0"
 						Label="Default Document" KeyTipText="I"
 						Command="{Binding NewDefaultDocumentCommand}"
-						LargeIcon="/Images/Icons/RichTextDocument32.png"
+						LargeIcon="{StaticResource IconRichTextDocument32}"
 					Theme="{actipro:ControlTheme RibbonBackstageBarButtonOutline}" />
 					<StackPanel Grid.Row="3" Grid.Column="1">
 						<TextBlock Theme="{StaticResource BackstageSubHeadingTextBlockTheme}" Text="Default Content" />
@@ -169,7 +169,7 @@
 					Label="Browse..." KeyTipText="B"
 					Command="{Binding NotImplementedCommand}"
 					HorizontalAlignment="Right" VerticalAlignment="Top"
-					SmallIcon="/Images/Icons/Open16.png"
+					SmallIcon="{StaticResource IconOpen16}"
 					Theme="{actipro:ControlTheme RibbonBackstageBarButtonOutline}"
 					VariantSize="Medium"  />
 
@@ -188,7 +188,7 @@
 				<TextBlock Theme="{StaticResource BackstageHeadingTextBlockTheme}" Text="Export" />
 
 				<actipro:TaskTabControl Grid.Row="1">
-					<actipro:TaskTabItem LargeIcon="/Images/Icons/PdfDocument32.png" Label="Create PDF Document" KeyTipText="P">
+					<actipro:TaskTabItem LargeIcon="{StaticResource IconPdfDocument32}" Label="Create PDF Document" KeyTipText="P">
 						<ScrollViewer>
 							<Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto" ColumnDefinitions="Auto,*">
 
@@ -204,7 +204,7 @@
 								<actipro:BarButton Grid.Row="4" Grid.ColumnSpan="2"
 									Label="Create PDF" KeyTipText="A"
 									Command="{Binding NotImplementedCommand}"
-									LargeIcon="/Images/Icons/PdfDocument32.png"
+									LargeIcon="{StaticResource IconPdfDocument32}"
 									Margin="0,40,0,0"
 									HorizontalAlignment="Left"
 									Theme="{actipro:ControlTheme RibbonBackstageBarButtonOutline}" />
@@ -212,7 +212,7 @@
 							</Grid>
 						</ScrollViewer>
 					</actipro:TaskTabItem>
-					<actipro:TaskTabItem LargeIcon="/Images/Icons/HtmlDocument32.png" Label="Create HTML Document" KeyTipText="H">
+					<actipro:TaskTabItem LargeIcon="{StaticResource IconHtmlDocument32}" Label="Create HTML Document" KeyTipText="H">
 						<ScrollViewer>
 							<Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto" ColumnDefinitions="Auto,*">
 
@@ -228,7 +228,7 @@
 								<actipro:BarButton Grid.Row="4" Grid.ColumnSpan="2"
 									Label="Create HTML" KeyTipText="A"
 									Command="{Binding NotImplementedCommand}"
-									LargeIcon="/Images/Icons/HtmlDocument32.png"
+									LargeIcon="{StaticResource IconHtmlDocument32}"
 									Margin="0,40,0,0"
 									HorizontalAlignment="Left"
 									Theme="{actipro:ControlTheme RibbonBackstageBarButtonOutline}" />

@@ -8,7 +8,7 @@ PUBLIC BUILD PROPERTIES
 	<PropertyGroup>
 		<LangVersion>latest</LangVersion>
 		<PreReleaseTagWithDash></PreReleaseTagWithDash>
-		<Version>26.2.0$(PreReleaseTagWithDash)</Version>
+		<Version>26.2.1$(PreReleaseTagWithDash)</Version>
 		<Company>Actipro Software LLC</Company>
 		<Authors>Actipro Software LLC</Authors>
 		<Copyright>Copyright (c) 2021-2026 Actipro Software LLC</Copyright>

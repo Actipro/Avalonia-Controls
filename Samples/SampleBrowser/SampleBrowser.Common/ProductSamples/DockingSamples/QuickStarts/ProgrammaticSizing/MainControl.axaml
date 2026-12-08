@@ -32,18 +32,18 @@
 									<actipro:SplitContainer Orientation="Vertical">
 										<actipro:SplitContainer Orientation="Horizontal">
 											<actipro:TabbedMdiContainer>
-												<actipro:DocumentWindow Title="Upper-1" Icon="/Images/Icons/TextDocument16.png">
+												<actipro:DocumentWindow Title="Upper-1" Icon="{StaticResource IconTextDocument16}">
 													<TextBox TextWrapping="Wrap" BorderThickness="0" Text="A document window in the upper-left corner of the tabbed MDI area." />
 												</actipro:DocumentWindow>
 											</actipro:TabbedMdiContainer>
 											<actipro:TabbedMdiContainer>
-												<actipro:DocumentWindow Title="Upper-2" Icon="/Images/Icons/TextDocument16.png">
+												<actipro:DocumentWindow Title="Upper-2" Icon="{StaticResource IconTextDocument16}">
 													<TextBox TextWrapping="Wrap" BorderThickness="0" Text="A document window in the upper-right corner of the tabbed MDI area." />
 												</actipro:DocumentWindow>
 											</actipro:TabbedMdiContainer>
 										</actipro:SplitContainer>
 										<actipro:TabbedMdiContainer>
-											<actipro:DocumentWindow Title="Lower" Icon="/Images/Icons/TextDocument16.png">
+											<actipro:DocumentWindow Title="Lower" Icon="{StaticResource IconTextDocument16}">
 												<TextBox TextWrapping="Wrap" BorderThickness="0" Text="A document window in the lower part of the tabbed MDI area." />
 											</actipro:DocumentWindow>
 										</actipro:TabbedMdiContainer>
@@ -51,19 +51,19 @@
 								</actipro:TabbedMdiHost>
 							</actipro:Workspace>
 							<actipro:ToolWindowContainer>
-								<actipro:ToolWindow Title="DockedBottom" Icon="/Images/Icons/TextDocument16.png">
+								<actipro:ToolWindow Title="DockedBottom" Icon="{StaticResource IconTextDocument16}">
 									<TextBox TextWrapping="Wrap" BorderThickness="0" Text="A tool window docked below the tabbed MDI area." />
 								</actipro:ToolWindow>
 							</actipro:ToolWindowContainer>
 						</actipro:SplitContainer>
 						<actipro:SplitContainer Orientation="Vertical">
 							<actipro:ToolWindowContainer>
-								<actipro:ToolWindow Title="DockedRight-1" Icon="/Images/Icons/TextDocument16.png">
+								<actipro:ToolWindow Title="DockedRight-1" Icon="{StaticResource IconTextDocument16}">
 									<TextBox TextWrapping="Wrap" BorderThickness="0" Text="A tool window docked to the upper-right of the tabbed MDI area." />
 								</actipro:ToolWindow>
 							</actipro:ToolWindowContainer>
 							<actipro:ToolWindowContainer>
-								<actipro:ToolWindow Title="DockedRight-2" Icon="/Images/Icons/TextDocument16.png">
+								<actipro:ToolWindow Title="DockedRight-2" Icon="{StaticResource IconTextDocument16}">
 									<TextBox TextWrapping="Wrap" BorderThickness="0" Text="A tool window docked to the lower-right of the tabbed MDI area." />
 								</actipro:ToolWindow>
 							</actipro:ToolWindowContainer>

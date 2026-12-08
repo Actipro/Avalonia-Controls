@@ -32,13 +32,13 @@
 
 						<actipro:Workspace>
 							<actipro:StandardMdiHost>
-								<actipro:DocumentWindow Title="Document3.txt" Description="Document3" FileName="C:\Users\Actipro\My Documents\Document3.txt" Icon="/Images/Icons/TextDocument16.png">
+								<actipro:DocumentWindow Title="Document3.txt" Description="Document3" FileName="C:\Users\Actipro\My Documents\Document3.txt" Icon="{StaticResource IconTextDocument16}">
 									<TextBox BorderThickness="0" Text="This is the third of several documents." TextWrapping="Wrap" />
 								</actipro:DocumentWindow>
-								<actipro:DocumentWindow Title="Document2.txt" Description="Document2" FileName="C:\Users\Actipro\My Documents\Document2.txt" Icon="/Images/Icons/TextDocument16.png">
+								<actipro:DocumentWindow Title="Document2.txt" Description="Document2" FileName="C:\Users\Actipro\My Documents\Document2.txt" Icon="{StaticResource IconTextDocument16}">
 									<TextBox BorderThickness="0" Text="This is the second of several documents." TextWrapping="Wrap" />
 								</actipro:DocumentWindow>
-								<actipro:DocumentWindow Title="Document1.txt" Description="Document1" FileName="C:\Users\Actipro\My Documents\Document1.txt" Icon="/Images/Icons/TextDocument16.png">
+								<actipro:DocumentWindow Title="Document1.txt" Description="Document1" FileName="C:\Users\Actipro\My Documents\Document1.txt" Icon="{StaticResource IconTextDocument16}">
 									<TextBox BorderThickness="0" Text="This is the first of several documents." TextWrapping="Wrap" />
 								</actipro:DocumentWindow>
 							</actipro:StandardMdiHost>

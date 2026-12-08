@@ -77,6 +77,19 @@ Gets or sets a value indicating whether documents can be closed by clicking the 
 <tr>
 <td>
 
+[TabbedMdiHost](xref:@ActiproUIRoot.Controls.Docking.TabbedMdiHost).[CanDocumentsPersistTabContent](xref:@ActiproUIRoot.Controls.Docking.TabbedMdiHost.CanDocumentsPersistTabContent) Property
+
+</td>
+<td>
+
+Gets or sets the global setting for whether document tabs can persist their tab content.  The default value is `false`.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
 [TabbedMdiHost](xref:@ActiproUIRoot.Controls.Docking.TabbedMdiHost).[CanDocumentTabsDrag](xref:@ActiproUIRoot.Controls.Docking.TabbedMdiHost.CanDocumentTabsDrag) Property
 
 </td>
@@ -226,6 +239,19 @@ Gets or sets a value indicating whether tool windows can be closed by clicking t
 <td>
 
 Gets or sets the global setting for whether tool windows can be docked.  The default value is `true`.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+[DockSite](xref:@ActiproUIRoot.Controls.Docking.DockSite).[CanToolWindowsPersistTabContent](xref:@ActiproUIRoot.Controls.Docking.DockSite.CanToolWindowsPersistTabContent) Property
+
+</td>
+<td>
+
+Gets or sets the global setting for whether tool windows can persist their tab content.  The default value is `false`.
 
 </td>
 </tr>
@@ -603,6 +629,7 @@ All of the global default options listed above will apply to docking windows by 
 | [DockingWindow](xref:@ActiproUIRoot.Controls.Docking.DockingWindow).[CanDragTab](xref:@ActiproUIRoot.Controls.Docking.DockingWindow.CanDragTab) Property | Gets or sets whether the window's tab may be dragged to another location. |
 | [DockingWindow](xref:@ActiproUIRoot.Controls.Docking.DockingWindow).[CanDragToLinkedDockSites](xref:@ActiproUIRoot.Controls.Docking.DockingWindow.CanDragToLinkedDockSites) Property | Gets or sets whether the window may be dragged to a linked dock site. |
 | [DockingWindow](xref:@ActiproUIRoot.Controls.Docking.DockingWindow).[CanFloat](xref:@ActiproUIRoot.Controls.Docking.DockingWindow.CanFloat) Property | Gets or sets whether the window may be floated into a separate top-level container. |
+| [DockingWindow](xref:@ActiproUIRoot.Controls.Docking.DockingWindow).[CanPersistTabContent](xref:@ActiproUIRoot.Controls.Docking.DockingWindow.CanPersistTabContent) Property | Gets or sets whether the window may persist content when displayed within a tab control. |
 | [DockingWindow](xref:@ActiproUIRoot.Controls.Docking.DockingWindow).[CanSerialize](xref:@ActiproUIRoot.Controls.Docking.DockingWindow.CanSerialize) Property | Gets or sets whether the window's layout information may be serialized. |
 | [DockingWindow](xref:@ActiproUIRoot.Controls.Docking.DockingWindow).[CanStandardMdiMaximize](xref:@ActiproUIRoot.Controls.Docking.DockingWindow.CanStandardMdiMaximize) Property | Gets or sets whether the window may be maximized when hosted in a [StandardMdiHost](xref:@ActiproUIRoot.Controls.Docking.StandardMdiHost). |
 | [DockingWindow](xref:@ActiproUIRoot.Controls.Docking.DockingWindow).[CanStandardMdiMinimize](xref:@ActiproUIRoot.Controls.Docking.DockingWindow.CanStandardMdiMinimize) Property | Gets or sets whether the window may be minimized when hosted in a [StandardMdiHost](xref:@ActiproUIRoot.Controls.Docking.StandardMdiHost). |
@@ -717,3 +744,14 @@ Properties like these should never be set directly on specific instances of cont
 }
 
 That implicit `Style` will update all instances of the container within your application.
+
+## Tab Content Persistence
+
+By default, a docking tab only presents content while selected and is detached from the UI when unselected. To retain content after the first selection, set [TabbedMdiHost.CanDocumentsPersistTabContent](xref:@ActiproUIRoot.Controls.Docking.TabbedMdiHost.CanDocumentsPersistTabContent) for tabbed documents or [DockSite.CanToolWindowsPersistTabContent](xref:@ActiproUIRoot.Controls.Docking.DockSite.CanToolWindowsPersistTabContent) for tool window tabs. Tool windows docked within the tabbed MDI area use the document default.
+
+Set [DockingWindow.CanPersistTabContent](xref:@ActiproUIRoot.Controls.Docking.DockingWindow.CanPersistTabContent) to `true` or `false` to override the current host's default. Its default value is `null`, which follows the host. Persistent content stays attached and hidden during selection changes in its current tab group. Closing the window, floating it to a new host, or moving it to another group releases the source presentation.
+
+> [!IMPORTANT]
+> Persisted content that is unselected still uses memory and may continue background work, so it is recommended to only enable persistence for windows that benefit.
+
+For more information, see the [AdvancedTabControl](../advanced-tab-control.md#tab-content-persistence) topic on Tab Content Persistence.

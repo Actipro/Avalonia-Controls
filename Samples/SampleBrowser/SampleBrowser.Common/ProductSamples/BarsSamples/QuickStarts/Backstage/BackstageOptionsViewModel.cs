@@ -131,7 +131,7 @@ public class BackstageOptionsViewModel : ObservableObjectBase {
 	/// The <see cref="IImage"/>, if any, to be displayed on the sample buttons.
 	/// </summary>
 	public IImage? SampleButtonImageSource
-		=> UseSampleButtonImages ? ImageLoader.GetIcon("QuickStart16.png") : null;
+		=> UseSampleButtonImages ? ImageLoader.GetIcon("IconQuickStart16") : null;
 
 	/// <summary>
 	/// Indicates the key of the tab that should be manually selected when the backstage opens.

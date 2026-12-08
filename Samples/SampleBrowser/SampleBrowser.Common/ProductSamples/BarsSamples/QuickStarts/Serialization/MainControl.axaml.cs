@@ -70,23 +70,23 @@ public partial class MainControl : UserControl {
 	private RibbonViewModel CreateRibbonViewModel() {
 
 		// Initialize the controls to be used by the MVVM ribbon
-		_mvvmControls[BarControlKeys.Cut] = new BarButtonViewModel(BarControlKeys.Cut) { SmallIcon = ImageLoader.GetIcon("Cut16.png") };
-		_mvvmControls[BarControlKeys.Copy] = new BarButtonViewModel(BarControlKeys.Copy) { SmallIcon = ImageLoader.GetIcon("Copy16.png") };
-		_mvvmControls[BarControlKeys.Paste] = new BarButtonViewModel(BarControlKeys.Paste) { SmallIcon = ImageLoader.GetIcon("Paste16.png") };
+		_mvvmControls[BarControlKeys.Cut] = new BarButtonViewModel(BarControlKeys.Cut) { SmallIcon = ImageLoader.GetIcon("IconCut16") };
+		_mvvmControls[BarControlKeys.Copy] = new BarButtonViewModel(BarControlKeys.Copy) { SmallIcon = ImageLoader.GetIcon("IconCopy16") };
+		_mvvmControls[BarControlKeys.Paste] = new BarButtonViewModel(BarControlKeys.Paste) { SmallIcon = ImageLoader.GetIcon("IconPaste16") };
 		_mvvmControls[BarControlKeys.SaveLayout] = new BarButtonViewModel(BarControlKeys.SaveLayout, MvvmSaveLayoutCommand) {
-			LargeIcon = ImageLoader.GetIcon("Save32.png"),
-			SmallIcon = ImageLoader.GetIcon("Save16.png"),
+			LargeIcon = ImageLoader.GetIcon("IconSave32"),
+			SmallIcon = ImageLoader.GetIcon("IconSave16"),
 			ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 		};
 		_mvvmControls[BarControlKeys.RestoreLayout] = new BarButtonViewModel(BarControlKeys.RestoreLayout, MvvmRestoreLayoutCommand) {
-			LargeIcon = ImageLoader.GetIcon("Open32.png"),
-			SmallIcon = ImageLoader.GetIcon("Open16.png"),
+			LargeIcon = ImageLoader.GetIcon("IconOpen32"),
+			SmallIcon = ImageLoader.GetIcon("IconOpen16"),
 			ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 		};
 		_mvvmControls[BarControlKeys.RestoreOriginal] = new BarButtonViewModel(BarControlKeys.RestoreOriginal, MvvmRestoreOriginalCommand) {
 			KeyTipText = "O",
-			LargeIcon = ImageLoader.GetIcon("OpenMono32.png"),
-			SmallIcon = ImageLoader.GetIcon("OpenMono16.png"),
+			LargeIcon = ImageLoader.GetIcon("IconOpenMono32"),
+			SmallIcon = ImageLoader.GetIcon("IconOpenMono16"),
 			ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 		};
 

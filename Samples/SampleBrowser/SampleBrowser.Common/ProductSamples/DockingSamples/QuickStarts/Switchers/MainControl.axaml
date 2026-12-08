@@ -49,7 +49,7 @@
 
 								<actipro:DocumentWindow Title="Instructions.txt" Description="Instructions for the sample"
 										FileName="C:\Users\Actipro\My Documents\Instructions.txt"
-										Icon="/Images/Icons/TextDocument16.png">
+										Icon="{StaticResource IconTextDocument16}">
 									<TextBox BorderThickness="0" TextWrapping="Wrap" xml:space="preserve"><![CDATA[This QuickStart shows the StandardSwitcher in action, and allows some of its display options to be set.  Press one of the key gestures combinations to show the switcher.
 
 While the switcher is displayed and while continuing to hold down the key gesture's modifier key, use arrow keys to move the switcher's selection around.  When the modifier key is released, the selected document or tool window in the switcher will become active.]]></TextBox>
@@ -57,13 +57,13 @@ While the switcher is displayed and while continuing to hold down the key gestur
 
 								<actipro:DocumentWindow Title="Document2.txt" Description="Document2"
 										FileName="C:\Users\Actipro\My Documents\Document2.txt"
-										Icon="/Images/Icons/TextDocument16.png">
+										Icon="{StaticResource IconTextDocument16}">
 									<TextBox BorderThickness="0" Text="The second document." TextWrapping="Wrap" />
 								</actipro:DocumentWindow>
 
 								<actipro:DocumentWindow Title="Document3.txt" Description="Document2"
 										FileName="C:\Users\Actipro\My Documents\Document3.txt"
-										Icon="/Images/Icons/TextDocument16.png">
+										Icon="{StaticResource IconTextDocument16}">
 									<TextBox BorderThickness="0" Text="The third document." TextWrapping="Wrap" />
 								</actipro:DocumentWindow>
 
@@ -257,7 +257,7 @@ While the switcher is displayed and while continuing to hold down the key gestur
 
 								<actipro:DocumentWindow Title="Instructions.txt" Description="Instructions for the sample"
 										FileName="C:\Users\Actipro\My Documents\Instructions.txt"
-										Icon="/Images/Icons/TextDocument16.png">
+										Icon="{StaticResource IconTextDocument16}">
 									<TextBox BorderThickness="0" TextWrapping="Wrap" xml:space="preserve"><![CDATA[This QuickStart shows the SimpleSwitcher in action, which switches between document and tool windows without showing any user interface.
 
 While the switcher is active and while continuing to hold down the key gesture's modifier key, repeat pressing the gesture's primary key to activate the next window.  Release the key gesture's modifier key keep the last selection.]]></TextBox>
@@ -265,13 +265,13 @@ While the switcher is active and while continuing to hold down the key gesture's
 
 								<actipro:DocumentWindow Title="Document2.txt" Description="Document2"
 										FileName="C:\Users\Actipro\My Documents\Document2.txt"
-										Icon="/Images/Icons/TextDocument16.png">
+										Icon="{StaticResource IconTextDocument16}">
 									<TextBox BorderThickness="0" Text="The second document." TextWrapping="Wrap" />
 								</actipro:DocumentWindow>
 
 								<actipro:DocumentWindow Title="Document3.txt" Description="Document2"
 										FileName="C:\Users\Actipro\My Documents\Document3.txt"
-										Icon="/Images/Icons/TextDocument16.png">
+										Icon="{StaticResource IconTextDocument16}">
 									<TextBox BorderThickness="0" Text="The third document." TextWrapping="Wrap" />
 								</actipro:DocumentWindow>
 

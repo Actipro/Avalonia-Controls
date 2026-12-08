@@ -10,6 +10,7 @@
 		<ResourceDictionary>
 			<ResourceDictionary.MergedDictionaries>
 
+				<ResourceInclude Source="/Images/IconResources.axaml"/>
 				<ResourceInclude Source="/SampleBrowser/Models/ProductData.axaml"/>
 
 			</ResourceDictionary.MergedDictionaries>

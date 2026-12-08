@@ -178,7 +178,7 @@
 
 			<sampleBrowser:ProductItemInfo Category="Demos" Title="Simple IDE" Path="/ProductSamples/DockingSamples/Demos/SimpleIde/MainControl"/>
 
-			<sampleBrowser:ProductItemInfo Category="Controls" Title="Advanced Tab Control" Path="/ProductSamples/DockingSamples/Controls/AdvancedTabControlIntro/MainControl"/>
+			<sampleBrowser:ProductItemInfo BlurbText="Updated!" Category="Controls" Title="Advanced Tab Control" Path="/ProductSamples/DockingSamples/Controls/AdvancedTabControlIntro/MainControl"/>
 
 			<sampleBrowser:ProductItemInfo Category="QuickStarts" Title="Capabilities" Path="/ProductSamples/DockingSamples/QuickStarts/Capabilities/MainControl"/>
 			<sampleBrowser:ProductItemInfo Category="QuickStarts" Title="Container Size Restrictions" Path="/ProductSamples/DockingSamples/QuickStarts/ContainerSizeRestrictions/MainControl"/>
@@ -193,6 +193,7 @@
 			<sampleBrowser:ProductItemInfo Category="QuickStarts" Title="Magnetism" Path="/ProductSamples/DockingSamples/QuickStarts/Magnetism/MainControl"/>
 			<sampleBrowser:ProductItemInfo Category="QuickStarts" Title="Multiple Dock Sites" Path="/ProductSamples/DockingSamples/QuickStarts/MultipleDockSites/MainControl"/>
 			<sampleBrowser:ProductItemInfo Category="QuickStarts" Title="MVVM Features" Path="/ProductSamples/DockingSamples/QuickStarts/MvvmFeatures/MainControl"/>
+			<sampleBrowser:ProductItemInfo BlurbText="New!" Version="26.2.1" Category="QuickStarts" Title="Persistent Tab Content" Path="/ProductSamples/DockingSamples/QuickStarts/PersistentTabContent/MainControl"/>
 			<sampleBrowser:ProductItemInfo Category="QuickStarts" Title="Primary Document Tracking" Path="/ProductSamples/DockingSamples/QuickStarts/PrimaryDocumentTracking/MainControl"/>
 			<sampleBrowser:ProductItemInfo Category="QuickStarts" Title="Programmatic Layout" Path="/ProductSamples/DockingSamples/QuickStarts/ProgrammaticLayout/MainControl"/>
 			<sampleBrowser:ProductItemInfo Category="QuickStarts" Title="Programmatic Sizing" Path="/ProductSamples/DockingSamples/QuickStarts/ProgrammaticSizing/MainControl"/>

@@ -83,16 +83,16 @@ public partial class MainControl : UserControl {
 			Description = "Click to toggle the visibility of the Picture Tools contextual tab group.",
 			IsChecked = Options?.IsPictureToolsContextualTabGroupVisible ?? false,
 			ToolBarItemVariantBehavior = ItemVariantBehavior.All,
-			LargeIcon = ImageLoader.GetIcon("Picture32.png"),
-			SmallIcon = ImageLoader.GetIcon("Picture16.png"),
+			LargeIcon = ImageLoader.GetIcon("IconPicture32"),
+			SmallIcon = ImageLoader.GetIcon("IconPicture16"),
 		};
 		_toggleTableToolsButton = new BarToggleButtonViewModel("ToggleTableTools", "Table Tools") {
 			Command = ToggleTableToolsCommand,
 			Description = "Click to toggle the visibility of the Table Tools contextual tab group.",
 			IsChecked = Options?.IsTableToolsContextualTabGroupVisible ?? false,
 			ToolBarItemVariantBehavior = ItemVariantBehavior.All,
-			LargeIcon = ImageLoader.GetIcon("Table32.png"),
-			SmallIcon = ImageLoader.GetIcon("Table16.png"),
+			LargeIcon = ImageLoader.GetIcon("IconTable32"),
+			SmallIcon = ImageLoader.GetIcon("IconTable16"),
 		};
 
 		//
@@ -128,8 +128,8 @@ public partial class MainControl : UserControl {
 						new RibbonGroupViewModel("Placeholder") {
 							Items = {
 								new BarButtonViewModel("Placeholder", "Non-Contextual Tab for Demo") {
-									LargeIcon = ImageLoader.GetIcon("QuickStart32.png"),
-									SmallIcon = ImageLoader.GetIcon("QuickStart16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconQuickStart32"),
+									SmallIcon = ImageLoader.GetIcon("IconQuickStart16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 								}
 							}
@@ -145,8 +145,8 @@ public partial class MainControl : UserControl {
 					ContextualTabGroupKey = ContextualTabGroupKeys.PictureTools,
 					Groups = {
 						new RibbonGroupViewModel("ImageSize") {
-							LargeIcon = ImageLoader.GetIcon("Height32.png"),
-							SmallIcon = ImageLoader.GetIcon("Height16.png"),
+							LargeIcon = ImageLoader.GetIcon("IconHeight32"),
+							SmallIcon = ImageLoader.GetIcon("IconHeight16"),
 							Items = {
 								new RibbonControlGroupViewModel() {
 									ItemVariantBehavior = ItemVariantBehavior.NeverLarge,
@@ -168,8 +168,8 @@ public partial class MainControl : UserControl {
 					ContextualTabGroupKey = ContextualTabGroupKeys.TableTools,
 					Groups = {
 						new RibbonGroupViewModel("TableStyleOptions") {
-							LargeIcon = ImageLoader.GetIcon("Table32.png"),
-							SmallIcon = ImageLoader.GetIcon("Table16.png"),
+							LargeIcon = ImageLoader.GetIcon("IconTable32"),
+							SmallIcon = ImageLoader.GetIcon("IconTable16"),
 							Items = {
 								new RibbonControlGroupViewModel() {
 									ItemVariantBehavior = ItemVariantBehavior.NeverLarge,
@@ -190,8 +190,8 @@ public partial class MainControl : UserControl {
 					ContextualTabGroupKey = ContextualTabGroupKeys.TableTools,
 					Groups = {
 						new RibbonGroupViewModel("CellSize") {
-							LargeIcon = ImageLoader.GetIcon("Height32.png"),
-							SmallIcon = ImageLoader.GetIcon("Height16.png"),
+							LargeIcon = ImageLoader.GetIcon("IconHeight32"),
+							SmallIcon = ImageLoader.GetIcon("IconHeight16"),
 							Items = {
 								new RibbonControlGroupViewModel() {
 									ItemVariantBehavior = ItemVariantBehavior.NeverLarge,
@@ -203,15 +203,15 @@ public partial class MainControl : UserControl {
 							}
 						},
 						new RibbonGroupViewModel("Alignment") {
-							LargeIcon = ImageLoader.GetIcon("AlignTextCenter32.png"),
-							SmallIcon = ImageLoader.GetIcon("AlignTextCenter16.png"),
+							LargeIcon = ImageLoader.GetIcon("IconAlignTextCenter32"),
+							SmallIcon = ImageLoader.GetIcon("IconAlignTextCenter16"),
 							Items = {
 								new RibbonControlGroupViewModel() {
 									ItemVariantBehavior = ItemVariantBehavior.NeverLarge,
 									Items = {
-										new BarToggleButtonViewModel("Left") { SmallIcon = ImageLoader.GetIcon("AlignTextLeft16.png") },
-										new BarToggleButtonViewModel("Center") { SmallIcon = ImageLoader.GetIcon("AlignTextCenter16.png") },
-										new BarToggleButtonViewModel("Right") { SmallIcon = ImageLoader.GetIcon("AlignTextRight16.png") },
+										new BarToggleButtonViewModel("Left") { SmallIcon = ImageLoader.GetIcon("IconAlignTextLeft16") },
+										new BarToggleButtonViewModel("Center") { SmallIcon = ImageLoader.GetIcon("IconAlignTextCenter16") },
+										new BarToggleButtonViewModel("Right") { SmallIcon = ImageLoader.GetIcon("IconAlignTextRight16") },
 									}
 								}
 							}

@@ -44,7 +44,7 @@ Command-based window cascade and tile functionality is included out-of-the-box.<
 								Description="Text document"
 								FileName="Document3.txt"
 								IsReadOnly="True"
-								Icon="/Images/Icons/TextDocument16.png"
+								Icon="{StaticResource IconTextDocument16}"
 								>
 
 								<TextBox BorderThickness="0" Text="The third document, also read-only." TextWrapping="Wrap" IsReadOnly="True" />
@@ -55,7 +55,7 @@ Command-based window cascade and tile functionality is included out-of-the-box.<
 								Title="Document2.txt"
 								Description="Text document"
 								FileName="Document2.txt"
-								Icon="/Images/Icons/TextDocument16.png"
+								Icon="{StaticResource IconTextDocument16}"
 								>
 
 								<TextBox BorderThickness="0" Text="The second document." TextWrapping="Wrap" />
@@ -66,7 +66,7 @@ Command-based window cascade and tile functionality is included out-of-the-box.<
 								Title="Document1.txt"
 								Description="Text document"
 								FileName="Document1.txt"
-								Icon="/Images/Icons/TextDocument16.png"
+								Icon="{StaticResource IconTextDocument16}"
 								>
 
 								<Grid>

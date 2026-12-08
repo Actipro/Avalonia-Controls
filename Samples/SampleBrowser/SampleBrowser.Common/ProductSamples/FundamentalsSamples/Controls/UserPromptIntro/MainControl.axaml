@@ -426,12 +426,11 @@ var result = await UserPromptBuilder.Configure()
 var result = await UserPromptBuilder.Configure()
 	// Other common settings here
 	.WithFooterContent("$(Footer)")
-	$(WithFooterIcon).Show();$(GetImageDeclaration)
+	$(WithFooterIcon).Show();
 					]]>
 					<sampleBrowser:CodeExample.Substitutions>
 						<sampleBrowser:CodeExampleSubstitution Key="Footer" Value="{Binding Footer}" />
-						<sampleBrowser:CodeExampleSubstitution Key="WithFooterIcon" IsEnabled="{Binding #sampleRootControl.ShowBasicFooterSampleImage}" Value=".WithFooterIcon(GetImage(&quot;/Images/Icons/Help16.png&quot;))&#xD;&#x9;" />
-						<sampleBrowser:CodeExampleSubstitution Key="GetImageDeclaration" IsEnabled="{Binding #sampleRootControl.ShowBasicFooterSampleImage}" Value="&#xD;&#xD;IImage? GetImage(string relPath) {&#xD;&#x9;// Load any IImage here&#xD;}" />
+						<sampleBrowser:CodeExampleSubstitution Key="WithFooterIcon" IsEnabled="{Binding #sampleRootControl.ShowBasicFooterSampleImage}" Value=".WithFooterIcon(ImageLoader.GetIcon(&quot;IconHelp16&quot;))&#xD;&#x9;" />
 					</sampleBrowser:CodeExample.Substitutions>
 				</sampleBrowser:CodeExample>
 			</sampleBrowser:ControlExample.CodeExamples>
@@ -488,7 +487,7 @@ var result = await UserPromptBuilder.Configure()
 			<actipro:UserPromptControl Classes="inline-sample"
 									   Header="Exporting Project (Sample Project)"
 									   HeaderForeground="White"
-									   StatusIcon="/Images/Icons/Save32.png"
+									   StatusIcon="{StaticResource IconSave32}"
 									   StandardButtons="Cancel"
 									   Responding="OnUserPromptControlRespondingShowFeedback" >
 				<actipro:UserPromptControl.HeaderBackground>
@@ -555,7 +554,7 @@ var result = await UserPromptBuilder.Configure()
 			new GradientStop(UIColor.Parse("#066f5c"), 1),
 		}
 	})
-	.WithStatusIcon(GetImage("/Images/Icons/Save32.png"))
+	.WithStatusIcon(ImageLoader.GetIcon("IconSave32"))
 	.WithStandardButtons(MessageBoxButtons.Cancel)
 	.WithContent(new StackPanel() {
 		Children = {
@@ -583,9 +582,6 @@ var result = await UserPromptBuilder.Configure()
 	.WithWindowStartupLocation(WindowStartupLocation.CenterOwner)
 	.Show();
 	
-object? GetImage(string relPath) {
-	// Load any supported image object here
-}
 					]]>
 				</sampleBrowser:CodeExample>
 			</sampleBrowser:ControlExample.CodeExamples>
@@ -994,19 +990,19 @@ var result = await UserPromptBuilder.Configure()
 					<actipro:Array>
 						<Button actipro:UserPromptControl.ButtonResult="{x:Static actipro:MessageBoxResult.CustomButton}">
 							<StackPanel Orientation="Horizontal" Spacing="4">
-								<actipro:DynamicImage Source="/Images/Icons/Save16.png" Height="16" Width="16" VerticalAlignment="Center" />
+								<actipro:DynamicImage Source="{StaticResource IconSave16}" Height="16" Width="16" VerticalAlignment="Center" />
 								<AccessText VerticalAlignment="Center">_Left Image</AccessText>
 							</StackPanel>
 						</Button>
 						<Button actipro:UserPromptControl.ButtonResult="{x:Static actipro:MessageBoxResult.CustomButton}" IsDefault="True">
 							<StackPanel Orientation="Horizontal" Spacing="4">
 								<AccessText VerticalAlignment="Center">_Right Image</AccessText>
-								<actipro:DynamicImage Source="/Images/Icons/Save16.png" Height="16" Width="16" VerticalAlignment="Center" />
+								<actipro:DynamicImage Source="{StaticResource IconSave16}" Height="16" Width="16" VerticalAlignment="Center" />
 							</StackPanel>
 						</Button>
 						<Button actipro:UserPromptControl.ButtonResult="{x:Static actipro:MessageBoxResult.CustomButton}">
 							<StackPanel Orientation="Vertical" Spacing="4">
-								<actipro:DynamicImage Source="/Images/Icons/Save16.png" Height="16" Width="16" HorizontalAlignment="Center" />
+								<actipro:DynamicImage Source="{StaticResource IconSave16}" Height="16" Width="16" HorizontalAlignment="Center" />
 								<AccessText HorizontalAlignment="Center">_Center Image</AccessText>
 							</StackPanel>
 						</Button>
@@ -1031,19 +1027,19 @@ var result = await UserPromptBuilder.Configure()
 		<actipro:Array>
 			<Button actipro:UserPromptControl.ButtonResult="{x:Static actipro:MessageBoxResult.CustomButton}">
 				<StackPanel Orientation="Horizontal" Spacing="4">
-					<actipro:DynamicImage Source="/Images/Icons/Save16.png" Height="16" Width="16" VerticalAlignment="Center" />
+					<actipro:DynamicImage Source="{StaticResource IconSave16}" Height="16" Width="16" VerticalAlignment="Center" />
 					<AccessText VerticalAlignment="Center">_Left Image</AccessText>
 				</StackPanel>
 			</Button>
 			<Button actipro:UserPromptControl.ButtonResult="{x:Static actipro:MessageBoxResult.CustomButton}" IsDefault="True">
 				<StackPanel Orientation="Horizontal" Spacing="4">
 					<AccessText VerticalAlignment="Center">_Right Image</AccessText>
-					<actipro:DynamicImage Source="/Images/Icons/Save16.png" Height="16" Width="16" VerticalAlignment="Center" />
+					<actipro:DynamicImage Source="{StaticResource IconSave16}" Height="16" Width="16" VerticalAlignment="Center" />
 				</StackPanel>
 			</Button>
 			<Button actipro:UserPromptControl.ButtonResult="{x:Static actipro:MessageBoxResult.CustomButton}">
 				<StackPanel Orientation="Vertical" Spacing="4">
-					<actipro:DynamicImage Source="/Images/Icons/Save16.png" Height="16" Width="16" HorizontalAlignment="Center" />
+					<actipro:DynamicImage Source="{StaticResource IconSave16}" Height="16" Width="16" HorizontalAlignment="Center" />
 					<AccessText HorizontalAlignment="Center">_Center Image</AccessText>
 				</StackPanel>
 			</Button>
@@ -1059,7 +1055,7 @@ var result = await UserPromptBuilder.Configure()
 // to easily define an icon for use with a button.  Extension methods are a great way
 // to make common configurations reusable.
 
-var imageSource = GetImage("/Images/Icons/Save16.png");
+var imageSource = ImageLoader.GetIcon("IconSave16");
 
 var result = await UserPromptBuilder.Configure()
 	.WithHeaderContent("Full support for custom button content.")
@@ -1083,9 +1079,6 @@ var result = await UserPromptBuilder.Configure()
 	.WithButtonItemsHorizontalAlignment(HorizontalAlignment.Center)
 	.Show();
 
-object? GetImage(string relPath) {
-	// Load any IImage here
-}
 					]]>
 				</sampleBrowser:CodeExample>
 			</sampleBrowser:ControlExample.CodeExamples>

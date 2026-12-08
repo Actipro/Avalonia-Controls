@@ -199,7 +199,7 @@
 
 					<actipro:RibbonTabItem Key="SampleTab">
 
-						<actipro:RibbonGroup Key="RibbonGallery" SmallIcon="/Images/Icons/ColorPicker16.png">
+						<actipro:RibbonGroup Key="RibbonGallery" SmallIcon="{StaticResource IconColorPicker16}">
 
 							<!-- Define a Gallery that is hosted directly in the Ribbon -->
 							<actipro:RibbonGallery x:Name="basicUsageRibbonGallery" Key="ColorPicker" DataContext="{Binding #sampleRootControl}"
@@ -209,8 +209,8 @@
 								ItemSpacing="{Binding Options.ItemSpacing}"
 								ItemsSource="{Binding ColorItems}"
 								ItemTemplate="{Binding #sampleRootControl.Options.ItemTemplate}"
-								LargeIcon="/Images/Icons/ColorPicker32.png"
-								SmallIcon="/Images/Icons/ColorPicker16.png"
+								LargeIcon="{StaticResource IconColorPicker32}"
+								SmallIcon="{StaticResource IconColorPicker16}"
 								MaxColumnCount="{Binding Options.MaxRibbonColumnCount}"
 								MaxMenuColumnCount="{Binding Options.MaxMenuColumnCount}"
 								MenuResizeMode="{Binding Options.MenuResizeMode}"
@@ -327,8 +327,8 @@ $(OneRowLayoutResources)$(TwoRowLayoutResources)$(ThreeRowLayoutResources)
 				ItemSpacing="$(ItemSpacing)"
 				ItemsSource="{Binding ColorItems}"
 				ItemTemplate="{StaticResource $(OneRowLayoutResourceKey)$(TwoRowLayoutResourceKey)$(ThreeRowLayoutResourceKey)}"
-				LargeIcon="/Images/Icons/ColorPicker32.png"
-				SmallIcon="/Images/Icons/ColorPicker16.png"$(MaxColumnCountAttribute)$(MinMenuColumnCountAttribute)
+				LargeIcon="{StaticResource IconColorPicker32}"
+				SmallIcon="{StaticResource IconColorPicker16}"$(MaxColumnCountAttribute)$(MinMenuColumnCountAttribute)
 				MaxMenuColumnCount="$(MaxMenuColumnCount)"$(MinMediumColumnCountAttribute)$(MinLargeColumnCountAttribute)$(MenuResizeModeAttribute)$(UseAccentedItemBorderAttribute)
 				>
 				<actipro:RibbonGallery.ItemContainerTheme>
@@ -681,11 +681,11 @@ public partial class SampleRootControl : UserControl {
 				new RibbonTabViewModel("SampleTab") {
 					Groups = {
 						new RibbonGroupViewModel("RibbonGallery") {
-							SmallIcon = ImageLoader.GetIcon("ColorPicker16.png"),
+							SmallIcon = ImageLoader.GetIcon("IconColorPicker16"),
 							Items = {
 								new BarGalleryViewModel("ColorPicker", "Color Picker", SetColorCommand, ColorItems) {
-									LargeIcon = ImageLoader.GetIcon("ColorPicker32.png"),
-									SmallIcon = ImageLoader.GetIcon("ColorPicker16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconColorPicker32"),
+									SmallIcon = ImageLoader.GetIcon("IconColorPicker16"),
 									ItemSpacing = $(ItemSpacing),
 									ItemTemplate = (this.FindResource("$(OneRowLayoutResourceKey)$(TwoRowLayoutResourceKey)$(ThreeRowLayoutResourceKey)") as IDataTemplate),$(UseAccentedItemBorderSetter)$(MinMediumRibbonColumnCountSetter)$(MinLargeRibbonColumnCountSetter)$(MaxRibbonColumnCountSetter)$(CanCategorizeOnMenuSetter)$(CanFilterOnMenuSetter)$(MenuResizeModeSetter)$(MinMenuColumnCountSetter)
 									MaxMenuColumnCount = $(MaxMenuColumnCount),

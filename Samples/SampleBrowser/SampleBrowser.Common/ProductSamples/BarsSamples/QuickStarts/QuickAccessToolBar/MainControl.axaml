@@ -45,7 +45,7 @@
 							<actipro:RibbonQuickAccessToolBar
 								IsCustomizeButtonVisible="{Binding #sampleRootControl.BasicUsageOptions.IsCustomizeButtonVisible, Mode=TwoWay}" >
 							
-								<actipro:BarButton Key="Save" Label="Save Document" SmallIcon="/Images/Icons/Save16.png" LargeIcon="/Images/Icons/Save32.png" ToolBarItemVariantBehavior="All" />
+								<actipro:BarButton Key="Save" Label="Save Document" SmallIcon="{StaticResource IconSave16}" LargeIcon="{StaticResource IconSave32}" ToolBarItemVariantBehavior="All" />
 
 							</actipro:RibbonQuickAccessToolBar>
 						
@@ -53,8 +53,8 @@
 
 						<actipro:RibbonTabItem Key="Home">
 							<actipro:RibbonGroup Key="Documents">
-								<actipro:BarButton Key="Open" Label="Open Document" SmallIcon="/Images/Icons/Open16.png" LargeIcon="/Images/Icons/Open32.png" ToolBarItemVariantBehavior="All" />
-								<actipro:BarButton Key="Save" Label="Save Document" SmallIcon="/Images/Icons/Save16.png" LargeIcon="/Images/Icons/Save32.png" ToolBarItemVariantBehavior="All" />
+								<actipro:BarButton Key="Open" Label="Open Document" SmallIcon="{StaticResource IconOpen16}" LargeIcon="{StaticResource IconOpen32}" ToolBarItemVariantBehavior="All" />
+								<actipro:BarButton Key="Save" Label="Save Document" SmallIcon="{StaticResource IconSave16}" LargeIcon="{StaticResource IconSave32}" ToolBarItemVariantBehavior="All" />
 							</actipro:RibbonGroup>
 						</actipro:RibbonTabItem>
 
@@ -213,13 +213,13 @@ public partial class SampleRootControl : UserControl {
 
 								<!-- Common items to be easily added/removed -->
 								<actipro:RibbonQuickAccessToolBar.CommonItems>
-									<actipro:BarButton Key="Cut" SmallIcon="/Images/Icons/Cut16.png" />
-									<actipro:BarButton Key="Copy" SmallIcon="/Images/Icons/Copy16.png" />
-									<actipro:BarButton Key="Paste" SmallIcon="/Images/Icons/Paste16.png" />
+									<actipro:BarButton Key="Cut" SmallIcon="{StaticResource IconCut16}" />
+									<actipro:BarButton Key="Copy" SmallIcon="{StaticResource IconCopy16}" />
+									<actipro:BarButton Key="Paste" SmallIcon="{StaticResource IconPaste16}" />
 								</actipro:RibbonQuickAccessToolBar.CommonItems>
 
 								<!-- Items already in the toolbar -->
-								<actipro:BarButton Key="Copy" SmallIcon="/Images/Icons/Copy16.png" />
+								<actipro:BarButton Key="Copy" SmallIcon="{StaticResource IconCopy16}" />
 							
 							</actipro:RibbonQuickAccessToolBar>
 
@@ -227,8 +227,8 @@ public partial class SampleRootControl : UserControl {
 
 						<actipro:RibbonTabItem Key="Home">
 							<actipro:RibbonGroup Key="Documents">
-								<actipro:BarButton Key="Open" Label="Open Document" SmallIcon="/Images/Icons/Open16.png" LargeIcon="/Images/Icons/Open32.png" ToolBarItemVariantBehavior="All" />
-								<actipro:BarButton Key="Save" Label="Save Document" SmallIcon="/Images/Icons/Save16.png" LargeIcon="/Images/Icons/Save32.png" ToolBarItemVariantBehavior="All" />
+								<actipro:BarButton Key="Open" Label="Open Document" SmallIcon="{StaticResource IconOpen16}" LargeIcon="{StaticResource IconOpen32}" ToolBarItemVariantBehavior="All" />
+								<actipro:BarButton Key="Save" Label="Save Document" SmallIcon="{StaticResource IconSave16}" LargeIcon="{StaticResource IconSave32}" ToolBarItemVariantBehavior="All" />
 							</actipro:RibbonGroup>
 						</actipro:RibbonTabItem>
 
@@ -308,15 +308,15 @@ public partial class SampleRootControl : UserControl {
 	private static void CreateCommonItemsRibbonViewModel() {
 
 		var cutControlViewModel = new BarButtonViewModel("Cut") {
-			SmallIcon = ImageLoader.GetIcon("Cut16.png"),
+			SmallIcon = ImageLoader.GetIcon("IconCut16"),
 			ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 		};
 		var copyControlViewModel = new BarButtonViewModel("Copy") {
-			SmallIcon = ImageLoader.GetIcon("Copy16.png"),
+			SmallIcon = ImageLoader.GetIcon("IconCopy16"),
 			ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 		};
 		var pasteControlViewModel = new BarButtonViewModel("Paste") {
-			SmallIcon = ImageLoader.GetIcon("Paste16.png"),
+			SmallIcon = ImageLoader.GetIcon("IconPaste16"),
 			ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 		};
 		
@@ -366,35 +366,35 @@ public partial class SampleRootControl : UserControl {
 
 				<actipro:Ribbon.QuickAccessToolBarContent>
 					<actipro:RibbonQuickAccessToolBar IsCustomizeButtonVisible="{Binding #isCustomizeButtonVisibleCheckbox.IsChecked}">
-						<actipro:BarButton Key="Save" SmallIcon="/Images/Icons/Save16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="Open" SmallIcon="/Images/Icons/Open16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="Cut" SmallIcon="/Images/Icons/Cut16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="Copy" SmallIcon="/Images/Icons/Copy16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="Paste" SmallIcon="/Images/Icons/Paste16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="Delete" SmallIcon="/Images/Icons/Delete16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="Bold" SmallIcon="/Images/Icons/Bold16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="Italic" SmallIcon="/Images/Icons/Italic16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="Underline" SmallIcon="/Images/Icons/Underline16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="AlignTextLeft" SmallIcon="/Images/Icons/AlignTextLeft16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="AlignTextCenter" SmallIcon="/Images/Icons/AlignTextCenter16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="AlignTextRight" SmallIcon="/Images/Icons/AlignTextRight16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="AlignTextJustify" SmallIcon="/Images/Icons/AlignTextJustify16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="Chart" SmallIcon="/Images/Icons/Chart16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="Bookmark" SmallIcon="/Images/Icons/Bookmark16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="CoverPage" SmallIcon="/Images/Icons/CoverPage16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="CrossReference" SmallIcon="/Images/Icons/CrossReference16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="DecreaseIndent" SmallIcon="/Images/Icons/DecreaseIndent16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="IncreaseIndent" SmallIcon="/Images/Icons/IncreaseIndent16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="Footer" SmallIcon="/Images/Icons/Footer16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="Header" SmallIcon="/Images/Icons/Header16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="BottomBorder" SmallIcon="/Images/Icons/BorderBottom16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="TopBorder" SmallIcon="/Images/Icons/BorderTop16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="LeftBorder" SmallIcon="/Images/Icons/BorderLeft16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="RightBorder" SmallIcon="/Images/Icons/BorderRight16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="NoBorder" SmallIcon="/Images/Icons/BorderNone16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="AllBorders" SmallIcon="/Images/Icons/BorderAll16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="OutsideBorders" SmallIcon="/Images/Icons/BorderOutside16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="InsideBorders" SmallIcon="/Images/Icons/BorderInside16.png" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="Save" SmallIcon="{StaticResource IconSave16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="Open" SmallIcon="{StaticResource IconOpen16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="Cut" SmallIcon="{StaticResource IconCut16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="Copy" SmallIcon="{StaticResource IconCopy16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="Paste" SmallIcon="{StaticResource IconPaste16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="Delete" SmallIcon="{StaticResource IconDelete16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="Bold" SmallIcon="{StaticResource IconBold16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="Italic" SmallIcon="{StaticResource IconItalic16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="Underline" SmallIcon="{StaticResource IconUnderline16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="AlignTextLeft" SmallIcon="{StaticResource IconAlignTextLeft16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="AlignTextCenter" SmallIcon="{StaticResource IconAlignTextCenter16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="AlignTextRight" SmallIcon="{StaticResource IconAlignTextRight16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="AlignTextJustify" SmallIcon="{StaticResource IconAlignTextJustify16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="Chart" SmallIcon="{StaticResource IconChart16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="Bookmark" SmallIcon="{StaticResource IconBookmark16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="CoverPage" SmallIcon="{StaticResource IconCoverPage16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="CrossReference" SmallIcon="{StaticResource IconCrossReference16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="DecreaseIndent" SmallIcon="{StaticResource IconDecreaseIndent16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="IncreaseIndent" SmallIcon="{StaticResource IconIncreaseIndent16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="Footer" SmallIcon="{StaticResource IconFooter16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="Header" SmallIcon="{StaticResource IconHeader16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="BottomBorder" SmallIcon="{StaticResource IconBorderBottom16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="TopBorder" SmallIcon="{StaticResource IconBorderTop16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="LeftBorder" SmallIcon="{StaticResource IconBorderLeft16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="RightBorder" SmallIcon="{StaticResource IconBorderRight16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="NoBorder" SmallIcon="{StaticResource IconBorderNone16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="AllBorders" SmallIcon="{StaticResource IconBorderAll16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="OutsideBorders" SmallIcon="{StaticResource IconBorderOutside16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="InsideBorders" SmallIcon="{StaticResource IconBorderInside16}" ToolBarItemVariantBehavior="All" />
 
 					</actipro:RibbonQuickAccessToolBar>
 
@@ -402,8 +402,8 @@ public partial class SampleRootControl : UserControl {
 
 				<actipro:RibbonTabItem Key="Home">
 					<actipro:RibbonGroup Key="Documents">
-						<actipro:BarButton Key="Open" Label="Open Document" SmallIcon="/Images/Icons/Open16.png" LargeIcon="/Images/Icons/Open32.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="Save" Label="Save Document" SmallIcon="/Images/Icons/Save16.png" LargeIcon="/Images/Icons/Save32.png" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="Open" Label="Open Document" SmallIcon="{StaticResource IconOpen16}" LargeIcon="{StaticResource IconOpen32}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="Save" Label="Save Document" SmallIcon="{StaticResource IconSave16}" LargeIcon="{StaticResource IconSave32}" ToolBarItemVariantBehavior="All" />
 					</actipro:RibbonGroup>
 				</actipro:RibbonTabItem>
 
@@ -452,15 +452,15 @@ public partial class SampleRootControl : UserControl {
 
 							<!-- Common items to be easily added/removed -->
 							<actipro:RibbonQuickAccessToolBar.CommonItems>
-								<actipro:BarButton Key="Cut" SmallIcon="/Images/Icons/Cut16.png" />
-								<actipro:BarButton Key="Copy" SmallIcon="/Images/Icons/Copy16.png" />
-								<actipro:BarButton Key="Paste" SmallIcon="/Images/Icons/Paste16.png" />
+								<actipro:BarButton Key="Cut" SmallIcon="{StaticResource IconCut16}" />
+								<actipro:BarButton Key="Copy" SmallIcon="{StaticResource IconCopy16}" />
+								<actipro:BarButton Key="Paste" SmallIcon="{StaticResource IconPaste16}" />
 							</actipro:RibbonQuickAccessToolBar.CommonItems>
 
 							<!-- Items already in the toolbar -->
-							<actipro:BarButton Key="Open" Label="Open Document" SmallIcon="/Images/Icons/Open16.png" LargeIcon="/Images/Icons/Open32.png" ToolBarItemVariantBehavior="All" />
-							<actipro:BarButton Key="Save" Label="Save Document" SmallIcon="/Images/Icons/Save16.png" LargeIcon="/Images/Icons/Save32.png" ToolBarItemVariantBehavior="All" />
-							<actipro:BarButton Key="Copy" SmallIcon="/Images/Icons/Copy16.png" />
+							<actipro:BarButton Key="Open" Label="Open Document" SmallIcon="{StaticResource IconOpen16}" LargeIcon="{StaticResource IconOpen32}" ToolBarItemVariantBehavior="All" />
+							<actipro:BarButton Key="Save" Label="Save Document" SmallIcon="{StaticResource IconSave16}" LargeIcon="{StaticResource IconSave32}" ToolBarItemVariantBehavior="All" />
+							<actipro:BarButton Key="Copy" SmallIcon="{StaticResource IconCopy16}" />
 
 						</actipro:RibbonQuickAccessToolBar>
 
@@ -468,8 +468,8 @@ public partial class SampleRootControl : UserControl {
 
 					<actipro:RibbonTabItem Key="Home">
 						<actipro:RibbonGroup Key="Documents">
-							<actipro:BarButton Key="Open" Label="Open Document" SmallIcon="/Images/Icons/Open16.png" LargeIcon="/Images/Icons/Open32.png" ToolBarItemVariantBehavior="All" />
-							<actipro:BarButton Key="Save" Label="Save Document" SmallIcon="/Images/Icons/Save16.png" LargeIcon="/Images/Icons/Save32.png" ToolBarItemVariantBehavior="All" />
+							<actipro:BarButton Key="Open" Label="Open Document" SmallIcon="{StaticResource IconOpen16}" LargeIcon="{StaticResource IconOpen32}" ToolBarItemVariantBehavior="All" />
+							<actipro:BarButton Key="Save" Label="Save Document" SmallIcon="{StaticResource IconSave16}" LargeIcon="{StaticResource IconSave32}" ToolBarItemVariantBehavior="All" />
 						</actipro:RibbonGroup>
 					</actipro:RibbonTabItem>
 

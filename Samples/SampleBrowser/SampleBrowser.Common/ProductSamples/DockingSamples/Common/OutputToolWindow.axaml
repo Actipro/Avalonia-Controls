@@ -4,7 +4,7 @@
 	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
 	xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
 	xmlns:actipro="http://schemas.actiprosoftware.com/avaloniaui"
-	Icon="/Images/Icons/Output16.png"
+	Icon="{StaticResource IconOutput16}"
 	SerializationId="Output"
 	Title="Output"
 	Description="Display application output"

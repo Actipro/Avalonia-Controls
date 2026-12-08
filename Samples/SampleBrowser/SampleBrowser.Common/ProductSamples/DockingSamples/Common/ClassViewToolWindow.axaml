@@ -4,7 +4,7 @@
 	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
 	xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
 	xmlns:actipro="http://schemas.actiprosoftware.com/avaloniaui"
-	Icon="/Images/Icons/ClassView16.png"
+	Icon="{StaticResource IconClassView16}"
 	SerializationId="ClassView"
 	Title="Class View"
 	>
@@ -27,14 +27,14 @@
 		<TreeViewItem>
 			<TreeViewItem.Header>
 				<StackPanel Orientation="Horizontal">
-					<actipro:DynamicImage Source="/Images/Icons/ProjectCSharp16.png" />
+					<actipro:DynamicImage Source="{StaticResource IconProjectCSharp16}" />
 					<TextBlock Text="ControlsSample" />
 				</StackPanel>
 			</TreeViewItem.Header>
 			<TreeViewItem>
 				<TreeViewItem.Header>
 					<StackPanel Orientation="Horizontal">
-						<actipro:DynamicImage Source="/Images/Icons/FolderClosed16.png" />
+						<actipro:DynamicImage Source="{StaticResource IconFolderClosed16}" />
 						<TextBlock Text="Project References" />
 					</StackPanel>
 				</TreeViewItem.Header>
@@ -42,7 +42,7 @@
 			<TreeViewItem>
 				<TreeViewItem.Header>
 					<StackPanel Orientation="Horizontal">
-						<actipro:DynamicImage Source="/Images/Icons/VSObjectNamespace16.png" />
+						<actipro:DynamicImage Source="{StaticResource IconVSObjectNamespace16}" />
 						<TextBlock Text="ActiproSoftware.ProductSamples.DockingSamples" />
 					</StackPanel>
 				</TreeViewItem.Header>
@@ -50,7 +50,7 @@
 			<TreeViewItem>
 				<TreeViewItem.Header>
 					<StackPanel Orientation="Horizontal">
-						<actipro:DynamicImage Source="/Images/Icons/VSObjectNamespace16.png" />
+						<actipro:DynamicImage Source="{StaticResource IconVSObjectNamespace16}" />
 						<TextBlock Text="ActiproSoftware.ProductSamples.FundamentalsSamples" />
 					</StackPanel>
 				</TreeViewItem.Header>
@@ -58,7 +58,7 @@
 			<TreeViewItem>
 				<TreeViewItem.Header>
 					<StackPanel Orientation="Horizontal">
-						<actipro:DynamicImage Source="/Images/Icons/VSObjectNamespace16.png" />
+						<actipro:DynamicImage Source="{StaticResource IconVSObjectNamespace16}" />
 						<TextBlock Text="ActiproSoftware.ProductSamples.SharedSamples" />
 					</StackPanel>
 				</TreeViewItem.Header>
@@ -66,7 +66,7 @@
 				<TreeViewItem>
 					<TreeViewItem.Header>
 					<StackPanel Orientation="Horizontal">
-						<actipro:DynamicImage Source="/Images/Icons/VSObjectNamespace16.png" />
+						<actipro:DynamicImage Source="{StaticResource IconVSObjectNamespace16}" />
 						<TextBlock Text="ActiproSoftware.ProductSamples.ThemesSamples" />
 					</StackPanel>
 				</TreeViewItem.Header>
@@ -74,7 +74,7 @@
 			<TreeViewItem>
 				<TreeViewItem.Header>
 					<StackPanel Orientation="Horizontal">
-						<actipro:DynamicImage Source="/Images/Icons/VSObjectNamespace16.png" />
+						<actipro:DynamicImage Source="{StaticResource IconVSObjectNamespace16}" />
 						<TextBlock Text="ActiproSoftware.SampleBrowser" />
 					</StackPanel>
 				</TreeViewItem.Header>

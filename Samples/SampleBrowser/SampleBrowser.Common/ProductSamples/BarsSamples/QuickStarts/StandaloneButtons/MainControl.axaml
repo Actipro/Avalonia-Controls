@@ -32,8 +32,8 @@
 						<Style Selector=":is(actipro|BarButton)">
 							<Setter Property="HorizontalAlignment" Value="Center" />
 							<Setter Property="VerticalAlignment" Value="Top" />
-							<Setter Property="LargeIcon" Value="/Images/Icons/Paste32.png" />
-							<Setter Property="SmallIcon" Value="/Images/Icons/Paste16.png" />
+							<Setter Property="LargeIcon" Value="{StaticResource IconPaste32}" />
+							<Setter Property="SmallIcon" Value="{StaticResource IconPaste16}" />
 							<Setter Property="Key" Value="{Binding #buttonsKeyTextBox.Text}" />
 							<Setter Property="Label" Value="{Binding #buttonsLabelTextBox.Text}" />
 							<Setter Property="VariantSize" Value="{Binding #buttonsVariantSizeComboBox.SelectedItem}" />
@@ -42,8 +42,8 @@
 						<Style Selector=":is(actipro|BarPopupButton)">
 							<Setter Property="HorizontalAlignment" Value="Center" />
 							<Setter Property="VerticalAlignment" Value="Top" />
-							<Setter Property="LargeIcon" Value="/Images/Icons/Paste32.png" />
-							<Setter Property="SmallIcon" Value="/Images/Icons/Paste16.png" />
+							<Setter Property="LargeIcon" Value="{StaticResource IconPaste32}" />
+							<Setter Property="SmallIcon" Value="{StaticResource IconPaste16}" />
 							<Setter Property="Key" Value="{Binding #buttonsKeyTextBox.Text}" />
 							<Setter Property="Label" Value="{Binding #buttonsLabelTextBox.Text}" />
 							<Setter Property="VariantSize" Value="{Binding #buttonsVariantSizeComboBox.SelectedItem}" />
@@ -172,8 +172,8 @@
 						<Style Selector=":is(actipro|BarButton)">
 							<Setter Property="HorizontalAlignment" Value="Center" />
 							<Setter Property="VerticalAlignment" Value="Top" />
-							<Setter Property="LargeIcon" Value="/Images/Icons/Paste32.png" />
-							<Setter Property="SmallIcon" Value="/Images/Icons/Paste16.png" />
+							<Setter Property="LargeIcon" Value="{StaticResource IconPaste32}" />
+							<Setter Property="SmallIcon" Value="{StaticResource IconPaste16}" />
 							<Setter Property="Key" Value="{Binding #buttonsBackstageKeyTextBox.Text}" />
 							<Setter Property="Label" Value="{Binding #buttonsBackstageLabelTextBox.Text}" />
 							<Setter Property="IsEnabled" Value="{Binding #buttonsBackstageIsEnabledCheckBox.IsChecked}" />
@@ -182,8 +182,8 @@
 						<Style Selector=":is(actipro|BarPopupButton)">
 							<Setter Property="HorizontalAlignment" Value="Center" />
 							<Setter Property="VerticalAlignment" Value="Top" />
-							<Setter Property="LargeIcon" Value="/Images/Icons/Paste32.png" />
-							<Setter Property="SmallIcon" Value="/Images/Icons/Paste16.png" />
+							<Setter Property="LargeIcon" Value="{StaticResource IconPaste32}" />
+							<Setter Property="SmallIcon" Value="{StaticResource IconPaste16}" />
 							<Setter Property="Key" Value="{Binding #buttonsBackstageKeyTextBox.Text}" />
 							<Setter Property="Label" Value="{Binding #buttonsBackstageLabelTextBox.Text}" />
 							<Setter Property="IsEnabled" Value="{Binding #buttonsBackstageIsEnabledCheckBox.IsChecked}" />

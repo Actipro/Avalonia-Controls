@@ -32,7 +32,7 @@
 						<actipro:RibbonTabItem Key="SampleTab">
 							<actipro:RibbonGroup Key="Sample" CanAutoCollapse="False">
 								<actipro:BarSplitButton Key="{x:Static local:BarControlKeys.OpenDocument}"
-									LargeIcon="/Images/Icons/Open32.png" SmallIcon="/Images/Icons/Open16.png"
+									LargeIcon="{StaticResource IconOpen32}" SmallIcon="{StaticResource IconOpen16}"
 									ToolBarItemVariantBehavior="All"
 									ToolTip.Tip="The recent documents in this popup menu are dynamically generated.">
 									<actipro:BarSplitButton.Items>
@@ -40,7 +40,7 @@
 									</actipro:BarSplitButton.Items>
 								</actipro:BarSplitButton>
 								<actipro:BarPopupButton Key="{x:Static local:BarControlKeys.DynamicPopupButton}" Label="Popup Button with Dynamic Menu"
-									LargeIcon="/Images/Icons/QuickStart32.png" SmallIcon="/Images/Icons/QuickStart16.png"
+									LargeIcon="{StaticResource IconQuickStart32}" SmallIcon="{StaticResource IconQuickStart16}"
 									ToolBarItemVariantBehavior="All"
 									ToolTip.Tip="The menu of this popup button is dynamically generated when the popup is opened.">
 									<actipro:BarPopupButton.Items>
@@ -51,7 +51,7 @@
 
 							<actipro:RibbonGroup Key="SimplifiedLayoutOverflow" CanAutoCollapse="False">
 								<actipro:BarPopupButton Key="{x:Static local:BarControlKeys.DynamicPopupOverflowButton}" Label="Popup Button Overflowed in Simplified Layout"
-									LargeIcon="/Images/Icons/QuickStartGreen32.png" SmallIcon="/Images/Icons/QuickStartGreen16.png"
+									LargeIcon="{StaticResource IconQuickStartGreen32}" SmallIcon="{StaticResource IconQuickStartGreen16}"
 									ToolBarItemCollapseBehavior="Always"
 									ToolTip.Tip="This button overflows as a standard menu when using simplified layout and menu items are dynamically generated when opened.">
 									<actipro:BarPopupButton.Items>
@@ -72,14 +72,14 @@
 							-->
 							<actipro:BarMenuFlyout actipro:BarControlService.RootBarControl="{Binding #xamlRibbon}">
 								<actipro:BarSplitMenuItem Key="{x:Static local:BarControlKeys.OpenDocument}"
-									LargeIcon="/Images/Icons/Open32.png" SmallIcon="/Images/Icons/Open16.png"
+									LargeIcon="{StaticResource IconOpen32}" SmallIcon="{StaticResource IconOpen16}"
 									ToolTip.Tip="The recent documents in this popup menu are dynamically generated.">
 									<actipro:BarSplitMenuItem.Items>
 										<actipro:BarMenuItem Key="{x:Static local:BarControlKeys.PlaceholderChild}" />
 									</actipro:BarSplitMenuItem.Items>
 								</actipro:BarSplitMenuItem>
 								<actipro:BarMenuItem Key="{x:Static local:BarControlKeys.DynamicPopupButton}" Label="Popup Button with Dynamic Menu"
-									LargeIcon="/Images/Icons/QuickStart32.png" SmallIcon="/Images/Icons/QuickStart16.png"
+									LargeIcon="{StaticResource IconQuickStart32}" SmallIcon="{StaticResource IconQuickStart16}"
 									ToolTip.Tip="The menu of this popup button is dynamically generated when the popup is opened.">
 									<actipro:BarMenuItem.Items>
 										<actipro:BarMenuItem Key="{x:Static local:BarControlKeys.PlaceholderChild}" />

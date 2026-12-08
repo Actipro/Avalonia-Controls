@@ -32,7 +32,7 @@ public partial class MainControl : UserControl {
 			TabRowToolBar = new RibbonTabRowToolBarViewModel() {
 				Items = {
 					new BarButtonViewModel("Share") {
-						SmallIcon = ImageLoader.GetIcon("Share16.png"),
+						SmallIcon = ImageLoader.GetIcon("IconShare16"),
 					},
 				}
 			},
@@ -43,13 +43,13 @@ public partial class MainControl : UserControl {
 						new RibbonGroupViewModel("Documents") {
 							Items = {
 								new BarButtonViewModel("Open", "Open Document", DisabledCommand) {
-									LargeIcon = ImageLoader.GetIcon("Open32.png"),
-									SmallIcon = ImageLoader.GetIcon("Open16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconOpen32"),
+									SmallIcon = ImageLoader.GetIcon("IconOpen16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 								},
 								new BarButtonViewModel("Save", "Save Document", DisabledCommand) {
-									LargeIcon = ImageLoader.GetIcon("Save32.png"),
-									SmallIcon = ImageLoader.GetIcon("Save16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconSave32"),
+									SmallIcon = ImageLoader.GetIcon("IconSave16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 								},
 							},

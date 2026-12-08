@@ -37,14 +37,14 @@
 							<actipro:RibbonQuickAccessToolBar>
 
 								<actipro:RibbonQuickAccessToolBar.CommonItems>
-									<actipro:BarButton Key="Cut" SmallIcon="/Images/Icons/Cut16.png" ToolBarItemVariantBehavior="All" ToolTip.Tip="Removes the selection and puts it on the Clipboard so you can paste it elsewhere." />
-									<actipro:BarButton Key="Copy" SmallIcon="/Images/Icons/Copy16.png" ToolBarItemVariantBehavior="All" ToolTip.Tip="Puts a copy of the selection on the Clipboard so you can paste it elsewhere." />
-									<actipro:BarButton Key="Paste" SmallIcon="/Images/Icons/Paste16.png" ToolBarItemVariantBehavior="All" ToolTip.Tip="Paste." />
+									<actipro:BarButton Key="Cut" SmallIcon="{StaticResource IconCut16}" ToolBarItemVariantBehavior="All" ToolTip.Tip="Removes the selection and puts it on the Clipboard so you can paste it elsewhere." />
+									<actipro:BarButton Key="Copy" SmallIcon="{StaticResource IconCopy16}" ToolBarItemVariantBehavior="All" ToolTip.Tip="Puts a copy of the selection on the Clipboard so you can paste it elsewhere." />
+									<actipro:BarButton Key="Paste" SmallIcon="{StaticResource IconPaste16}" ToolBarItemVariantBehavior="All" ToolTip.Tip="Paste." />
 								</actipro:RibbonQuickAccessToolBar.CommonItems>
 
-								<actipro:BarButton Key="Cut" SmallIcon="/Images/Icons/Cut16.png" ToolBarItemVariantBehavior="All" ToolTip.Tip="Removes the selection and puts it on the Clipboard so you can paste it elsewhere." />
-								<actipro:BarButton Key="Copy" SmallIcon="/Images/Icons/Copy16.png" ToolBarItemVariantBehavior="All" ToolTip.Tip="Puts a copy of the selection on the Clipboard so you can paste it elsewhere." />
-								<actipro:BarButton Key="Paste" SmallIcon="/Images/Icons/Paste16.png" ToolBarItemVariantBehavior="All" ToolTip.Tip="Paste." />
+								<actipro:BarButton Key="Cut" SmallIcon="{StaticResource IconCut16}" ToolBarItemVariantBehavior="All" ToolTip.Tip="Removes the selection and puts it on the Clipboard so you can paste it elsewhere." />
+								<actipro:BarButton Key="Copy" SmallIcon="{StaticResource IconCopy16}" ToolBarItemVariantBehavior="All" ToolTip.Tip="Puts a copy of the selection on the Clipboard so you can paste it elsewhere." />
+								<actipro:BarButton Key="Paste" SmallIcon="{StaticResource IconPaste16}" ToolBarItemVariantBehavior="All" ToolTip.Tip="Paste." />
 								
 							</actipro:RibbonQuickAccessToolBar>
 
@@ -52,10 +52,10 @@
 						<actipro:RibbonTabItem Key="Home">
 							<actipro:RibbonGroup Key="Serialization">
 								<actipro:RibbonControlGroup ItemVariantBehavior="AlwaysLarge" SeparatorMode="Always">
-									<actipro:BarButton Key="SaveLayout" Command="{Binding XamlSaveLayoutCommand}" SmallIcon="/Images/Icons/Save16.png" LargeIcon="/Images/Icons/Save32.png" ToolBarItemVariantBehavior="All" ToolTip.Tip="Serializes the current Ribbon configuration to a string that can be restored later." />
-									<actipro:BarButton Key="RestoreLayout" Command="{Binding XamlRestoreLayoutCommand}" SmallIcon="/Images/Icons/Open16.png" LargeIcon="/Images/Icons/Open32.png" ToolBarItemVariantBehavior="All" ToolTip.Tip="Deserializes a previously saved configuration and applies it to the Ribbon." />
+									<actipro:BarButton Key="SaveLayout" Command="{Binding XamlSaveLayoutCommand}" SmallIcon="{StaticResource IconSave16}" LargeIcon="{StaticResource IconSave32}" ToolBarItemVariantBehavior="All" ToolTip.Tip="Serializes the current Ribbon configuration to a string that can be restored later." />
+									<actipro:BarButton Key="RestoreLayout" Command="{Binding XamlRestoreLayoutCommand}" SmallIcon="{StaticResource IconOpen16}" LargeIcon="{StaticResource IconOpen32}" ToolBarItemVariantBehavior="All" ToolTip.Tip="Deserializes a previously saved configuration and applies it to the Ribbon." />
 								</actipro:RibbonControlGroup>
-								<actipro:BarButton Key="RestoreOriginal" KeyTipText="O" Command="{Binding XamlRestoreOriginalCommand}" SmallIcon="/Images/Icons/OpenMono16.png" LargeIcon="/Images/Icons/OpenMono32.png" ToolBarItemVariantBehavior="All" ToolTip.Tip="Deserializes the original configuration and applies it to the Ribbon." />
+								<actipro:BarButton Key="RestoreOriginal" KeyTipText="O" Command="{Binding XamlRestoreOriginalCommand}" SmallIcon="{StaticResource IconOpenMono16}" LargeIcon="{StaticResource IconOpenMono32}" ToolBarItemVariantBehavior="All" ToolTip.Tip="Deserializes the original configuration and applies it to the Ribbon." />
 							</actipro:RibbonGroup>
 						</actipro:RibbonTabItem>
 
@@ -204,9 +204,9 @@ public partial class SampleRootControl : UserControl {
 	/// </summary>
 	private static void CreateRibbonViewModel() {
 		// Initialize the controls to be used by the ribbon (alternatively, use a BarManager instance)
-		_mvvmControls[BarControlKeys.Cut] = new BarButtonViewModel(BarControlKeys.Cut) { SmallIcon = ImageLoader.GetIcon("Cut16.png") };
-		_mvvmControls[BarControlKeys.Copy] = new BarButtonViewModel(BarControlKeys.Copy) { SmallIcon = ImageLoader.GetIcon("Copy16.png") };
-		_mvvmControls[BarControlKeys.Paste] = new BarButtonViewModel(BarControlKeys.Paste) { SmallIcon = ImageLoader.GetIcon("Paste16.png") };
+		_mvvmControls[BarControlKeys.Cut] = new BarButtonViewModel(BarControlKeys.Cut) { SmallIcon = ImageLoader.GetIcon("IconCut16") };
+		_mvvmControls[BarControlKeys.Copy] = new BarButtonViewModel(BarControlKeys.Copy) { SmallIcon = ImageLoader.GetIcon("IconCopy16") };
+		_mvvmControls[BarControlKeys.Paste] = new BarButtonViewModel(BarControlKeys.Paste) { SmallIcon = ImageLoader.GetIcon("IconPaste16") };
 		...
 
 		return new RibbonViewModel() {

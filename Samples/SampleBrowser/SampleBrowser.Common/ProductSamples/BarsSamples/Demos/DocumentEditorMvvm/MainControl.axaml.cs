@@ -185,7 +185,7 @@ Some things to try in this demo...
 											Content = new DynamicImage() {
 												Width = 16,
 												Height = 16,
-												Source = ImageLoader.GetIcon("ApplicationButtonDefault16.png")
+												Source = ImageLoader.GetIcon("IconApplicationButtonDefault16")
 											}
 										};
 									}
@@ -216,7 +216,7 @@ Some things to try in this demo...
 									? new RibbonFooterViewModel() {
 										Kind = RibbonFooterKind.Warning,
 										Content = new RibbonFooterSimpleContentViewModel() {
-											Icon = ImageLoader.GetIcon("InformationClear16.png"),
+											Icon = ImageLoader.GetIcon("IconInformationClear16"),
 											Text = "Actipro Bars contains everything you need to implement modern ribbon, toolbar, and menu interfaces in your apps.",
 										}
 									} : null));

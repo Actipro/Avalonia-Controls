@@ -4,7 +4,7 @@
 	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
 	xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
 	xmlns:actipro="http://schemas.actiprosoftware.com/avaloniaui"
-	Icon="/Images/Icons/FindResults16.png"
+	Icon="{StaticResource IconFindResults16}"
 	SerializationId="FindResults"
 	Title="Find Results"
 	Description="Displays the results of a Find or Replace operation"

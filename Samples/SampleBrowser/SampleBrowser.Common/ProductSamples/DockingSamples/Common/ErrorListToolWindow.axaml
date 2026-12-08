@@ -6,7 +6,7 @@
 	xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
 	xmlns:actipro="http://schemas.actiprosoftware.com/avaloniaui"
 	xmlns:sampleCommon="using:ActiproSoftware.ProductSamples.DockingSamples.Common"
-	Icon="/Images/Icons/ErrorList16.png"
+	Icon="{StaticResource IconErrorList16}"
 	SerializationId="ErrorList"
 	Title="Error List"
 	Description="Sample tool window showing simulated errors"

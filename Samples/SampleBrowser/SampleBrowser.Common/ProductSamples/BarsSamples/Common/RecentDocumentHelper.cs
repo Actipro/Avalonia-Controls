@@ -93,13 +93,13 @@ public static class RecentDocumentHelper {
 		switch (fileExt) {
 			case ".RTF":
 				description = "Rich-text file";
-				smallIcon = ImageLoader.GetIcon("RichTextDocument16.png");
-				largeIcon = ImageLoader.GetIcon("RichTextDocument32.png");
+				smallIcon = ImageLoader.GetIcon("IconRichTextDocument16");
+				largeIcon = ImageLoader.GetIcon("IconRichTextDocument32");
 				break;
 			default:
 				description = fileExt[1..] + " file";
-				smallIcon = ImageLoader.GetIcon("BlankPage16.png");
-				largeIcon = ImageLoader.GetIcon("BlankPage32.png");
+				smallIcon = ImageLoader.GetIcon("IconBlankPage16");
+				largeIcon = ImageLoader.GetIcon("IconBlankPage32");
 				break;
 		}
 	}

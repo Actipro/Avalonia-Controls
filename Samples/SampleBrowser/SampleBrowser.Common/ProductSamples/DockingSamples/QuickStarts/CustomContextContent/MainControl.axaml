@@ -54,7 +54,7 @@
 					<actipro:Workspace>
 						<actipro:TabbedMdiHost>
 							<actipro:TabbedMdiContainer>
-								<actipro:DocumentWindow Title="Document" Icon="/Images/Icons/TextDocument16.png">
+								<actipro:DocumentWindow Title="Document" Icon="{StaticResource IconTextDocument16}">
 									<TextBlock Margin="10" Text="Dock the &quot;Status&quot; tool window in the MDI area to see the indicator in the document tab (Tabbed MDI) or title bar (Standard MDI)." TextWrapping="Wrap" TextTrimming="WordEllipsis" />
 								</actipro:DocumentWindow>
 							</actipro:TabbedMdiContainer>
@@ -65,7 +65,7 @@
 
 						<actipro:ToolWindow x:Name="statusToolWindow"
 							Title="Status"
-							Icon="/Images/Icons/Properties16.png"
+							Icon="{StaticResource IconProperties16}"
 							AutoHideTabContextContentTemplate="{StaticResource StatusIconDataTemplate}"
 							StandardMdiTitleBarContextContentTemplate="{StaticResource StatusIconDataTemplate}"
 							TabbedMdiTabContextContentTemplate="{StaticResource StatusIconDataTemplate}"
@@ -80,7 +80,7 @@
 							<TextBox Margin="10" BorderThickness="0" Padding="0" IsReadOnly="True" Text="This tool window contains a custom indicator that shows up in tool window tabs, tool window container title bars, auto-hide tabs, standard MDI title bars, and tabbed MDI tabs.  The approval indicator's state is controlled by the boolean value in the view-model.  Use the CheckBox in the Sample Options to change the approval indicator's state." TextWrapping="Wrap" />
 						</actipro:ToolWindow>
 
-						<actipro:ToolWindow Title="Normal" Icon="/Images/Icons/Properties16.png">
+						<actipro:ToolWindow Title="Normal" Icon="{StaticResource IconProperties16}">
 							<TextBlock Margin="10" Focusable="True" Text="This is a normal tool window with no special tab UI." TextWrapping="Wrap" TextTrimming="WordEllipsis" />
 						</actipro:ToolWindow>
 

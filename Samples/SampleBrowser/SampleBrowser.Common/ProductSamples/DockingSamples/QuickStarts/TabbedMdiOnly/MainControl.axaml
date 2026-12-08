@@ -55,18 +55,18 @@ The TabbedMdiHostEmptyContentTemplate property can be set to a DataTemplate that
 
 							<actipro:TabbedMdiContainer>
 								<actipro:DocumentWindow Title="Document1.txt" Description="Text document" FileName="Document1.txt"
-														Icon="/Images/Icons/TextDocument16.png" TabbedMdiLayoutKind="Pinned">
+														Icon="{StaticResource IconTextDocument16}" TabbedMdiLayoutKind="Pinned">
 									<TextBox BorderThickness="0" Text="The first document, which is initially a 'pinned' tab." TextWrapping="Wrap" />
 								</actipro:DocumentWindow>
 
 								<actipro:DocumentWindow Title="Document2.txt" Description="Text document" FileName="Document2.txt"
-														Icon="/Images/Icons/TextDocument16.png">
+														Icon="{StaticResource IconTextDocument16}">
 									<TextBox BorderThickness="0" Text="The second document." TextWrapping="Wrap" />
 								</actipro:DocumentWindow>
 
 								<actipro:DocumentWindow x:Name="document3DocumentWindow" IsReadOnly="True"
 														Title="Document3.txt" Description="Text document" FileName="Document3.txt"
-														Icon="/Images/Icons/TextDocument16.png">
+														Icon="{StaticResource IconTextDocument16}">
 									<Grid>
 										<Grid.RowDefinitions>
 											<RowDefinition Height="Auto" />
@@ -80,7 +80,7 @@ The TabbedMdiHostEmptyContentTemplate property can be set to a DataTemplate that
 								</actipro:DocumentWindow>
 
 								<actipro:DocumentWindow Title="Document4.txt" Description="Text document" FileName="Document4.txt"
-														Icon="/Images/Icons/TextDocument16.png" TabbedMdiLayoutKind="Preview">
+														Icon="{StaticResource IconTextDocument16}" TabbedMdiLayoutKind="Preview">
 									<TextBox BorderThickness="0" Text="The fourth document, which is initially a 'preview' tab." TextWrapping="Wrap" />
 								</actipro:DocumentWindow>
 							</actipro:TabbedMdiContainer>

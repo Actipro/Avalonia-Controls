@@ -44,8 +44,8 @@ public partial class MainControl : UserControl {
 									InputGesture = TextBox.PasteGesture,
 									Title = null,
 									Description = "When the header is undefined (null), the label is used as the header.",
-									LargeIcon = ImageLoader.GetIcon("QuickStart32.png"),
-									SmallIcon = ImageLoader.GetIcon("QuickStart16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconQuickStart32"),
+									SmallIcon = ImageLoader.GetIcon("IconQuickStart16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 								},
 

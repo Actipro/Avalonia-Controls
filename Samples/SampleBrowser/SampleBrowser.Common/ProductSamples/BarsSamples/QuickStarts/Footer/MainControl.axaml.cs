@@ -46,7 +46,7 @@ public partial class MainControl : UserControl {
 					//   with an image to the left of a text message
 					Content = new RibbonFooterSimpleContentViewModel() {
 						Text = "The footer can be set to any content and is great for tips or notifications.",
-						Icon = ImageLoader.GetIcon("InformationClear16.png"),
+						Icon = ImageLoader.GetIcon("IconInformationClear16"),
 					},
 
 					Kind = BasicUsageOptions.FooterKind,
@@ -70,7 +70,7 @@ public partial class MainControl : UserControl {
 				IsCustomizeButtonVisible = false,
 				Items = {
 					new BarButtonViewModel("Save", "Save Document", DisabledCommand) {
-						SmallIcon = ImageLoader.GetIcon("Save16.png"),
+						SmallIcon = ImageLoader.GetIcon("IconSave16"),
 					},
 				},
 			},
@@ -80,13 +80,13 @@ public partial class MainControl : UserControl {
 						new RibbonGroupViewModel("Documents") {
 							Items = {
 								new BarButtonViewModel("Open", "Open Document", DisabledCommand) {
-									LargeIcon = ImageLoader.GetIcon("Open32.png"),
-									SmallIcon = ImageLoader.GetIcon("Open16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconOpen32"),
+									SmallIcon = ImageLoader.GetIcon("IconOpen16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 								},
 								new BarButtonViewModel("Save", "Save Document", DisabledCommand) {
-									LargeIcon = ImageLoader.GetIcon("Save32.png"),
-									SmallIcon = ImageLoader.GetIcon("Save16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconSave32"),
+									SmallIcon = ImageLoader.GetIcon("IconSave16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 								},
 							},
@@ -111,7 +111,7 @@ public partial class MainControl : UserControl {
 				IsCustomizeButtonVisible = false,
 				Items = {
 					new BarButtonViewModel("Save", "Save Document", DisabledCommand) {
-						SmallIcon = ImageLoader.GetIcon("Save16.png"),
+						SmallIcon = ImageLoader.GetIcon("IconSave16"),
 					},
 				},
 			},
@@ -121,20 +121,20 @@ public partial class MainControl : UserControl {
 						new RibbonGroupViewModel("Documents") {
 							Items = {
 								new BarButtonViewModel("Open", "Open Document", DisabledCommand) {
-									LargeIcon = ImageLoader.GetIcon("Open32.png"),
-									SmallIcon = ImageLoader.GetIcon("Open16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconOpen32"),
+									SmallIcon = ImageLoader.GetIcon("IconOpen16"),
 								},
 								new BarButtonViewModel("Save", "Save Document", DisabledCommand) {
-									LargeIcon = ImageLoader.GetIcon("Save32.png"),
-									SmallIcon = ImageLoader.GetIcon("Save16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconSave32"),
+									SmallIcon = ImageLoader.GetIcon("IconSave16"),
 								},
 							},
 						},
 						new RibbonGroupViewModel("Sample") {
 							Items = {
 								new BarButtonViewModel("ShowFooter", InfoBarUsageOptions.ShowFooterMvvmCommand) {
-									LargeIcon = ImageLoader.GetIcon("QuickStart32.png"),
-									SmallIcon = ImageLoader.GetIcon("QuickStart16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconQuickStart32"),
+									SmallIcon = ImageLoader.GetIcon("IconQuickStart16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 								},
 							}

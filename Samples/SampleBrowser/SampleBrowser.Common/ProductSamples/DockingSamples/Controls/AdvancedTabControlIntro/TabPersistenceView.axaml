@@ -1,0 +1,34 @@
+<UserControl
+	xmlns="https://github.com/avaloniaui"
+	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+	xmlns:actipro="http://schemas.actiprosoftware.com/avaloniaui"
+	xmlns:local="using:ActiproSoftware.ProductSamples.DockingSamples.Controls.AdvancedTabControlIntro"
+	x:Class="ActiproSoftware.ProductSamples.DockingSamples.Controls.AdvancedTabControlIntro.TabPersistenceView"
+	x:DataType="actipro:AdvancedTabItem"
+	>
+
+	<StackPanel Margin="20" Spacing="8">
+		<CheckBox IsThreeState="True" IsChecked="{Binding IsContentPersistent, Mode=TwoWay}">Persist content</CheckBox>
+		<Separator />
+		<TextBlock>
+			<TextBlock.Text>
+				<MultiBinding Converter="{x:Static local:TabPersistenceView.ResolvePersistenceConverter}" StringFormat="Resolved IsContentPersistent: {0}">
+					<Binding Path="IsContentPersistent" />
+					<Binding Path="$parent[actipro:AdvancedTabControl].IsTabContentPersistent" />
+				</MultiBinding>
+			</TextBlock.Text>
+		</TextBlock>
+		<TextBlock x:Name="loadedAt" />
+		<TextBlock x:Name="lastAttachedAt" />
+		<Separator />
+		<TextBlock TextWrapping="Wrap">
+			<Span>Persistent tab content remains loaded and attached to the visual tree even when the tab is not selected.  The </Span>
+			<Span FontWeight="DemiBold">AdvancedTabControl.IsTabContentPersistent</Span>
+			<Span> property sets the default value for all tabs.  Individual tabs can override the default setting by explicitly changing </Span>
+			<Span FontWeight="DemiBold">AdvancedTabItem.IsContentPersistent</Span>
+			<Span> from null to either true or false.</Span>
+		</TextBlock>
+		<TextBlock TextWrapping="Wrap" Text="A run-time change in resolved tab persistence will re-attach the view to a different content presenter without reloading the content, but this change can temporarily affect inherited properties." />
+	</StackPanel>
+
+</UserControl>

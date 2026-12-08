@@ -16,7 +16,7 @@ public class ImageDocumentItemViewModel : DocumentItemViewModel {
 
 	public ImageDocumentItemViewModel() {
 		Description = "Image document";
-		Icon = ImageLoader.GetIcon("Picture16.png");
+		Icon = ImageLoader.GetIcon("IconPicture16");
 	}
 
 	// --------------------------------------------------------------------------------------------------

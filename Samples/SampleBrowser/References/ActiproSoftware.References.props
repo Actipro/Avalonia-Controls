@@ -2,7 +2,7 @@
 <Project>
 
 	<PropertyGroup>
-		<ActiproVersion>26.2.0</ActiproVersion>
+		<ActiproVersion>26.2.1</ActiproVersion>
 	</PropertyGroup>
 	
 	<ItemGroup>

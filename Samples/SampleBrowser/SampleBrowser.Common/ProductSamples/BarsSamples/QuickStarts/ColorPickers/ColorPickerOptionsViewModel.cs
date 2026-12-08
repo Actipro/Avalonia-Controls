@@ -13,7 +13,7 @@ namespace ActiproSoftware.ProductSamples.BarsSamples.QuickStarts.ColorPickers;
 public class ColorPickerOptionsViewModel : ObservableObjectBase {
 
 	private bool _areSurroundingSeparatorsAllowed = true;
-	private string _baseImageSmall = "FontColor16.png";
+	private string _baseImageSmall = "IconFontColor16";
 	private bool _canCategorizeOnMenu = true;
 	private bool _canFilterOnMenu = false;
 	private Color _livePreviewColor = Colors.Transparent;
@@ -44,7 +44,7 @@ public class ColorPickerOptionsViewModel : ObservableObjectBase {
 	private void RefreshSmallIcon() {
 		// Update the Font image to show the selected color
 		var color = SelectedColor;
-		SmallIcon = CreateBitmapImageWithColorBar(color, BaseImageSmall);
+		SmallIcon = CreateIconImageWithColorBar(color, BaseImageSmall);
 	}
 
 	// --------------------------------------------------------------------------------------------------
@@ -105,10 +105,10 @@ public class ColorPickerOptionsViewModel : ObservableObjectBase {
 	/// Creates an <see cref="IImage"/> where a color bar is added to a pre-defined image.
 	/// </summary>
 	/// <param name="color">The color to be used when rendering the color bar.</param>
-	/// <param name="fileName">The name of the file resource which defines the base image.</param>
-	protected static IImage? CreateBitmapImageWithColorBar(Color color, string fileName) {
+	/// <param name="resourceKey">The resource key for the base image.</param>
+	protected static IImage? CreateIconImageWithColorBar(Color color, string resourceKey) {
 		// Load the base image
-		var image = ImageLoader.GetIcon(fileName);
+		var image = ImageLoader.GetIcon(resourceKey);
 		if (image is not null) {
 
 			// Determine the bounds of the color bar

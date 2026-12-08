@@ -4,7 +4,7 @@
 	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
 	xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
 	xmlns:actipro="http://schemas.actiprosoftware.com/avaloniaui"
-	Icon="/Images/Icons/TextDocument16.png"
+	Icon="{StaticResource IconTextDocument16}"
 	>
 
 	<TextBox BorderThickness="0" TextWrapping="Wrap">

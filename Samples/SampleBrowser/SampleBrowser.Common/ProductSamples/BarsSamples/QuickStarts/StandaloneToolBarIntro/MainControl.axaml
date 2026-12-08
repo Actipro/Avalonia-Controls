@@ -36,29 +36,29 @@
 					actipro:KeyTipService.IsRootKeyTipScope="{Binding #basicUsageSupportsKeyTipsCheckBox.IsChecked}"
 					>
 
-					<actipro:BarButton Key="Undo" KeyTipText="AZ" SmallIcon="/Images/Icons/Undo16.png" />
-					<actipro:BarButton Key="Redo" KeyTipText="AQ" SmallIcon="/Images/Icons/Redo16.png" />
+					<actipro:BarButton Key="Undo" KeyTipText="AZ" SmallIcon="{StaticResource IconUndo16}" />
+					<actipro:BarButton Key="Redo" KeyTipText="AQ" SmallIcon="{StaticResource IconRedo16}" />
 					<actipro:BarSeparator />
-					<actipro:BarButton Key="New" SmallIcon="/Images/Icons/New16.png" ToolBarItemVariantBehavior="AlwaysMedium" />
-					<actipro:BarButton Key="Open" SmallIcon="/Images/Icons/Open16.png" ToolBarItemVariantBehavior="AlwaysMedium" />
-					<actipro:BarButton Key="Save" SmallIcon="/Images/Icons/Save16.png" ToolBarItemVariantBehavior="AlwaysMedium" />
+					<actipro:BarButton Key="New" SmallIcon="{StaticResource IconNew16}" ToolBarItemVariantBehavior="AlwaysMedium" />
+					<actipro:BarButton Key="Open" SmallIcon="{StaticResource IconOpen16}" ToolBarItemVariantBehavior="AlwaysMedium" />
+					<actipro:BarButton Key="Save" SmallIcon="{StaticResource IconSave16}" ToolBarItemVariantBehavior="AlwaysMedium" />
 					<actipro:BarSeparator />
-					<actipro:BarButton Key="Cut" KeyTipText="X" SmallIcon="/Images/Icons/Cut16.png" />
-					<actipro:BarButton Key="Copy" KeyTipText="C" SmallIcon="/Images/Icons/Copy16.png" />
-					<actipro:BarSplitButton Key="PasteMenu" KeyTipText="V" Label="Paste" SmallIcon="/Images/Icons/Paste16.png">
-						<actipro:BarMenuItem Key="Paste" SmallIcon="/Images/Icons/Paste16.png" />
-						<actipro:BarMenuItem Key="PasteSpecial" KeyTipText="S" SmallIcon="/Images/Icons/PasteSpecial16.png" />
+					<actipro:BarButton Key="Cut" KeyTipText="X" SmallIcon="{StaticResource IconCut16}" />
+					<actipro:BarButton Key="Copy" KeyTipText="C" SmallIcon="{StaticResource IconCopy16}" />
+					<actipro:BarSplitButton Key="PasteMenu" KeyTipText="V" Label="Paste" SmallIcon="{StaticResource IconPaste16}">
+						<actipro:BarMenuItem Key="Paste" SmallIcon="{StaticResource IconPaste16}" />
+						<actipro:BarMenuItem Key="PasteSpecial" KeyTipText="S" SmallIcon="{StaticResource IconPasteSpecial16}" />
 					</actipro:BarSplitButton>
-					<actipro:BarButton Key="FormatPainter" SmallIcon="/Images/Icons/FormatPainter16.png" />
+					<actipro:BarButton Key="FormatPainter" SmallIcon="{StaticResource IconFormatPainter16}" />
 					<actipro:BarSeparator />
-					<actipro:BarButton Key="Bold" KeyTipText="1" SmallIcon="/Images/Icons/Bold16.png" />
-					<actipro:BarButton Key="Italic" KeyTipText="3" SmallIcon="/Images/Icons/Italic16.png" />
-					<actipro:BarButton Key="Underline" KeyTipText="2" SmallIcon="/Images/Icons/Underline16.png" />
+					<actipro:BarButton Key="Bold" KeyTipText="1" SmallIcon="{StaticResource IconBold16}" />
+					<actipro:BarButton Key="Italic" KeyTipText="3" SmallIcon="{StaticResource IconItalic16}" />
+					<actipro:BarButton Key="Underline" KeyTipText="2" SmallIcon="{StaticResource IconUnderline16}" />
 					<actipro:BarSeparator />
-					<actipro:BarButton Key="IncreaseFontSize" KeyTipText="FG" SmallIcon="/Images/Icons/GrowFont16.png" />
-					<actipro:BarButton Key="DecreaseFontSize" KeyTipText="FK" SmallIcon="/Images/Icons/ShrinkFont16.png" />
-					<actipro:BarButton Key="Subscript" KeyTipText="5" SmallIcon="/Images/Icons/Subscript16.png" />
-					<actipro:BarButton Key="Superscript" KeyTipText="6" SmallIcon="/Images/Icons/Superscript16.png" />
+					<actipro:BarButton Key="IncreaseFontSize" KeyTipText="FG" SmallIcon="{StaticResource IconGrowFont16}" />
+					<actipro:BarButton Key="DecreaseFontSize" KeyTipText="FK" SmallIcon="{StaticResource IconShrinkFont16}" />
+					<actipro:BarButton Key="Subscript" KeyTipText="5" SmallIcon="{StaticResource IconSubscript16}" />
+					<actipro:BarButton Key="Superscript" KeyTipText="6" SmallIcon="{StaticResource IconSuperscript16}" />
 
 				</actipro:StandaloneToolBar>
 
@@ -93,8 +93,8 @@
 <actipro:StandaloneToolBar$(HasShadowAttribute)$(ItemSpacingAttribute)$(IsRootKeyTipScopeAttribute)
 	>
 
-	<actipro:BarButton Key="Undo" SmallIcon="/Images/Icons/Undo16.png" />
-	<actipro:BarButton Key="Redo" SmallIcon="/Images/Icons/Redo16.png" />
+	<actipro:BarButton Key="Undo" SmallIcon="{StaticResource IconUndo16}" />
+	<actipro:BarButton Key="Redo" SmallIcon="{StaticResource IconRedo16}" />
 	<actipro:BarSeparator />
 	<actipro:BarButton Key="New" ... ToolBarItemVariantBehavior="AlwaysMedium" />
 	<actipro:BarButton Key="Open" ... ToolBarItemVariantBehavior="AlwaysMedium" />
@@ -148,8 +148,8 @@ public partial class SampleRootControl : UserControl {
 	private static StandaloneToolBarViewModel CreateBasicUsageStandaloneToolBarViewModel() {
 		return new StandaloneToolBarViewModel() {
 			Items = {
-				new BarButtonViewModel("Undo") { KeyTipText = "AZ", SmallIcon = ImageLoader.GetIcon("Undo16.png") },
-				new BarButtonViewModel("Redo") { KeyTipText = "AQ", SmallIcon = ImageLoader.GetIcon("Redo16.png") },
+				new BarButtonViewModel("Undo") { KeyTipText = "AZ", SmallIcon = ImageLoader.GetIcon("IconUndo16") },
+				new BarButtonViewModel("Redo") { KeyTipText = "AQ", SmallIcon = ImageLoader.GetIcon("IconRedo16") },
 				new BarSeparatorViewModel(),
 				new BarButtonViewModel("New") { ... , ToolBarItemVariantBehavior = ItemVariantBehavior.AlwaysMedium },
 				new BarButtonViewModel("Open") { ... , ToolBarItemVariantBehavior = ItemVariantBehavior.AlwaysMedium },
@@ -308,10 +308,10 @@ public partial class SampleRootControl : UserControl {
 								ItemSpacing="0"
 								Theme="{StaticResource {x:Static actipro:BarsMvvmResourceKeys.StandaloneToolBarControlTheme}}"
 								>
-								<actipro:BarButton Key="Undo" SmallIcon="/Images/Icons/Undo16.png" ToolBarItemVariantBehavior="AlwaysMedium" />
-								<actipro:BarButton Key="Redo" SmallIcon="/Images/Icons/Redo16.png" ToolBarItemVariantBehavior="AlwaysMedium" />
+								<actipro:BarButton Key="Undo" SmallIcon="{StaticResource IconUndo16}" ToolBarItemVariantBehavior="AlwaysMedium" />
+								<actipro:BarButton Key="Redo" SmallIcon="{StaticResource IconRedo16}" ToolBarItemVariantBehavior="AlwaysMedium" />
 								<actipro:BarSeparator StandaloneToolBarSeparatorMode="Spacer" />
-								<actipro:BarButton Key="Share" SmallIcon="/Images/Icons/Share16.png" ToolBarItemVariantBehavior="AlwaysMedium" />
+								<actipro:BarButton Key="Share" SmallIcon="{StaticResource IconShare16}" ToolBarItemVariantBehavior="AlwaysMedium" />
 							</actipro:StandaloneToolBar>
 							
 							<TextBox
@@ -337,10 +337,10 @@ public partial class SampleRootControl : UserControl {
 								ItemSpacing="0"
 								Theme="{StaticResource {x:Static actipro:BarsMvvmResourceKeys.StandaloneToolBarControlTheme}}"
 								>
-								<actipro:BarButton Key="Undo" SmallIcon="/Images/Icons/Undo16.png" ToolBarItemVariantBehavior="AlwaysMedium" />
-								<actipro:BarButton Key="Redo" SmallIcon="/Images/Icons/Redo16.png" ToolBarItemVariantBehavior="AlwaysMedium" />
+								<actipro:BarButton Key="Undo" SmallIcon="{StaticResource IconUndo16}" ToolBarItemVariantBehavior="AlwaysMedium" />
+								<actipro:BarButton Key="Redo" SmallIcon="{StaticResource IconRedo16}" ToolBarItemVariantBehavior="AlwaysMedium" />
 								<actipro:BarSeparator />
-								<actipro:BarButton Key="Share" SmallIcon="/Images/Icons/Share16.png" ToolBarItemVariantBehavior="AlwaysMedium" />
+								<actipro:BarButton Key="Share" SmallIcon="{StaticResource IconShare16}" ToolBarItemVariantBehavior="AlwaysMedium" />
 							</actipro:StandaloneToolBar>
 							
 							<TextBox
@@ -383,32 +383,32 @@ public partial class SampleRootControl : UserControl {
 
 			<actipro:StandaloneToolBar HasShadow="True">
 
-				<actipro:BarButton Key="Undo" SmallIcon="/Images/Icons/Undo16.png" />
-				<actipro:BarButton Key="Redo" SmallIcon="/Images/Icons/Redo16.png" />
+				<actipro:BarButton Key="Undo" SmallIcon="{StaticResource IconUndo16}" />
+				<actipro:BarButton Key="Redo" SmallIcon="{StaticResource IconRedo16}" />
 				
 				<actipro:BarSeparator StandaloneToolBarSeparatorMode="Spacer" />
 				
-				<actipro:BarButton Key="Cut" SmallIcon="/Images/Icons/Cut16.png" />
-				<actipro:BarButton Key="Copy" SmallIcon="/Images/Icons/Copy16.png" />
-				<actipro:BarSplitButton Key="PasteMenu" Label="Paste" SmallIcon="/Images/Icons/Paste16.png">
-					<actipro:BarMenuItem Key="Paste" SmallIcon="/Images/Icons/Paste16.png" />
-					<actipro:BarMenuItem Key="PasteSpecial" SmallIcon="/Images/Icons/PasteSpecial16.png" />
+				<actipro:BarButton Key="Cut" SmallIcon="{StaticResource IconCut16}" />
+				<actipro:BarButton Key="Copy" SmallIcon="{StaticResource IconCopy16}" />
+				<actipro:BarSplitButton Key="PasteMenu" Label="Paste" SmallIcon="{StaticResource IconPaste16}">
+					<actipro:BarMenuItem Key="Paste" SmallIcon="{StaticResource IconPaste16}" />
+					<actipro:BarMenuItem Key="PasteSpecial" SmallIcon="{StaticResource IconPasteSpecial16}" />
 				</actipro:BarSplitButton>
 				<actipro:BarSeparator />
-				<actipro:BarButton Key="FormatPainter" SmallIcon="/Images/Icons/FormatPainter16.png" />
+				<actipro:BarButton Key="FormatPainter" SmallIcon="{StaticResource IconFormatPainter16}" />
 				
 				<actipro:BarSeparator StandaloneToolBarSeparatorMode="Spacer" />
 				
-				<actipro:BarButton Key="Bold" SmallIcon="/Images/Icons/Bold16.png" />
-				<actipro:BarButton Key="Italic" SmallIcon="/Images/Icons/Italic16.png" />
-				<actipro:BarButton Key="Underline" SmallIcon="/Images/Icons/Underline16.png" />
+				<actipro:BarButton Key="Bold" SmallIcon="{StaticResource IconBold16}" />
+				<actipro:BarButton Key="Italic" SmallIcon="{StaticResource IconItalic16}" />
+				<actipro:BarButton Key="Underline" SmallIcon="{StaticResource IconUnderline16}" />
 				
 				<actipro:BarSeparator StandaloneToolBarSeparatorMode="Spacer" />
 				
-				<actipro:BarButton Key="IncreaseFontSize" SmallIcon="/Images/Icons/GrowFont16.png" />
-				<actipro:BarButton Key="DecreaseFontSize" SmallIcon="/Images/Icons/ShrinkFont16.png" />
-				<actipro:BarButton Key="Subscript" SmallIcon="/Images/Icons/Subscript16.png" />
-				<actipro:BarButton Key="Superscript" SmallIcon="/Images/Icons/Superscript16.png" />
+				<actipro:BarButton Key="IncreaseFontSize" SmallIcon="{StaticResource IconGrowFont16}" />
+				<actipro:BarButton Key="DecreaseFontSize" SmallIcon="{StaticResource IconShrinkFont16}" />
+				<actipro:BarButton Key="Subscript" SmallIcon="{StaticResource IconSubscript16}" />
+				<actipro:BarButton Key="Superscript" SmallIcon="{StaticResource IconSuperscript16}" />
 
 			</actipro:StandaloneToolBar>
 
@@ -417,32 +417,32 @@ public partial class SampleRootControl : UserControl {
 					<![CDATA[
 <actipro:StandaloneToolBar HasShadow="True">
 
-	<actipro:BarButton Key="Undo" SmallIcon="/Images/Icons/Undo16.png" />
-	<actipro:BarButton Key="Redo" SmallIcon="/Images/Icons/Redo16.png" />
+	<actipro:BarButton Key="Undo" SmallIcon="{StaticResource IconUndo16}" />
+	<actipro:BarButton Key="Redo" SmallIcon="{StaticResource IconRedo16}" />
 
 	<actipro:BarSeparator StandaloneToolBarSeparatorMode="Spacer" />
 
-	<actipro:BarButton Key="Cut" SmallIcon="/Images/Icons/Cut16.png" />
-	<actipro:BarButton Key="Copy" SmallIcon="/Images/Icons/Copy16.png" />
-	<actipro:BarSplitButton Key="PasteMenu" Label="Paste" SmallIcon="/Images/Icons/Paste16.png">
-		<actipro:BarMenuItem Key="Paste" SmallIcon="/Images/Icons/Paste16.png" />
-		<actipro:BarMenuItem Key="PasteSpecial" SmallIcon="/Images/Icons/PasteSpecial16.png" />
+	<actipro:BarButton Key="Cut" SmallIcon="{StaticResource IconCut16}" />
+	<actipro:BarButton Key="Copy" SmallIcon="{StaticResource IconCopy16}" />
+	<actipro:BarSplitButton Key="PasteMenu" Label="Paste" SmallIcon="{StaticResource IconPaste16}">
+		<actipro:BarMenuItem Key="Paste" SmallIcon="{StaticResource IconPaste16}" />
+		<actipro:BarMenuItem Key="PasteSpecial" SmallIcon="{StaticResource IconPasteSpecial16}" />
 	</actipro:BarSplitButton>
 	<actipro:BarSeparator />
-	<actipro:BarButton Key="FormatPainter" SmallIcon="/Images/Icons/FormatPainter16.png" />
+	<actipro:BarButton Key="FormatPainter" SmallIcon="{StaticResource IconFormatPainter16}" />
 
 	<actipro:BarSeparator StandaloneToolBarSeparatorMode="Spacer" />
 
-	<actipro:BarButton Key="Bold" SmallIcon="/Images/Icons/Bold16.png" />
-	<actipro:BarButton Key="Italic" SmallIcon="/Images/Icons/Italic16.png" />
-	<actipro:BarButton Key="Underline" SmallIcon="/Images/Icons/Underline16.png" />
+	<actipro:BarButton Key="Bold" SmallIcon="{StaticResource IconBold16}" />
+	<actipro:BarButton Key="Italic" SmallIcon="{StaticResource IconItalic16}" />
+	<actipro:BarButton Key="Underline" SmallIcon="{StaticResource IconUnderline16}" />
 
 	<actipro:BarSeparator StandaloneToolBarSeparatorMode="Spacer" />
 
-	<actipro:BarButton Key="IncreaseFontSize" SmallIcon="/Images/Icons/GrowFont16.png" />
-	<actipro:BarButton Key="DecreaseFontSize" SmallIcon="/Images/Icons/ShrinkFont16.png" />
-	<actipro:BarButton Key="Subscript" SmallIcon="/Images/Icons/Subscript16.png" />
-	<actipro:BarButton Key="Superscript" SmallIcon="/Images/Icons/Superscript16.png" />
+	<actipro:BarButton Key="IncreaseFontSize" SmallIcon="{StaticResource IconGrowFont16}" />
+	<actipro:BarButton Key="DecreaseFontSize" SmallIcon="{StaticResource IconShrinkFont16}" />
+	<actipro:BarButton Key="Subscript" SmallIcon="{StaticResource IconSubscript16}" />
+	<actipro:BarButton Key="Superscript" SmallIcon="{StaticResource IconSuperscript16}" />
 
 </actipro:StandaloneToolBar>
 					]]>

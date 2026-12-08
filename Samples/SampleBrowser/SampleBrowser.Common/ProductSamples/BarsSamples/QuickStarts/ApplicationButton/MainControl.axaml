@@ -39,7 +39,7 @@
 
 					<actipro:Ribbon.BackstageContent>
 						<actipro:RibbonBackstage>
-							<actipro:RibbonBackstageTabItem Key="Info" SmallIcon="/Images/Icons/HomeMono16.png">
+							<actipro:RibbonBackstageTabItem Key="Info" SmallIcon="{StaticResource IconHomeMono16}">
 								<TextBlock Margin="20" VerticalAlignment="Center" TextAlignment="Center" TextWrapping="Wrap">This Ribbon sample is only used to demonstrate using text labels as the Application Button content and does not define a backstage.</TextBlock>
 							</actipro:RibbonBackstageTabItem>
 						</actipro:RibbonBackstage>
@@ -47,8 +47,8 @@
 
 					<actipro:RibbonTabItem Key="Home">
 						<actipro:RibbonGroup Key="Documents">
-							<actipro:BarButton Key="Open" IsEnabled="False" Label="Open Document" SmallIcon="/Images/Icons/Open16.png" LargeIcon="/Images/Icons/Open32.png" ToolBarItemVariantBehavior="All" />
-							<actipro:BarButton Key="Save" IsEnabled="False" Label="Save Document" SmallIcon="/Images/Icons/Save16.png" LargeIcon="/Images/Icons/Save32.png" ToolBarItemVariantBehavior="All" />
+							<actipro:BarButton Key="Open" IsEnabled="False" Label="Open Document" SmallIcon="{StaticResource IconOpen16}" LargeIcon="{StaticResource IconOpen32}" ToolBarItemVariantBehavior="All" />
+							<actipro:BarButton Key="Save" IsEnabled="False" Label="Save Document" SmallIcon="{StaticResource IconSave16}" LargeIcon="{StaticResource IconSave32}" ToolBarItemVariantBehavior="All" />
 						</actipro:RibbonGroup>
 					</actipro:RibbonTabItem>
 
@@ -165,14 +165,14 @@ public partial class SampleRootControl : UserControl {
 									VerticalAlignment="Center"
 									Stretch="Uniform"
 									StretchDirection="DownOnly"
-									Source="/Images/Icons/ApplicationButtonDefault16.png" />
+									Source="{StaticResource IconApplicationButtonDefault16}" />
 							</actipro:RibbonApplicationButton.Content>
 						</actipro:RibbonApplicationButton>
 					</actipro:Ribbon.ApplicationButtonContent>
 
 					<actipro:Ribbon.BackstageContent>
 						<actipro:RibbonBackstage>
-							<actipro:RibbonBackstageTabItem Key="Info" SmallIcon="/Images/Icons/HomeMono16.png">
+							<actipro:RibbonBackstageTabItem Key="Info" SmallIcon="{StaticResource IconHomeMono16}">
 								<TextBlock Margin="20" VerticalAlignment="Center" TextAlignment="Center" TextWrapping="Wrap">This Ribbon sample is only used to demonstrate using images as the Application Button content and does not define a backstage.</TextBlock>
 							</actipro:RibbonBackstageTabItem>
 						</actipro:RibbonBackstage>
@@ -180,8 +180,8 @@ public partial class SampleRootControl : UserControl {
 
 					<actipro:RibbonTabItem Key="Home">
 						<actipro:RibbonGroup Key="Documents">
-							<actipro:BarButton Key="Open" IsEnabled="False" Label="Open Document" SmallIcon="/Images/Icons/Open16.png" LargeIcon="/Images/Icons/Open32.png" ToolBarItemVariantBehavior="All" />
-							<actipro:BarButton Key="Save" IsEnabled="False" Label="Save Document" SmallIcon="/Images/Icons/Save16.png" LargeIcon="/Images/Icons/Save32.png" ToolBarItemVariantBehavior="All" />
+							<actipro:BarButton Key="Open" IsEnabled="False" Label="Open Document" SmallIcon="{StaticResource IconOpen16}" LargeIcon="{StaticResource IconOpen32}" ToolBarItemVariantBehavior="All" />
+							<actipro:BarButton Key="Save" IsEnabled="False" Label="Save Document" SmallIcon="{StaticResource IconSave16}" LargeIcon="{StaticResource IconSave32}" ToolBarItemVariantBehavior="All" />
 						</actipro:RibbonGroup>
 					</actipro:RibbonTabItem>
 
@@ -202,7 +202,7 @@ public partial class SampleRootControl : UserControl {
 					VerticalAlignment="Center"
 					Stretch="Uniform"
 					StretchDirection="DownOnly"
-					Source="/Images/Icons/ApplicationButtonDefault16.png" />
+					Source="{StaticResource IconApplicationButtonDefault16}" />
 			</actipro:RibbonApplicationButton.Content>
 
 		</actipro:RibbonApplicationButton>
