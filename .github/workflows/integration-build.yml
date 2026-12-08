@@ -32,9 +32,9 @@ jobs:
     - name: Setup .NET
       uses: actions/setup-dotnet@v4
       with:
-        dotnet-version: 9.x
-    - name: Add WASM workload
-      run: dotnet workload install wasm-tools
+        dotnet-version: 10.0.x
+    - name: Restore WebAssembly workloads
+      run: dotnet workload restore ./Samples/SampleBrowser/SampleBrowser.Web/SampleBrowser.Web.csproj
     - name: Run build project
       run: dotnet run --project ./Build/Build.csproj -- --target IntegrationBuild
     - name: Notify Slack
