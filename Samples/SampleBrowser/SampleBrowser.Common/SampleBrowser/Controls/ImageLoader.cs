@@ -1,4 +1,4 @@
-﻿using Avalonia.Markup.Xaml;
+using Avalonia.Markup.Xaml;
 using Avalonia.Platform;
 using System.Reflection;
 
@@ -36,11 +36,19 @@ public static class ImageLoader {
 	// --------------------------------------------------------------------------------------------------
 
 	/// <summary>
-	/// Returns an <see cref="IImage"/> for an icon.
+	/// Returns a shared drawing resource for an icon.
 	/// </summary>
-	/// <param name="fileName">The name of the file in the <c>/Images/Icons</c> folder.</param>
-	public static IImage? GetIcon(string fileName)
-		=> LoadImageResource("/Icons/" + fileName);
+	/// <param name="resourceKey">The icon resource key, such as <c>IconSave32</c>.</param>
+	/// <returns>
+	/// The shared <see cref="DrawingImage"/>, or <c>null</c> when the resource is unavailable or is not a drawing image.
+	/// </returns>
+	public static IImage? GetIcon(string resourceKey) {
+		ArgumentNullException.ThrowIfNull(resourceKey);
+
+		return (Application.Current?.TryGetResource(resourceKey, theme: null, out var resource) == true)
+			? resource as DrawingImage
+			: null;
+	}
 
 	/// <summary>
 	/// Returns an <see cref="IImage"/> for a profile photo.

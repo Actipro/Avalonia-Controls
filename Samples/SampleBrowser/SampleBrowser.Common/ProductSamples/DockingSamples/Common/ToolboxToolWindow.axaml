@@ -4,7 +4,7 @@
 	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
 	xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
 	xmlns:actipro="http://schemas.actiprosoftware.com/avaloniaui"
-	Icon="/Images/Icons/Toolbox16.png"
+	Icon="{StaticResource IconToolbox16}"
 	SerializationId="Toolbox"
 	Title="Toolbox"
 	Description="Displays available controls"

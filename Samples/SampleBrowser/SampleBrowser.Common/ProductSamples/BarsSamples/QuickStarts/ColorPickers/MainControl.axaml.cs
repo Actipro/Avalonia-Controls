@@ -96,8 +96,8 @@ public partial class MainControl : UserControl {
 						new RibbonGroupViewModel("SampleGroup") {
 							Items = {
 								new BarPopupButtonViewModel("ColorPicker") {
-									LargeIcon = ImageLoader.GetIcon("ColorPicker32.png"),
-									SmallIcon = ImageLoader.GetIcon("ColorPicker16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconColorPicker32"),
+									SmallIcon = ImageLoader.GetIcon("IconColorPicker16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 									MenuItems = {
 										(_basicUsageBarGalleryViewModel = new BarGalleryViewModel("ColorPickerGallery") {
@@ -148,8 +148,8 @@ public partial class MainControl : UserControl {
 						new RibbonGroupViewModel("SampleGroup") {
 							Items = {
 								new BarPopupButtonViewModel("ColorPicker") {
-									LargeIcon = ImageLoader.GetIcon("ColorPicker32.png"),
-									SmallIcon = ImageLoader.GetIcon("ColorPicker16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconColorPicker32"),
+									SmallIcon = ImageLoader.GetIcon("IconColorPicker16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 									MenuItems = {
 										new BarGalleryViewModel("ColorPickerGallery") {
@@ -186,8 +186,8 @@ public partial class MainControl : UserControl {
 						new RibbonGroupViewModel("SampleGroup") {
 							Items = {
 								new BarPopupButtonViewModel("ColorPicker") {
-									LargeIcon = ImageLoader.GetIcon("ColorPicker32.png"),
-									SmallIcon = ImageLoader.GetIcon("ColorPicker16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconColorPicker32"),
+									SmallIcon = ImageLoader.GetIcon("IconColorPicker16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 									MenuItems = {
 										new BarGalleryViewModel("ColorPickerGallery") {
@@ -232,8 +232,8 @@ public partial class MainControl : UserControl {
 						new RibbonGroupViewModel("SampleGroup") {
 							Items = {
 								new BarPopupButtonViewModel("ColorPicker") {
-									LargeIcon = ImageLoader.GetIcon("ColorPicker32.png"),
-									SmallIcon = ImageLoader.GetIcon("ColorPicker16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconColorPicker32"),
+									SmallIcon = ImageLoader.GetIcon("IconColorPicker16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 									MenuItems = {
 										new BarGalleryViewModel("ColorPickerGallery") {
@@ -273,8 +273,8 @@ public partial class MainControl : UserControl {
 						new RibbonGroupViewModel("SampleGroup") {
 							Items = {
 								new BarPopupButtonViewModel("ColorPicker") {
-									LargeIcon = ImageLoader.GetIcon("ColorPicker32.png"),
-									SmallIcon = ImageLoader.GetIcon("ColorPicker16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconColorPicker32"),
+									SmallIcon = ImageLoader.GetIcon("IconColorPicker16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 									MenuItems = {
 										new BarGalleryViewModel("ColorPickerGallery") {
@@ -342,8 +342,8 @@ public partial class MainControl : UserControl {
 						new RibbonGroupViewModel("SampleGroup") {
 							Items = {
 								new BarPopupButtonViewModel("ColorPicker") {
-									LargeIcon = ImageLoader.GetIcon("ColorPicker32.png"),
-									SmallIcon = ImageLoader.GetIcon("ColorPicker16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconColorPicker32"),
+									SmallIcon = ImageLoader.GetIcon("IconColorPicker16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 									MenuItems = {
 										new BarGalleryViewModel("ColorPickerGallery") {
@@ -410,7 +410,7 @@ public partial class MainControl : UserControl {
 												}),
 												new BarPopupButtonViewModel("FontColorMoreColors", "More Colors...") {
 													Command = NotImplementedCommand,
-													SmallIcon = ImageLoader.GetIcon("ColorPicker16.png"),
+													SmallIcon = ImageLoader.GetIcon("IconColorPicker16"),
 												}
 											}
 										}),
@@ -442,8 +442,8 @@ public partial class MainControl : UserControl {
 						new RibbonGroupViewModel("Other") {
 							Items = {
 								new BarPopupButtonViewModel("MoreSamples") {
-									LargeIcon = ImageLoader.GetIcon("ColorPicker32.png"),
-									SmallIcon = ImageLoader.GetIcon("ColorPicker16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconColorPicker32"),
+									SmallIcon = ImageLoader.GetIcon("IconColorPicker16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 									MenuItems = {
 										new BarPopupButtonViewModel("MenuItems") {
@@ -462,7 +462,7 @@ public partial class MainControl : UserControl {
 												},
 												new BarPopupButtonViewModel("MenuItemsMoreColors", "More Colors...") {
 													Command = NotImplementedCommand,
-													SmallIcon = ImageLoader.GetIcon("ColorPicker16.png"),
+													SmallIcon = ImageLoader.GetIcon("IconColorPicker16"),
 												}
 											}
 										},
@@ -517,8 +517,8 @@ public partial class MainControl : UserControl {
 						new RibbonGroupViewModel("SampleGroup") {
 							Items = {
 								new BarPopupButtonViewModel("ColorPicker") {
-									LargeIcon = ImageLoader.GetIcon("ColorPicker32.png"),
-									SmallIcon = ImageLoader.GetIcon("ColorPicker16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconColorPicker32"),
+									SmallIcon = ImageLoader.GetIcon("IconColorPicker16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 									MenuItems = {
 
@@ -541,7 +541,7 @@ public partial class MainControl : UserControl {
 										}),
 
 										// Menu item (after)
-										new BarButtonViewModel("MoreColors", "More colors...", NotImplementedCommand) { SmallIcon = ImageLoader.GetIcon("ColorPicker16.png") },
+										new BarButtonViewModel("MoreColors", "More colors...", NotImplementedCommand) { SmallIcon = ImageLoader.GetIcon("IconColorPicker16") },
 
 									}
 								},
@@ -706,7 +706,7 @@ public partial class MainControl : UserControl {
 	/// <summary>
 	/// The options view model for the "Showcase" sample's highlight color picker.
 	/// </summary>
-	public ColorPickerOptionsViewModel ShowcaseHighlightColorOptions { get; } = new ColorPickerOptionsViewModel() { BaseImageSmall = "TextHighlightColor16.png", MinItemLength = 30, SelectedColor = Colors.Yellow };
+	public ColorPickerOptionsViewModel ShowcaseHighlightColorOptions { get; } = new ColorPickerOptionsViewModel() { BaseImageSmall = "IconTextHighlightColor16", MinItemLength = 30, SelectedColor = Colors.Yellow };
 
 	/// <summary>
 	/// The ribbon view model for the "Showcase" MVVM-based sample.

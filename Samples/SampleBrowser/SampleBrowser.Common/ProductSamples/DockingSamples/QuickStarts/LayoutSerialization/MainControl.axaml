@@ -39,7 +39,7 @@
 						<actipro:Workspace>
 							<actipro:TabbedMdiHost x:Name="tabbedMdiHost">
 								<actipro:TabbedMdiContainer>
-									<actipro:DocumentWindow SerializationId="LayoutDataDocument" Title="Saved Layout XML" Icon="/Images/Icons/TextDocument16.png" CanClose="False">
+									<actipro:DocumentWindow SerializationId="LayoutDataDocument" Title="Saved Layout XML" Icon="{StaticResource IconTextDocument16}" CanClose="False">
 									<ScrollViewer Margin="4" HorizontalScrollBarVisibility="Auto">
 										<SelectableTextBlock x:Name="layoutXmlTextBlock" Classes="theme-text-code size-xs" sampleBrowser:CodeTextBlockProperties.CodeLanguage="Xml" />
 									</ScrollViewer>
@@ -49,7 +49,7 @@
 						</actipro:Workspace>
 
 						<actipro:ToolWindowContainer>
-							<actipro:ToolWindow x:Name="instructionsToolWindow" SerializationId="Instructions" Title="Instructions" Icon="/Images/Icons/Help16.png" ContainerDockedSize="300,200">
+							<actipro:ToolWindow x:Name="instructionsToolWindow" SerializationId="Instructions" Title="Instructions" Icon="{StaticResource IconHelp16}" ContainerDockedSize="300,200">
 								<ScrollViewer Margin="10">
 									<StackPanel>
 										<TextBlock Classes="theme-text-heading size-xs" Margin="0,0,0,5">Introduction</TextBlock>
@@ -112,18 +112,18 @@
 						<MenuItem Header="Save Layout" Click="OnSaveLayoutMenuItemClick" />
 					</MenuItem>
 					<MenuItem Header="_Activate">
-						<actipro:BarMenuItem x:Name="activeProgrammaticToolWindow1" Label="Create Programmatic ToolWindow 1" SmallIcon="/Images/Icons/Properties16.png"
+						<actipro:BarMenuItem x:Name="activeProgrammaticToolWindow1" Label="Create Programmatic ToolWindow 1" SmallIcon="{StaticResource IconProperties16}"
 							Click="OnActivateProgrammaticToolWindow1Click" />
-						<actipro:BarMenuItem x:Name="activeProgrammaticToolWindow2" Label="Create Programmatic ToolWindow 2" SmallIcon="/Images/Icons/Properties16.png"
+						<actipro:BarMenuItem x:Name="activeProgrammaticToolWindow2" Label="Create Programmatic ToolWindow 2" SmallIcon="{StaticResource IconProperties16}"
 							Click="OnActivateProgrammaticToolWindow2Click" />
 						<Separator />
-						<actipro:BarMenuItem Label="Activate Class View" SmallIcon="/Images/Icons/ClassView16.png"
+						<actipro:BarMenuItem Label="Activate Class View" SmallIcon="{StaticResource IconClassView16}"
 							Command="{Binding #classViewToolWindow.ActivateCommand}" />
-						<actipro:BarMenuItem Label="Activate Instructions" SmallIcon="/Images/Icons/Help16.png"
+						<actipro:BarMenuItem Label="Activate Instructions" SmallIcon="{StaticResource IconHelp16}"
 							Command="{Binding #instructionsToolWindow.ActivateCommand}" />
-						<actipro:BarMenuItem Label="Activate Solution Explorer" SmallIcon="/Images/Icons/SolutionExplorer16.png"
+						<actipro:BarMenuItem Label="Activate Solution Explorer" SmallIcon="{StaticResource IconSolutionExplorer16}"
 							Command="{Binding #solutionExplorerToolWindow.ActivateCommand}" />
-						<actipro:BarMenuItem Label="Activate Toolbox" SmallIcon="/Images/Icons/Toolbox16.png"
+						<actipro:BarMenuItem Label="Activate Toolbox" SmallIcon="{StaticResource IconToolbox16}"
 							Command="{Binding #toolboxToolWindow.ActivateCommand}" />
 					</MenuItem>
 				</Menu>

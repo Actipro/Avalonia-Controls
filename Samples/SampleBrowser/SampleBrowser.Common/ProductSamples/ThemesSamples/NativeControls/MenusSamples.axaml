@@ -23,22 +23,22 @@
 				<MenuItem Header="_File">
 					<MenuItem Header="_New">
 						<MenuItem.Icon>
-							<actipro:DynamicImage Source="/Images/Icons/New16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconNew16}" />
 						</MenuItem.Icon>
 						<MenuItem Header="Text Document" Click="OnMenuItemClicked">
 							<MenuItem.Icon>
-								<actipro:DynamicImage Source="/Images/Icons/TextDocument16.png" />
+								<actipro:DynamicImage Source="{StaticResource IconTextDocument16}" />
 							</MenuItem.Icon>
 						</MenuItem>
 						<MenuItem Header="Rich Text Document" Click="OnMenuItemClicked" IsEnabled="False">
 							<MenuItem.Icon>
-								<actipro:DynamicImage Source="/Images/Icons/RichTextDocument16.png" />
+								<actipro:DynamicImage Source="{StaticResource IconRichTextDocument16}" />
 							</MenuItem.Icon>
 						</MenuItem>
 					</MenuItem>
 					<MenuItem Header="_Open" Click="OnMenuItemClicked" InputGesture="Ctrl+O">
 						<MenuItem.Icon>
-							<actipro:DynamicImage Source="/Images/Icons/Open16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconOpen16}" />
 						</MenuItem.Icon>
 					</MenuItem>
 					<MenuItem Header="Open _Recent" Click="OnMenuItemClicked" IsEnabled="False">
@@ -46,7 +46,7 @@
 					</MenuItem>
 					<MenuItem Header="_Save" Click="OnMenuItemClicked" InputGesture="Ctrl+S" IsEnabled="False">
 						<MenuItem.Icon>
-							<actipro:DynamicImage Source="/Images/Icons/Save16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconSave16}" />
 						</MenuItem.Icon>
 					</MenuItem>
 					<Separator />
@@ -55,23 +55,23 @@
 				<MenuItem Header="_Edit">
 					<MenuItem Header="_Undo" Click="OnMenuItemClicked" InputGesture="Ctrl+Z">
 						<MenuItem.Icon>
-							<actipro:DynamicImage Source="/Images/Icons/Undo16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconUndo16}" />
 						</MenuItem.Icon>
 					</MenuItem>
 					<Separator />
 					<MenuItem Header="Cu_t" Click="OnMenuItemClicked" InputGesture="Ctrl+X">
 						<MenuItem.Icon>
-							<actipro:DynamicImage Source="/Images/Icons/Cut16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconCut16}" />
 						</MenuItem.Icon>
 					</MenuItem>
 					<MenuItem Header="Cop_y" Click="OnMenuItemClicked" InputGesture="Ctrl+C">
 						<MenuItem.Icon>
-							<actipro:DynamicImage Source="/Images/Icons/Copy16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconCopy16}" />
 						</MenuItem.Icon>
 					</MenuItem>
 					<MenuItem Header="_Paste" Click="OnMenuItemClicked" InputGesture="Ctrl+V">
 						<MenuItem.Icon>
-							<actipro:DynamicImage Source="/Images/Icons/Paste16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconPaste16}" />
 						</MenuItem.Icon>
 					</MenuItem>
 				</MenuItem>
@@ -79,12 +79,12 @@
 					<MenuItem Classes="theme-menuitem-heading" Header="Tool Windows" />
 					<MenuItem Header="_Error List" IsChecked="True" ToggleType="CheckBox" Click="OnMenuItemClicked">
 						<MenuItem.Icon>
-							<actipro:DynamicImage Source="/Images/Icons/ErrorList16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconErrorList16}" />
 						</MenuItem.Icon>
 					</MenuItem>
 					<MenuItem Header="_Output Window" IsChecked="True" ToggleType="CheckBox" Click="OnMenuItemClicked">
 						<MenuItem.Icon>
-							<actipro:DynamicImage Source="/Images/Icons/Output16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconOutput16}" />
 						</MenuItem.Icon>
 					</MenuItem>
 					<Separator />
@@ -105,7 +105,7 @@
 				<MenuItem Header="_Help">
 					<MenuItem Header="_About" Click="OnMenuItemClicked" InputGesture="F1">
 						<MenuItem.Icon>
-							<actipro:DynamicImage Source="/Images/Icons/Help16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconHelp16}" />
 						</MenuItem.Icon>
 					</MenuItem>
 				</MenuItem>
@@ -228,53 +228,53 @@
 				<MenuItem Header="_File">
 					<MenuItem Header="_New" Click="OnMenuItemClicked">
 						<MenuItem.Icon>
-							<actipro:DynamicImage Source="/Images/Icons/New16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconNew16}" />
 						</MenuItem.Icon>
 					</MenuItem>
 					<MenuItem Header="_Open" Click="OnMenuItemClicked">
 						<MenuItem.Icon>
-							<actipro:DynamicImage Source="/Images/Icons/Open16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconOpen16}" />
 						</MenuItem.Icon>
 					</MenuItem>
 					<MenuItem Header="_Save" Click="OnMenuItemClicked">
 						<MenuItem.Icon>
-							<actipro:DynamicImage Source="/Images/Icons/Save16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconSave16}" />
 						</MenuItem.Icon>
 					</MenuItem>
 					<Separator />
 					<MenuItem Header="E_xit" Click="OnMenuItemClicked">
 						<MenuItem.Icon>
-							<actipro:DynamicImage Source="/Images/Icons/Exit16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconExit16}" />
 						</MenuItem.Icon>
 					</MenuItem>
 				</MenuItem>
 				<MenuItem Header="_Edit">
 					<MenuItem Header="_Undo" Click="OnMenuItemClicked">
 						<MenuItem.Icon>
-							<actipro:DynamicImage Source="/Images/Icons/Undo16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconUndo16}" />
 						</MenuItem.Icon>
 					</MenuItem>
 					<Separator />
 					<MenuItem Header="Cu_t" Click="OnMenuItemClicked">
 						<MenuItem.Icon>
-							<actipro:DynamicImage Source="/Images/Icons/Cut16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconCut16}" />
 						</MenuItem.Icon>
 					</MenuItem>
 					<MenuItem Header="Cop_y" Click="OnMenuItemClicked">
 						<MenuItem.Icon>
-							<actipro:DynamicImage Source="/Images/Icons/Copy16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconCopy16}" />
 						</MenuItem.Icon>
 					</MenuItem>
 					<MenuItem Header="_Paste" Click="OnMenuItemClicked">
 						<MenuItem.Icon>
-							<actipro:DynamicImage Source="/Images/Icons/Paste16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconPaste16}" />
 						</MenuItem.Icon>
 					</MenuItem>
 				</MenuItem>
 				<MenuItem Header="_Help">
 					<MenuItem Header="_About" Click="OnMenuItemClicked">
 						<MenuItem.Icon>
-							<actipro:DynamicImage Source="/Images/Icons/Help16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconHelp16}" />
 						</MenuItem.Icon>
 					</MenuItem>
 				</MenuItem>
@@ -286,37 +286,37 @@
 <Menu>
 	<MenuItem Header="_File">
 		<MenuItem Header="_New">
-			<MenuItem.Icon><actipro:DynamicImage Source="/Images/Icons/New16.png" /></MenuItem.Icon>
+			<MenuItem.Icon><actipro:DynamicImage Source="{StaticResource IconNew16}" /></MenuItem.Icon>
 		</MenuItem>
 		<MenuItem Header="_Open">
-			<MenuItem.Icon><actipro:DynamicImage Source="/Images/Icons/Open16.png" /></MenuItem.Icon>
+			<MenuItem.Icon><actipro:DynamicImage Source="{StaticResource IconOpen16}" /></MenuItem.Icon>
 		</MenuItem>
 		<MenuItem Header="_Save">
-			<MenuItem.Icon><actipro:DynamicImage Source="/Images/Icons/Save16.png" /></MenuItem.Icon>
+			<MenuItem.Icon><actipro:DynamicImage Source="{StaticResource IconSave16}" /></MenuItem.Icon>
 		</MenuItem>
 		<Separator />
 		<MenuItem Header="E_xit">
-			<MenuItem.Icon><actipro:DynamicImage Source="/Images/Icons/Exit16.png" /></MenuItem.Icon>
+			<MenuItem.Icon><actipro:DynamicImage Source="{StaticResource IconExit16}" /></MenuItem.Icon>
 		</MenuItem>
 	</MenuItem>
 	<MenuItem Header="_Edit">
 		<MenuItem Header="_Undo">
-			<MenuItem.Icon><actipro:DynamicImage Source="/Images/Icons/Undo16.png" /></MenuItem.Icon>
+			<MenuItem.Icon><actipro:DynamicImage Source="{StaticResource IconUndo16}" /></MenuItem.Icon>
 		</MenuItem>
 		<Separator />
 		<MenuItem Header="Cu_t">
-			<MenuItem.Icon><actipro:DynamicImage Source="/Images/Icons/Cut16.png" /></MenuItem.Icon>
+			<MenuItem.Icon><actipro:DynamicImage Source="{StaticResource IconCut16}" /></MenuItem.Icon>
 		</MenuItem>
 		<MenuItem Header="Cop_y">
-			<MenuItem.Icon><actipro:DynamicImage Source="/Images/Icons/Copy16.png" /></MenuItem.Icon>
+			<MenuItem.Icon><actipro:DynamicImage Source="{StaticResource IconCopy16}" /></MenuItem.Icon>
 		</MenuItem>
 		<MenuItem Header="_Paste">
-			<MenuItem.Icon><actipro:DynamicImage Source="/Images/Icons/Paste16.png" /></MenuItem.Icon>
+			<MenuItem.Icon><actipro:DynamicImage Source="{StaticResource IconPaste16}" /></MenuItem.Icon>
 		</MenuItem>
 	</MenuItem>
 	<MenuItem Header="_Help">
 		<MenuItem Header="_About">
-			<MenuItem.Icon><actipro:DynamicImage Source="/Images/Icons/Help16.png" /></MenuItem.Icon>
+			<MenuItem.Icon><actipro:DynamicImage Source="{StaticResource IconHelp16}" /></MenuItem.Icon>
 		</MenuItem>
 	</MenuItem>
 </Menu>
@@ -394,12 +394,12 @@
 					<MenuItem Classes="theme-menuitem-heading" Header="Tool Windows" />
 					<MenuItem Header="_Error List" IsChecked="True" ToggleType="CheckBox" Click="OnMenuItemClicked">
 						<MenuItem.Icon>
-							<actipro:DynamicImage Source="/Images/Icons/ErrorList16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconErrorList16}" />
 						</MenuItem.Icon>
 					</MenuItem>
 					<MenuItem Header="_Output Window" IsChecked="True" ToggleType="CheckBox" Click="OnMenuItemClicked">
 						<MenuItem.Icon>
-							<actipro:DynamicImage Source="/Images/Icons/Output16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconOutput16}" />
 						</MenuItem.Icon>
 					</MenuItem>
 					<Separator />
@@ -430,12 +430,12 @@
 		<MenuItem Classes="theme-menuitem-heading" Header="Tool Windows" />
 		<MenuItem Header="_Error List" IsChecked="True" ToggleType="CheckBox">
 			<MenuItem.Icon>
-				<actipro:DynamicImage Source="/Images/Icons/ErrorList16.png" />
+				<actipro:DynamicImage Source="{StaticResource IconErrorList16}" />
 			</MenuItem.Icon>
 		</MenuItem>
 		<MenuItem Header="_Output Window" IsChecked="True" ToggleType="CheckBox">
 			<MenuItem.Icon>
-				<actipro:DynamicImage Source="/Images/Icons/Output16.png" />
+				<actipro:DynamicImage Source="{StaticResource IconOutput16}" />
 			</MenuItem.Icon>
 		</MenuItem>
 		<Separator />
@@ -593,17 +593,17 @@
 						<ContextMenu>
 							<MenuItem Header="Cu_t" Command="{Binding $parent[TextBox].Cut}" IsEnabled="{Binding $parent[TextBox].CanCut}" InputGesture="{x:Static TextBox.CutGesture}">
 								<MenuItem.Icon>
-									<actipro:DynamicImage Source="/Images/Icons/Cut16.png" />
+									<actipro:DynamicImage Source="{StaticResource IconCut16}" />
 								</MenuItem.Icon>
 							</MenuItem>
 							<MenuItem Header="Cop_y" Command="{Binding $parent[TextBox].Copy}" IsEnabled="{Binding $parent[TextBox].CanCopy}" InputGesture="{x:Static TextBox.CopyGesture}">
 								<MenuItem.Icon>
-									<actipro:DynamicImage Source="/Images/Icons/Copy16.png" />
+									<actipro:DynamicImage Source="{StaticResource IconCopy16}" />
 								</MenuItem.Icon>
 							</MenuItem>
 							<MenuItem Header="_Paste" Command="{Binding $parent[TextBox].Paste}" IsEnabled="{Binding $parent[TextBox].CanPaste}" InputGesture="{x:Static TextBox.PasteGesture}">
 								<MenuItem.Icon>
-									<actipro:DynamicImage Source="/Images/Icons/Paste16.png" />
+									<actipro:DynamicImage Source="{StaticResource IconPaste16}" />
 								</MenuItem.Icon>
 							</MenuItem>
 							<Separator />
@@ -624,7 +624,7 @@
 				IsEnabled="{Binding $parent[TextBox].CanCut}"
 				InputGesture="{x:Static TextBox.CutGesture}">
 				<MenuItem.Icon>
-					<actipro:DynamicImage Source="/Images/Icons/Cut16.png" />
+					<actipro:DynamicImage Source="{StaticResource IconCut16}" />
 				</MenuItem.Icon>
 			</MenuItem>
 			<MenuItem Header="Cop_y"
@@ -632,7 +632,7 @@
 				IsEnabled="{Binding $parent[TextBox].CanCopy}"
 				InputGesture="{x:Static TextBox.CopyGesture}">
 				<MenuItem.Icon>
-					<actipro:DynamicImage Source="/Images/Icons/Copy16.png" />
+					<actipro:DynamicImage Source="{StaticResource IconCopy16}" />
 				</MenuItem.Icon>
 			</MenuItem>
 			<MenuItem Header="_Paste"
@@ -640,7 +640,7 @@
 				IsEnabled="{Binding $parent[TextBox].CanPaste}"
 				InputGesture="{x:Static TextBox.PasteGesture}">
 				<MenuItem.Icon>
-					<actipro:DynamicImage Source="/Images/Icons/Paste16.png" />
+					<actipro:DynamicImage Source="{StaticResource IconPaste16}" />
 				</MenuItem.Icon>
 			</MenuItem>
 			<Separator />

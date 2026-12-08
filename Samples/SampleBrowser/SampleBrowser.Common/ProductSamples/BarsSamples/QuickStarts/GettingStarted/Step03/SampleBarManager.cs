@@ -56,11 +56,11 @@ public class SampleBarManager {
 	/// Creates an <see cref="IImage"/> based on the given options.
 	/// </summary>
 	/// <param name="options">The options which define the image to be created.</param>
-	/// <param name="smallFileName">The name of the resource file that represents the small image (e.g., 16x16).</param>
-	/// <param name="largeFileName">The name of the resource file that represents the large image (e.g., 32x32).</param>
+	/// <param name="smallResourceKey">The resource key for the small image (e.g., 16x16).</param>
+	/// <param name="largeResourceKey">The resource key for the large image (e.g., 32x32).</param>
 	/// <returns>An <see cref="IImage"/> based on the given options, or <c>null</c> if a corresponding image is not available.</returns>
 	/// <seealso cref="RegisterImages"/>
-	private static IImage? CreateBitmapImage(BarImageOptions options, string? smallFileName, string? largeFileName) {
+	private static IImage? CreateIconImage(BarImageOptions options, string? smallResourceKey, string? largeResourceKey) {
 
 		// SAMPLE NOTE 3.4:
 		//   This helper method is used as a delegate when registering images with BarImageProvider.
@@ -77,20 +77,20 @@ public class SampleBarManager {
 		//   will be used instead.
 		//
 		//   This example uses the ImageLoader class (included with the Sample Browser application)
-		//   to load an IImage from files stored as resources with the sample application, but any
+		//   to retrieve a shared DrawingImage resource from the sample application, but any
 		//   IImage can be used.
 		//
 		//   See the RegisterImages method for more details.
 
-		// Determine the name of the resource file that is appropriate for the requested image size
-		var fileNameResolved = options.Size switch {
-			BarImageSize.Small => smallFileName,
+		// Select the resource key for the requested image size
+		var resourceKeyResolved = options.Size switch {
+			BarImageSize.Small => smallResourceKey,
 			BarImageSize.Medium => null,   // Medium images not supported by this sample
-			BarImageSize.Large => largeFileName,
+			BarImageSize.Large => largeResourceKey,
 			_ => null
 		};
-		if (!string.IsNullOrEmpty(fileNameResolved))
-			return ImageLoader.GetIcon(fileNameResolved);
+		if (!string.IsNullOrEmpty(resourceKeyResolved))
+			return ImageLoader.GetIcon(resourceKeyResolved);
 
 		return null;
 	}
@@ -164,7 +164,7 @@ public class SampleBarManager {
 
 		ImageProvider.Register(
 			SampleBarControlKeys.Help,                                          // The key used to lookup the image must match the control key for auto-assignment
-			options => CreateBitmapImage(options, "Help16.png", "Help32.png")); // The factory delegate called to return the requested image
+			options => CreateIconImage(options, "IconHelp16", "IconHelp32")); // The factory delegate called to return the requested image
 	}
 
 	// --------------------------------------------------------------------------------------------------

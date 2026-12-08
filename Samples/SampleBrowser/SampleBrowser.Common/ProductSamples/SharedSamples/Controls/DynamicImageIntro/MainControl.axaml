@@ -151,19 +151,19 @@ ImageProvider.Default.ChromaticAdaptationMode = ImageChromaticAdaptationMode.Dar
 
 
 		<sampleBrowser:ControlExample
-			Header="Basic usage (raster image)"
-			Footer="Easily support adaptation of raster images for dark themes or monochrome. Individual images can opt-out of adaptation if appropriate, but the grayscale disabled state is always supported."
-			DataContext="{Binding #primaryRasterImage}"
+			Header="Basic usage (shared icon resource)"
+			Footer="Easily support adaptation of shared icon resources for dark themes or monochrome. Individual images can opt-out of adaptation if appropriate, but the grayscale disabled state is always supported."
+			DataContext="{Binding #primarySharedIconImage}"
 			>
 			<StackPanel Orientation="Horizontal" Spacing="50" HorizontalAlignment="Center">
 				<StackPanel.Resources>
-					<DrawingImage x:Key="BasicRasterImage" actipro:ImageProvider.Provider="{StaticResource DarkThemeImageProvider}">
-						<ImageDrawing ImageSource="/Images/Icons/Save32.png" Rect="0,0,32,32" />
+					<DrawingImage x:Key="BasicSharedIconImage" actipro:ImageProvider.Provider="{StaticResource DarkThemeImageProvider}">
+						<ImageDrawing ImageSource="{StaticResource IconSave32}" Rect="0,0,32,32" />
 					</DrawingImage>
-					<DrawingImage x:Key="BasicRasterImageNoAdapt" actipro:ImageProvider.Provider="{StaticResource DarkThemeImageProvider}" actipro:ImageProvider.CanAdapt="False">
-						<ImageDrawing ImageSource="/Images/Icons/Save32.png" Rect="0,0,32,32" />
+					<DrawingImage x:Key="BasicSharedIconImageNoAdapt" actipro:ImageProvider.Provider="{StaticResource DarkThemeImageProvider}" actipro:ImageProvider.CanAdapt="False">
+						<ImageDrawing ImageSource="{StaticResource IconSave32}" Rect="0,0,32,32" />
 					</DrawingImage>
-					<actipro:ComparisonConverter x:Key="CanAdaptImageSourceConverter" TrueResult="{StaticResource BasicRasterImage}" FalseResult="{StaticResource BasicRasterImageNoAdapt}" />
+					<actipro:ComparisonConverter x:Key="CanAdaptImageSourceConverter" TrueResult="{StaticResource BasicSharedIconImage}" FalseResult="{StaticResource BasicSharedIconImageNoAdapt}" />
 				</StackPanel.Resources>
 
 				<StackPanel Spacing="10">
@@ -176,13 +176,13 @@ ImageProvider.Default.ChromaticAdaptationMode = ImageChromaticAdaptationMode.Dar
 							<StackPanel Spacing="30">
 								<StackPanel Spacing="10">
 									<TextBlock Text="Native control" />
-									<Image Width="32" Height="32" Source="{StaticResource BasicRasterImage}" />
+									<Image Width="32" Height="32" Source="{StaticResource BasicSharedIconImage}" />
 								</StackPanel>
 								<StackPanel Spacing="10">
 									<TextBlock Text="Dynamic image" />
-									<actipro:DynamicImage x:Name="primaryRasterImage" Width="32" Height="32"
+									<actipro:DynamicImage x:Name="primarySharedIconImage" Width="32" Height="32"
 														  DisabledOpacity="0.5"
-														  Source="{Binding #primaryRasterImageCanAdaptCheckBox.IsChecked, Converter={StaticResource CanAdaptImageSourceConverter}}"/>
+														  Source="{Binding #primarySharedIconImageCanAdaptCheckBox.IsChecked, Converter={StaticResource CanAdaptImageSourceConverter}}"/>
 								</StackPanel>
 							</StackPanel>
 						</Border>
@@ -199,7 +199,7 @@ ImageProvider.Default.ChromaticAdaptationMode = ImageChromaticAdaptationMode.Dar
 							<StackPanel Spacing="30">
 								<StackPanel Spacing="10">
 									<TextBlock Text="Native control" />
-									<Image Width="32" Height="32" Source="{StaticResource BasicRasterImage}" />
+									<Image Width="32" Height="32" Source="{StaticResource BasicSharedIconImage}" />
 								</StackPanel>
 								<StackPanel Spacing="10">
 									<TextBlock Text="Dynamic image" />
@@ -207,7 +207,7 @@ ImageProvider.Default.ChromaticAdaptationMode = ImageChromaticAdaptationMode.Dar
 														  IsEnabled="{Binding IsEnabled}"
 														  DisabledOpacity="{Binding DisabledOpacity}"
 														  UseMonochrome="{Binding UseMonochrome}"
-														  Source="{Binding #primaryRasterImageCanAdaptCheckBox.IsChecked, Converter={StaticResource CanAdaptImageSourceConverter}}"/>
+														  Source="{Binding #primarySharedIconImageCanAdaptCheckBox.IsChecked, Converter={StaticResource CanAdaptImageSourceConverter}}"/>
 								</StackPanel>
 							</StackPanel>
 						</Border>
@@ -224,7 +224,7 @@ ImageProvider.Default.ChromaticAdaptationMode = ImageChromaticAdaptationMode.Dar
 					</StackPanel>
 					<CheckBox IsChecked="{Binding IsEnabled}" Content="Enabled" />
 					<CheckBox IsChecked="{Binding UseMonochrome}" Content="Use monochrome" />
-					<CheckBox x:Name="primaryRasterImageCanAdaptCheckBox" IsChecked="True" Content="Image can adapt" />
+					<CheckBox x:Name="primarySharedIconImageCanAdaptCheckBox" IsChecked="True" Content="Image can adapt" />
 				</StackPanel>
 			</sampleBrowser:ControlExample.Options>
 			<sampleBrowser:ControlExample.CodeExamples>
@@ -241,11 +241,11 @@ ImageProvider.Default.ChromaticAdaptationMode = ImageChromaticAdaptationMode.Dar
 															   IsEnabled="{Binding UseMonochrome}"
 															   Value=" UseMonochrome=&quot;True&quot;" />
 						<sampleBrowser:CodeExampleSubstitution Key="SourceAttributeAdapted"
-															   IsEnabled="{Binding #primaryRasterImageCanAdaptCheckBox.IsChecked}"
-															   Value="&#xD;&#x9;Source=&quot;/Images/Icons/Save32.png&quot; /&gt;" />
+															   IsEnabled="{Binding #primarySharedIconImageCanAdaptCheckBox.IsChecked}"
+															   Value="&#xD;&#x9;Source=&quot;{StaticResource IconSave32}&quot; /&gt;" />
 						<sampleBrowser:CodeExampleSubstitution Key="SourceAttributeNotAdapted"
-															   IsEnabled="{Binding !#primaryRasterImageCanAdaptCheckBox.IsChecked}"
-															   Value="&gt;&#xD;&#x9;&lt;DrawingImage actipro:ImageProvider.CanAdapt=&quot;False&quot;&gt;&#xD;&#x9;&#x9;&lt;ImageDrawing ImageSource=&quot;/Images/Icons/Save32.png&quot; Rect=&quot;0,0,32,32&quot; /&gt;&#xD;&#x9;&lt;/DrawingImage&gt;&#xD;&lt;/actipro:DynamicImage&gt;" />
+															   IsEnabled="{Binding !#primarySharedIconImageCanAdaptCheckBox.IsChecked}"
+															   Value="&gt;&#xD;&#x9;&lt;DrawingImage actipro:ImageProvider.CanAdapt=&quot;False&quot;&gt;&#xD;&#x9;&#x9;&lt;ImageDrawing ImageSource=&quot;{StaticResource IconSave32}&quot; Rect=&quot;0,0,32,32&quot; /&gt;&#xD;&#x9;&lt;/DrawingImage&gt;&#xD;&lt;/actipro:DynamicImage&gt;" />
 					</sampleBrowser:CodeExample.Substitutions>
 				</sampleBrowser:CodeExample>
 				<sampleBrowser:CodeExample Language="C#" xml:space="preserve">
@@ -263,7 +263,7 @@ ImageProvider.Default.ChromaticAdaptationMode = ImageChromaticAdaptationMode.Dar
 
 		<sampleBrowser:ControlExample
 			Header="Image gallery with explicit ImageProvider"
-			Footer="An ImageProvider configures how an image will be adapted. A default ImageProvider instance is always available or a specific ImageProvider can be assigned to an image. This sample shows normal, disabled, monochrome, and disabled monochrome variations of the same vector and raster images with different locally-defined ImageProvider configurations."
+			Footer="An ImageProvider configures how an image will be adapted. A default ImageProvider instance is always available or a specific ImageProvider can be assigned to an image. This sample shows normal, disabled, monochrome, and disabled monochrome variations of the same local vector drawings and shared icons with different locally-defined ImageProvider configurations."
 			>
 			<StackPanel Spacing="10">
 
@@ -288,17 +288,17 @@ ImageProvider.Default.ChromaticAdaptationMode = ImageChromaticAdaptationMode.Dar
 									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #vectorNormal32Image.OriginalSource}" UseMonochrome="True" DisabledOpacity="0.4" IsEnabled="False" />
 								</StackPanel>
 								<StackPanel Orientation="Horizontal" Spacing="20">
-									<actipro:DynamicImage x:Name="rasterNormal32Image" Width="32" Height="32">
+									<actipro:DynamicImage x:Name="sharedIconNormal32Image" Width="32" Height="32">
 										<DrawingImage>
 											<actipro:ImageProvider.Provider>
 												<actipro:ImageProvider />
 											</actipro:ImageProvider.Provider>
-											<ImageDrawing ImageSource="/Images/Icons/Save32.png" Rect="0,0,32,32" />
+											<ImageDrawing ImageSource="{StaticResource IconSave32}" Rect="0,0,32,32" />
 										</DrawingImage>
 									</actipro:DynamicImage>
-									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #rasterNormal32Image.OriginalSource}" DisabledOpacity="0.4" IsEnabled="False" />
-									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #rasterNormal32Image.OriginalSource}" UseMonochrome="True" />
-									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #rasterNormal32Image.OriginalSource}" UseMonochrome="True" DisabledOpacity="0.4" IsEnabled="False" />
+									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #sharedIconNormal32Image.OriginalSource}" DisabledOpacity="0.4" IsEnabled="False" />
+									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #sharedIconNormal32Image.OriginalSource}" UseMonochrome="True" />
+									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #sharedIconNormal32Image.OriginalSource}" UseMonochrome="True" DisabledOpacity="0.4" IsEnabled="False" />
 								</StackPanel>
 							</StackPanel>
 						</Border>
@@ -316,10 +316,10 @@ ImageProvider.Default.ChromaticAdaptationMode = ImageChromaticAdaptationMode.Dar
 									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #vectorNormal32Image.OriginalSource}" UseMonochrome="True" DisabledOpacity="0.4" IsEnabled="False" />
 								</StackPanel>
 								<StackPanel Orientation="Horizontal" Spacing="20">
-									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #rasterNormal32Image.OriginalSource}" />
-									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #rasterNormal32Image.OriginalSource}" DisabledOpacity="0.4" IsEnabled="False" />
-									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #rasterNormal32Image.OriginalSource}" UseMonochrome="True" />
-									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #rasterNormal32Image.OriginalSource}" UseMonochrome="True" DisabledOpacity="0.4" IsEnabled="False" />
+									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #sharedIconNormal32Image.OriginalSource}" />
+									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #sharedIconNormal32Image.OriginalSource}" DisabledOpacity="0.4" IsEnabled="False" />
+									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #sharedIconNormal32Image.OriginalSource}" UseMonochrome="True" />
+									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #sharedIconNormal32Image.OriginalSource}" UseMonochrome="True" DisabledOpacity="0.4" IsEnabled="False" />
 								</StackPanel>
 							</StackPanel>
 						</Border>
@@ -347,17 +347,17 @@ ImageProvider.Default.ChromaticAdaptationMode = ImageChromaticAdaptationMode.Dar
 									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #vectorDarkChromatic32Image.OriginalSource}" UseMonochrome="True" DisabledOpacity="0.4" IsEnabled="False" />
 								</StackPanel>
 								<StackPanel Orientation="Horizontal" Spacing="20">
-									<actipro:DynamicImage x:Name="rasterDarkChromatic32Image" Width="32" Height="32">
+									<actipro:DynamicImage x:Name="sharedIconDarkChromatic32Image" Width="32" Height="32">
 										<DrawingImage>
 											<actipro:ImageProvider.Provider>
 												<actipro:ImageProvider ChromaticAdaptationMode="DarkThemes" />
 											</actipro:ImageProvider.Provider>
-											<ImageDrawing ImageSource="/Images/Icons/Save32.png" Rect="0,0,32,32" />
+											<ImageDrawing ImageSource="{StaticResource IconSave32}" Rect="0,0,32,32" />
 										</DrawingImage>
 									</actipro:DynamicImage>
-									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #rasterDarkChromatic32Image.OriginalSource}" DisabledOpacity="0.4" IsEnabled="False" />
-									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #rasterDarkChromatic32Image.OriginalSource}" UseMonochrome="True" />
-									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #rasterDarkChromatic32Image.OriginalSource}" UseMonochrome="True" DisabledOpacity="0.4" IsEnabled="False" />
+									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #sharedIconDarkChromatic32Image.OriginalSource}" DisabledOpacity="0.4" IsEnabled="False" />
+									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #sharedIconDarkChromatic32Image.OriginalSource}" UseMonochrome="True" />
+									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #sharedIconDarkChromatic32Image.OriginalSource}" UseMonochrome="True" DisabledOpacity="0.4" IsEnabled="False" />
 								</StackPanel>
 							</StackPanel>
 						</Border>
@@ -375,10 +375,10 @@ ImageProvider.Default.ChromaticAdaptationMode = ImageChromaticAdaptationMode.Dar
 									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #vectorDarkChromatic32Image.OriginalSource}" UseMonochrome="True" DisabledOpacity="0.4" IsEnabled="False" />
 								</StackPanel>
 								<StackPanel Orientation="Horizontal" Spacing="20">
-									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #rasterDarkChromatic32Image.OriginalSource}" />
-									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #rasterDarkChromatic32Image.OriginalSource}" DisabledOpacity="0.4" IsEnabled="False" />
-									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #rasterDarkChromatic32Image.OriginalSource}" UseMonochrome="True" />
-									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #rasterDarkChromatic32Image.OriginalSource}" UseMonochrome="True" DisabledOpacity="0.4" IsEnabled="False" />
+									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #sharedIconDarkChromatic32Image.OriginalSource}" />
+									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #sharedIconDarkChromatic32Image.OriginalSource}" DisabledOpacity="0.4" IsEnabled="False" />
+									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #sharedIconDarkChromatic32Image.OriginalSource}" UseMonochrome="True" />
+									<actipro:DynamicImage Width="32" Height="32" Source="{Binding #sharedIconDarkChromatic32Image.OriginalSource}" UseMonochrome="True" DisabledOpacity="0.4" IsEnabled="False" />
 								</StackPanel>
 							</StackPanel>
 						</Border>
@@ -399,13 +399,13 @@ ImageProvider.Default.ChromaticAdaptationMode = ImageChromaticAdaptationMode.Dar
 	</DrawingImage>
 </actipro:DynamicImage>
 
-<!-- Raster image with locally-defined ImageProvider -->
+<!-- Shared icon with locally-defined ImageProvider -->
 <actipro:DynamicImage Width="32" Height="32">
 	<DrawingImage>
 		<actipro:ImageProvider.Provider>
 			<actipro:ImageProvider ChromaticAdaptationMode="DarkThemes" />
 		</actipro:ImageProvider.Provider>
-		<ImageDrawing ImageSource="/Images/Icons/Save32.png" Rect="0,0,32,32" />
+		<ImageDrawing ImageSource="{StaticResource IconSave32}" Rect="0,0,32,32" />
 	</DrawingImage>
 </actipro:DynamicImage>
 					]]>
@@ -547,7 +547,7 @@ ImageProvider.Default.ChromaticAdaptationMode = ImageChromaticAdaptationMode.Dar
 								</StackPanel.Styles>
 								<actipro:DynamicImage x:Name="colorChromatic32Image">
 									<DrawingImage actipro:ImageProvider.Provider="{StaticResource AlwaysAdaptImageProvider}">
-										<ImageDrawing ImageSource="/Images/Icons/Save32.png" Rect="0,0,32,32" />
+										<ImageDrawing ImageSource="{StaticResource IconSave32}" Rect="0,0,32,32" />
 									</DrawingImage>
 								</actipro:DynamicImage>
 								<actipro:DynamicImage Source="{Binding #colorChromatic32Image.OriginalSource}" DisabledOpacity="0.4" IsEnabled="False" />
@@ -595,7 +595,7 @@ ImageProvider.Default.ChromaticAdaptationMode = ImageChromaticAdaptationMode.Dar
 				<!-- Must use 'Always' adaptation mode to also adapt on light theme -->
 				<actipro:ImageProvider ChromaticAdaptationMode="Always" />
 			</actipro:ImageProvider.Provider>
-			<ImageDrawing ImageSource="/Images/Icons/Save32.png" Rect="0,0,32,32" />
+			<ImageDrawing ImageSource="{StaticResource IconSave32}" Rect="0,0,32,32" />
 		</DrawingImage>
 	</actipro:DynamicImage>
 	
@@ -634,7 +634,7 @@ ImageProvider.Default.ChromaticAdaptationMode = ImageChromaticAdaptationMode.Dar
 							<StackPanel Orientation="Horizontal" Spacing="15">
 								<actipro:DynamicImage x:Name="monoAdaptationWithColorImage" Foreground="{actipro:ThemeResource ControlForegroundBrushSoftWarning}">
 									<DrawingImage actipro:ImageProvider.Provider="{StaticResource AlwaysAdaptImageProvider}">
-										<ImageDrawing ImageSource="/Images/Icons/Save32.png" Rect="0,0,32,32" />
+										<ImageDrawing ImageSource="{StaticResource IconSave32}" Rect="0,0,32,32" />
 									</DrawingImage>
 								</actipro:DynamicImage>
 								<actipro:DynamicImage Source="{Binding #monoAdaptationWithColorImage.OriginalSource}" Foreground="{actipro:ThemeResource ControlForegroundBrushSoftSuccess}" />
@@ -679,7 +679,7 @@ ImageProvider.Default.ChromaticAdaptationMode = ImageChromaticAdaptationMode.Dar
 			<!-- ChromaticAdaptationMode cannot be set to 'Never' -->
 			<actipro:ImageProvider ChromaticAdaptationMode="Always" />
 		</actipro:ImageProvider.Provider>
-		<ImageDrawing ImageSource="/Images/Icons/Save32.png" Rect="0,0,32,32" />
+		<ImageDrawing ImageSource="{StaticResource IconSave32}" Rect="0,0,32,32" />
 	</DrawingImage>
 
 </actipro:DynamicImage>

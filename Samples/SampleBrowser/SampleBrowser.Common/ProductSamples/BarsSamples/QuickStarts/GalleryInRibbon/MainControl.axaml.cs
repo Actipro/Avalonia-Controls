@@ -114,8 +114,8 @@ public partial class MainControl : UserControl {
 		//
 
 		_galleryViewModel = new BarGalleryViewModel("ColorPicker", "Color Picker", SetColorCommand, ColorItems) {
-			LargeIcon = ImageLoader.GetIcon("ColorPicker32.png"),
-			SmallIcon = ImageLoader.GetIcon("ColorPicker16.png"),
+			LargeIcon = ImageLoader.GetIcon("IconColorPicker32"),
+			SmallIcon = ImageLoader.GetIcon("IconColorPicker16"),
 			BelowMenuItems = {
 				configureOneRowLayoutButtonViewModel,
 				configureTwoRowLayoutButtonViewModel,
@@ -136,7 +136,7 @@ public partial class MainControl : UserControl {
 				new RibbonTabViewModel("SampleTab") {
 					Groups = {
 						new RibbonGroupViewModel("RibbonGallery") {
-							SmallIcon = ImageLoader.GetIcon("ColorPicker16.png"),
+							SmallIcon = ImageLoader.GetIcon("IconColorPicker16"),
 							Items = { _galleryViewModel },
 						},
 						new RibbonGroupViewModel("Layout") {

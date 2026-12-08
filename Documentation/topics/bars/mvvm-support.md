@@ -452,10 +452,10 @@ The factory function is called when the [GetImage](xref:@ActiproUIRoot.Controls.
 The factory function is called when the [GetImageSource](xref:@ActiproUIRoot.Controls.Bars.Mvvm.BarImageProvider.GetImageSource*) method is invoked and passes a [BarImageOptions](xref:@ActiproUIRoot.Controls.Bars.Mvvm.BarImageOptions) instance, while expecting an `ImageSource` in return.
 }
 
-This example demonstrates a registration, and assumes your application has an `ImageLoader.GetIcon` method that loads the image with the specified filename:
+This example demonstrates a registration, and assumes your application has an `ImageLoader.GetIcon` method that returns a shared icon for the specified resource key:
 
 ```csharp
-imageProvider.Register("AlignCenter", options => ImageLoader.GetIcon("AlignTextCenter16.png"));
+imageProvider.Register("AlignCenter", options => ImageLoader.GetIcon("IconAlignTextCenter16"));
 ```
 
 Call the [Unregister](xref:@ActiproUIRoot.Controls.Bars.Mvvm.BarImageProvider.Unregister*) method to later unregister a factory function for a particular key if needed.

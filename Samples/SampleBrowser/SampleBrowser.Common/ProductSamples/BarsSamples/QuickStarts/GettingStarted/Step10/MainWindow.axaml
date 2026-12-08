@@ -139,7 +139,7 @@ EXPECTED OPERATION:
 							Command="{x:Static local:SampleBarManager.NotImplementedCommand}"
 							KeyTipText="B"
 							Label="Blank Document"
-							LargeIcon="/Images/Icons/BlankPage32.png"
+							LargeIcon="{StaticResource IconBlankPage32}"
 							Theme="{actipro:ControlTheme RibbonBackstageBarButtonOutline}"
 							/>
 						<StackPanel Grid.Row="1" Grid.Column="1">
@@ -154,7 +154,7 @@ EXPECTED OPERATION:
 							Command="{x:Static local:SampleBarManager.NotImplementedCommand}"
 							KeyTipText="I"
 							Label="Default Document"
-							LargeIcon="/Images/Icons/RichTextDocument32.png"
+							LargeIcon="{StaticResource IconRichTextDocument32}"
 							Theme="{actipro:ControlTheme RibbonBackstageBarButtonOutline}"
 							/>
 						<StackPanel Grid.Row="3" Grid.Column="1">

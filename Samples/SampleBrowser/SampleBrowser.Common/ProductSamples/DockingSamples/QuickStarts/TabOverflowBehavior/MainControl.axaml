@@ -32,19 +32,19 @@
 
 								<actipro:DocumentWindow Title="FirstDocument.txt" Description="Text Document"
 										FileName="C:\Users\Actipro\My Documents\FirstDocument.txt"
-										Icon="/Images/Icons/TextDocument16.png">
+										Icon="{StaticResource IconTextDocument16}">
 									<TextBox BorderThickness="0" Text="The first document." TextWrapping="Wrap" />
 								</actipro:DocumentWindow>
 
 								<actipro:DocumentWindow Title="AnotherDocument.txt" Description="Text Document"
 										FileName="C:\Users\Actipro\My Documents\AnotherDocument.txt"
-										Icon="/Images/Icons/TextDocument16.png">
+										Icon="{StaticResource IconTextDocument16}">
 									<TextBox BorderThickness="0" Text="The second document." TextWrapping="Wrap" />
 								</actipro:DocumentWindow>
 
 								<actipro:DocumentWindow Title="YetAThirdDocument.txt" Description="Text Document"
 										FileName="C:\Users\Actipro\My Documents\YetAThirdDocument.txt"
-										Icon="/Images/Icons/TextDocument16.png">
+										Icon="{StaticResource IconTextDocument16}">
 									<TextBox BorderThickness="0" Text="The third document." TextWrapping="Wrap" />
 								</actipro:DocumentWindow>
 

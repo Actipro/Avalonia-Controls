@@ -31,13 +31,13 @@
 
 								<actipro:DocumentWindow Title="Document1.txt" Description="Document1"
 										FileName="C:\Users\Actipro\My Documents\Document1.txt"
-										Icon="/Images/Icons/TextDocument16.png">
+										Icon="{StaticResource IconTextDocument16}">
 									<TextBox BorderThickness="0" Text="The first document." TextWrapping="Wrap" />
 								</actipro:DocumentWindow>
 
 								<actipro:DocumentWindow Title="Document2.txt" Description="Document2"
 										FileName="C:\Users\Actipro\My Documents\Document2.txt"
-										Icon="/Images/Icons/TextDocument16.png">
+										Icon="{StaticResource IconTextDocument16}">
 									<TextBox BorderThickness="0" Text="The second document." TextWrapping="Wrap" />
 								</actipro:DocumentWindow>
 
@@ -73,16 +73,16 @@
 			<actipro:TabbedMdiHost HasTabIcons="$(DocumentWindowsHaveTabIcons)">
 				<actipro:TabbedMdiContainer>
 
-					<actipro:DocumentWindow ... Icon="/Images/Icons/TextDocument16.png" />
-					<actipro:DocumentWindow ... Icon="/Images/Icons/TextDocument16.png" />
+					<actipro:DocumentWindow ... Icon="{StaticResource IconTextDocument16}" />
+					<actipro:DocumentWindow ... Icon="{StaticResource IconTextDocument16}" />
 
 				</actipro:TabbedMdiContainer>
 			</actipro:TabbedMdiHost>
 		</actipro:Workspace>
 
 		<actipro:ToolWindowContainer>
-			<actipro:ToolWindow ... Icon="/Images/Icons/SolutionExplorer16.png" />
-			<actipro:ToolWindow ... Icon="/Images/Icons/ClassView16.png" />
+			<actipro:ToolWindow ... Icon="{StaticResource IconSolutionExplorer16}" />
+			<actipro:ToolWindow ... Icon="{StaticResource IconClassView16}" />
 		</actipro:ToolWindowContainer>
 
 	</actipro:SplitContainer>

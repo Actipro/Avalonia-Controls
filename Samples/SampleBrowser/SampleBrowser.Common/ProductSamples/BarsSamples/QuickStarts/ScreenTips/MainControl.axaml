@@ -28,8 +28,8 @@
 					<actipro:RibbonGroup Key="Simple" CanAutoCollapse="False">
 
 						<actipro:BarButton Key="SimpleDescription"
-							LargeIcon="/Images/Icons/QuickStart32.png"
-							SmallIcon="/Images/Icons/QuickStart16.png"
+							LargeIcon="{StaticResource IconQuickStart32}"
+							SmallIcon="{StaticResource IconQuickStart16}"
 							ToolTip.Tip="A ScreenTip is automatically generated for Bar controls that assign a string to the ToolTip.Tip property."
 							/>
 
@@ -39,31 +39,31 @@
 
 						<actipro:BarButton Key="Default" Title="Paste"
 							InputGesture="{x:Static TextBox.PasteGesture}"
-							LargeIcon="/Images/Icons/Paste32.png"
-							SmallIcon="/Images/Icons/Paste16.png"
+							LargeIcon="{StaticResource IconPaste32}"
+							SmallIcon="{StaticResource IconPaste16}"
 							ToolTip.Tip="Bar controls automatically generates a header from the Title property and input gesture (when available). If Title is not specified, the Label will be used instead." />
 
 						<actipro:RibbonControlGroup ItemVariantBehavior="AlwaysMedium">
 
 							<actipro:BarButton Key="AltHeader" Label="Alt. Header"
 								InputGesture="{x:Static TextBox.PasteGesture}"
-								LargeIcon="/Images/Icons/Paste32.png"
-								SmallIcon="/Images/Icons/Paste16.png"
+								LargeIcon="{StaticResource IconPaste32}"
+								SmallIcon="{StaticResource IconPaste16}"
 								ScreenTipHeader="Alternate Header"
 								ToolTip.Tip="This ScreenTip explicitly defines a header to override the default header." />
 
 							<actipro:BarButton Key="NoHeader" Label="No Header"
 								InputGesture="{x:Static TextBox.PasteGesture}"
-								LargeIcon="/Images/Icons/Paste32.png"
-								SmallIcon="/Images/Icons/Paste16.png"
+								LargeIcon="{StaticResource IconPaste32}"
+								SmallIcon="{StaticResource IconPaste16}"
 								ScreenTipHeader=""
 								ToolTip.Tip="Setting the ScreenTipHeader to an empty string will hide the default header."
 								ScreenTipFooter="If a footer is defined a standard ScreenTip is still used." />
 
 							<actipro:BarButton Key="NoHeaderOrFooter" Label="No Header/Footer"
 								InputGesture="{x:Static TextBox.PasteGesture}"
-								LargeIcon="/Images/Icons/Paste32.png"
-								SmallIcon="/Images/Icons/Paste16.png"
+								LargeIcon="{StaticResource IconPaste32}"
+								SmallIcon="{StaticResource IconPaste16}"
 								ScreenTipHeader=""
 								ToolTip.Tip="This ScreenTip with no header or footer looks like a normal ToolTip." />
 
@@ -76,8 +76,8 @@
 						<actipro:RibbonControlGroup ItemVariantBehavior="AlwaysMedium">
 
 							<actipro:BarButton Key="Advanced Footer"
-								LargeIcon="/Images/Icons/QuickStart32.png"
-								SmallIcon="/Images/Icons/QuickStart16.png"
+								LargeIcon="{StaticResource IconQuickStart32}"
+								SmallIcon="{StaticResource IconQuickStart16}"
 								>
 								<ToolTip.Tip>
 									<actipro:ScreenTip
@@ -87,7 +87,7 @@
 										>
 										<actipro:ScreenTip.Footer>
 											<Grid Margin="0,4" ColumnDefinitions="Auto,*">
-												<Image Margin="0,0,8,0" Width="16" Height="16" Source="/Images/Icons/Help16.png" />
+												<Image Margin="0,0,8,0" Width="16" Height="16" Source="{StaticResource IconHelp16}" />
 												<TextBlock Grid.Column="1" TextWrapping="Wrap" VerticalAlignment="Center" Text="Press F1 for more help." />
 											</Grid>
 										</actipro:ScreenTip.Footer>
@@ -96,8 +96,8 @@
 							</actipro:BarButton>
 
 							<actipro:BarButton Key="Complex"
-								LargeIcon="/Images/Icons/QuickStart32.png"
-								SmallIcon="/Images/Icons/QuickStart16.png">
+								LargeIcon="{StaticResource IconQuickStart32}"
+								SmallIcon="{StaticResource IconQuickStart16}">
 								<ToolTip.Tip>
 									<actipro:ScreenTip ComplexContentWidth="350" Header="ScreenTip Customization" Tag="[ComplexScreenTipHelpId]">
 										<actipro:ScreenTip.Content>
@@ -111,7 +111,7 @@
 										<actipro:ScreenTip.Footer>
 											<Grid Margin="0,8" ColumnDefinitions="Auto,*" RowDefinitions="Auto,Auto">
 
-												<Image Grid.Row="0" Grid.Column="0" Margin="0,0,8,0" Width="16" Height="16" Source="/Images/Icons/Help16.png" />
+												<Image Grid.Row="0" Grid.Column="0" Margin="0,0,8,0" Width="16" Height="16" Source="{StaticResource IconHelp16}" />
 												<TextBlock Grid.Row="0" Grid.Column="1" TextWrapping="Wrap" VerticalAlignment="Center" FontWeight="Bold" Text="Press F1 for more help."/>
 
 												<TextBlock Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2" Margin="0,8,0,0" TextWrapping="Wrap">Additional footer content can be placed here.</TextBlock>
@@ -122,8 +122,8 @@
 							</actipro:BarButton>
 
 							<actipro:BarButton Key="DynamicScreenTip" Label="Dynamic"
-								LargeIcon="/Images/Icons/QuickStart32.png"
-								SmallIcon="/Images/Icons/QuickStart16.png"
+								LargeIcon="{StaticResource IconQuickStart32}"
+								SmallIcon="{StaticResource IconQuickStart16}"
 								ToolTip.Tip="The footer of this screen tip will show the date/time it was displayed."
 								/>
 
@@ -193,7 +193,7 @@
 
 							<Image Margin="0,0,8,0"
 								Width="16" Height="16"
-								Source="/Images/Icons/Help16.png" />
+								Source="{StaticResource IconHelp16}" />
 
 							<TextBlock Grid.Column="1"
 								Text="Press F1 for more help."
@@ -228,7 +228,7 @@
 
 									<Image Grid.Row="0" Grid.Column="0" Margin="0,0,8,0"
 										Width="16" Height="16"
-										Source="/Images/Icons/Help16.png" />
+										Source="{StaticResource IconHelp16}" />
 
 									<TextBlock Grid.Row="0" Grid.Column="1"
 										FontWeight="Bold"
@@ -319,8 +319,8 @@ public partial class MainControl : UserControl {
 								ScreenTipFooter="{Binding #basicUsageFooter.Text, Mode=OneWay}"
 								ToolBarItemVariantBehavior="All"
 								ToolTip.Tip="{Binding #basicUsageToolTip.Text, Mode=OneWay}"
-								LargeIcon="/Images/Icons/QuickStart32.png"
-								SmallIcon="/Images/Icons/QuickStart16.png"
+								LargeIcon="{StaticResource IconQuickStart32}"
+								SmallIcon="{StaticResource IconQuickStart16}"
 								/>
 
 						</actipro:RibbonGroup>
@@ -468,8 +468,8 @@ public partial class SampleRootControl : UserControl {
 					<actipro:RibbonGroup Key="SampleGroup">
 
 						<actipro:BarButton Key="AdvancedFooter"
-							LargeIcon="/Images/Icons/QuickStart32.png"
-							SmallIcon="/Images/Icons/QuickStart16.png"
+							LargeIcon="{StaticResource IconQuickStart32}"
+							SmallIcon="{StaticResource IconQuickStart16}"
 							ToolBarItemVariantBehavior="All"
 							ToolTip.Tip="The Header and Footer can be set to any content."
 							>
@@ -478,7 +478,7 @@ public partial class SampleRootControl : UserControl {
 
 									<Image Margin="0,0,8,0"
 										Width="16" Height="16"
-										Source="/Images/Icons/Help16.png" />
+										Source="{StaticResource IconHelp16}" />
 
 									<TextBlock Grid.Column="1"
 										Text="Press F1 for more help." 
@@ -508,7 +508,7 @@ public partial class SampleRootControl : UserControl {
 
 						<Image Margin="0,0,8,0"
 							Width="16" Height="16"
-							Source="/Images/Icons/Help16.png" />
+							Source="{StaticResource IconHelp16}" />
 
 						<TextBlock Grid.Column="1"
 							Text="Press F1 for more help." 
@@ -539,8 +539,8 @@ public partial class SampleRootControl : UserControl {
 					<actipro:RibbonGroup Key="SampleGroup">
 
 						<actipro:BarButton Key="Complex"
-							LargeIcon="/Images/Icons/QuickStart32.png"
-							SmallIcon="/Images/Icons/QuickStart16.png"
+							LargeIcon="{StaticResource IconQuickStart32}"
+							SmallIcon="{StaticResource IconQuickStart16}"
 							ToolBarItemVariantBehavior="All">
 
 							<ToolTip.Tip>
@@ -566,7 +566,7 @@ public partial class SampleRootControl : UserControl {
 
 											<Image Grid.Row="0" Grid.Column="0" Margin="0,0,8,0"
 												Width="16" Height="16"
-												Source="/Images/Icons/Help16.png" />
+												Source="{StaticResource IconHelp16}" />
 
 											<TextBlock Grid.Row="0" Grid.Column="1"
 												FontWeight="Bold"
@@ -631,7 +631,7 @@ public partial class SampleRootControl : UserControl {
 
 								<Image Grid.Row="0" Grid.Column="0" Margin="0,0,8,0"
 									Width="16" Height="16"
-									Source="/Images/Icons/Help16.png" />
+									Source="{StaticResource IconHelp16}" />
 
 								<TextBlock Grid.Row="0" Grid.Column="1"
 									FontWeight="Bold"
@@ -673,8 +673,8 @@ public partial class SampleRootControl : UserControl {
 					<actipro:RibbonGroup Key="SampleGroup">
 
 						<actipro:BarButton Key="DynamicScreenTip" Label="Dynamic"
-							LargeIcon="/Images/Icons/QuickStart32.png"
-							SmallIcon="/Images/Icons/QuickStart16.png"
+							LargeIcon="{StaticResource IconQuickStart32}"
+							SmallIcon="{StaticResource IconQuickStart16}"
 							ToolBarItemVariantBehavior="All"
 							ToolTip.Tip="The footer of this screen tip will show the date/time it was displayed."
 							/>
@@ -692,8 +692,8 @@ public partial class SampleRootControl : UserControl {
 
 			<!-- The Key will be used to identify this button in code-behind -->
 			<actipro:BarButton Key="DynamicScreenTip" Label="Dynamic"
-				LargeIcon="/Images/Icons/QuickStart32.png"
-				SmallIcon="/Images/Icons/QuickStart16.png"
+				LargeIcon="{StaticResource IconQuickStart32}"
+				SmallIcon="{StaticResource IconQuickStart16}"
 				ToolTip.Tip="The footer of this screen tip will show the date/time it was displayed."
 				/>
 

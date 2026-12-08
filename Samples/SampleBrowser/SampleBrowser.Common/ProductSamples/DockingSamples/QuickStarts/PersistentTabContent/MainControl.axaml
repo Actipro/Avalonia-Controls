@@ -1,0 +1,99 @@
+<UserControl
+	xmlns="https://github.com/avaloniaui"
+	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+	xmlns:actipro="http://schemas.actiprosoftware.com/avaloniaui"
+	xmlns:local="using:ActiproSoftware.ProductSamples.DockingSamples.QuickStarts.PersistentTabContent"
+	xmlns:sampleBrowser="using:ActiproSoftware.SampleBrowser"
+	>
+
+	<sampleBrowser:ControlExampleItemsControl>
+		<sampleBrowser:ControlExampleItemsControl.Header>
+			<x:String xml:space="preserve">By default, a tab control keeps only the selected tab's content attached to the UI.  When you switch tabs, it detaches the old content and attaches the newly selected content.  When you return to the previously selected tab, the view may need to be rebuilt, or it may need to restart work that stopped when it was detached/unloaded.
+
+Persistent tab content keeps a tab's content attached after it's first selection and simply hides it while another tab is active.
+
+The tradeoff is that hidden views still use memory and may continue background work.  You can enable persistence just for the tabs that benefit.
+
+Tab persistence can be enabled for all Tool Windows, all Tabbed MDI windows, or for individual tool and document windows.</x:String>
+		</sampleBrowser:ControlExampleItemsControl.Header>
+
+		<sampleBrowser:ControlExample
+			Header="Persistent tab content"
+			Footer="This sample demonstrates work that is performed when a tab is attached and stopped when detached.  Select the 'Run Summary' tab and return to the 'Live Trace' tab.  Note how work is continued in the background only when 'Live Trace' content is preserved."
+			>
+			<StackPanel Spacing="8">
+
+				<actipro:DockSite Height="280" CanDocumentWindowsClose="False" CanDocumentWindowsFloat="False">
+					<actipro:Workspace>
+						<actipro:TabbedMdiHost CanDocumentTabsDrag="False">
+							<actipro:TabbedMdiContainer>
+								<actipro:DocumentWindow Title="Live Trace"
+									CanPersistTabContent="{Binding #keepLiveCaptureAttached.IsChecked, Mode=OneWay}">
+									<local:LiveTraceView />
+								</actipro:DocumentWindow>
+
+								<actipro:DocumentWindow Title="Run Summary">
+									<ScrollViewer>
+										<StackPanel Margin="16" Spacing="12" MaxWidth="480" HorizontalAlignment="Left">
+											<TextBlock Text="Upload retry in progress" FontSize="16" FontWeight="SemiBold" />
+											<TextBlock Text="Batch 12 timed out. Retrying the upload." TextWrapping="Wrap" />
+
+											<Grid ColumnDefinitions="*,Auto,Auto" RowDefinitions="Auto,Auto,Auto,Auto"
+												ColumnSpacing="24" RowSpacing="8">
+												<TextBlock Text="Step" FontWeight="SemiBold" />
+												<TextBlock Grid.Column="1" Text="Status" FontWeight="SemiBold" />
+												<TextBlock Grid.Column="2" Text="Elapsed" FontWeight="SemiBold" />
+
+												<TextBlock Grid.Row="1" Text="Fetch orders" />
+												<TextBlock Grid.Row="1" Grid.Column="1" Text="Complete" />
+												<TextBlock Grid.Row="1" Grid.Column="2" Text="1.2 s" />
+
+												<TextBlock Grid.Row="2" Text="Validate batch" />
+												<TextBlock Grid.Row="2" Grid.Column="1" Text="Complete" />
+												<TextBlock Grid.Row="2" Grid.Column="2" Text="0.4 s" />
+
+												<TextBlock Grid.Row="3" Text="Upload batch" />
+												<TextBlock Grid.Row="3" Grid.Column="1" Text="Retrying" />
+												<TextBlock Grid.Row="3" Grid.Column="2" Text="—" />
+											</Grid>
+										</StackPanel>
+									</ScrollViewer>
+								</actipro:DocumentWindow>
+							</actipro:TabbedMdiContainer>
+						</actipro:TabbedMdiHost>
+					</actipro:Workspace>
+				</actipro:DockSite>
+			</StackPanel>
+
+			<sampleBrowser:ControlExample.Options>
+				<CheckBox x:Name="keepLiveCaptureAttached" IsChecked="True" Content="Persist 'Live Trace' content" />
+			</sampleBrowser:ControlExample.Options>
+			<sampleBrowser:ControlExample.CodeExamples>
+				<sampleBrowser:CodeExample xml:space="preserve"><![CDATA[
+<actipro:DockSite CanToolWindowsPersistTabContent="False">
+	<actipro:Workspace>
+		<actipro:TabbedMdiHost CanDocumentsPersistTabContent="False">
+
+			<actipro:TabbedMdiContainer>
+
+				<!-- 'Live Trace' overrides the default to force content peristence -->
+				<actipro:DocumentWindow Title="Live Trace" CanPersistTabContent="True">
+					...
+				</actipro:DocumentWindow>
+
+				<!-- 'Run Summary' inherits the default from TabbedMdiContainer.CanDocumentsPersistTabContent -->
+				<actipro:DocumentWindow Title="Run Summary">
+					...
+				</actipro:DocumentWindow>
+
+			</actipro:TabbedMdiContainer>
+
+		</actipro:TabbedMdiHost>
+	</actipro:Workspace>
+</actipro:DockSite>
+]]></sampleBrowser:CodeExample>
+			</sampleBrowser:ControlExample.CodeExamples>
+		</sampleBrowser:ControlExample>
+	</sampleBrowser:ControlExampleItemsControl>
+
+</UserControl>

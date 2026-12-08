@@ -83,7 +83,7 @@ public partial class MainControl : UserControl {
 		var window = new DocumentWindow(dockSite,
 			serializationId: $"DocumentWindow{index}",
 			title,
-			ImageLoader.GetIcon("TextDocument16.png"),
+			ImageLoader.GetIcon("IconTextDocument16"),
 			content: textBox);
 
 		return window;
@@ -107,7 +107,7 @@ public partial class MainControl : UserControl {
 		var window = new ToolWindow(dockSite,
 			serializationId: $"ToolWindow{index}",
 			title,
-			ImageLoader.GetIcon("Properties16.png"),
+			ImageLoader.GetIcon("IconProperties16"),
 			content: textBox);
 
 		return window;

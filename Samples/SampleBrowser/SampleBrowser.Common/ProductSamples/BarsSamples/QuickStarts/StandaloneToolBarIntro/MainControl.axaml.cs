@@ -35,32 +35,32 @@ public partial class MainControl : UserControl {
 	private static StandaloneToolBarViewModel CreateBasicUsageStandaloneToolBarViewModel() {
 		return new StandaloneToolBarViewModel() {
 			Items = {
-				new BarButtonViewModel("Undo") { KeyTipText = "AZ", SmallIcon = ImageLoader.GetIcon("Undo16.png") },
-				new BarButtonViewModel("Redo") { KeyTipText = "AQ", SmallIcon = ImageLoader.GetIcon("Redo16.png") },
+				new BarButtonViewModel("Undo") { KeyTipText = "AZ", SmallIcon = ImageLoader.GetIcon("IconUndo16") },
+				new BarButtonViewModel("Redo") { KeyTipText = "AQ", SmallIcon = ImageLoader.GetIcon("IconRedo16") },
 				new BarSeparatorViewModel(),
-				new BarButtonViewModel("New") { SmallIcon = ImageLoader.GetIcon("New16.png"), ToolBarItemVariantBehavior = ItemVariantBehavior.AlwaysMedium },
-				new BarButtonViewModel("Open") { SmallIcon = ImageLoader.GetIcon("Open16.png"), ToolBarItemVariantBehavior = ItemVariantBehavior.AlwaysMedium },
-				new BarButtonViewModel("Save") { SmallIcon = ImageLoader.GetIcon("Save16.png"), ToolBarItemVariantBehavior = ItemVariantBehavior.AlwaysMedium },
+				new BarButtonViewModel("New") { SmallIcon = ImageLoader.GetIcon("IconNew16"), ToolBarItemVariantBehavior = ItemVariantBehavior.AlwaysMedium },
+				new BarButtonViewModel("Open") { SmallIcon = ImageLoader.GetIcon("IconOpen16"), ToolBarItemVariantBehavior = ItemVariantBehavior.AlwaysMedium },
+				new BarButtonViewModel("Save") { SmallIcon = ImageLoader.GetIcon("IconSave16"), ToolBarItemVariantBehavior = ItemVariantBehavior.AlwaysMedium },
 				new BarSeparatorViewModel(),
-				new BarButtonViewModel("Cut") { KeyTipText = "X", SmallIcon = ImageLoader.GetIcon("Cut16.png") },
-				new BarButtonViewModel("Copy") { KeyTipText = "C", SmallIcon = ImageLoader.GetIcon("Copy16.png") },
+				new BarButtonViewModel("Cut") { KeyTipText = "X", SmallIcon = ImageLoader.GetIcon("IconCut16") },
+				new BarButtonViewModel("Copy") { KeyTipText = "C", SmallIcon = ImageLoader.GetIcon("IconCopy16") },
 				new BarSplitButtonViewModel("PasteMenu", "Paste", "V") {
-					SmallIcon = ImageLoader.GetIcon("Paste16.png"),
+					SmallIcon = ImageLoader.GetIcon("IconPaste16"),
 					MenuItems = {
-						new BarButtonViewModel("Paste") { SmallIcon = ImageLoader.GetIcon("Paste16.png") },
-						new BarButtonViewModel("PasteSpecial") { KeyTipText = "S", SmallIcon = ImageLoader.GetIcon("PasteSpecial16.png") },
+						new BarButtonViewModel("Paste") { SmallIcon = ImageLoader.GetIcon("IconPaste16") },
+						new BarButtonViewModel("PasteSpecial") { KeyTipText = "S", SmallIcon = ImageLoader.GetIcon("IconPasteSpecial16") },
 					}
 				},
-				new BarButtonViewModel("FormatPainter") { SmallIcon = ImageLoader.GetIcon("FormatPainter16.png") },
+				new BarButtonViewModel("FormatPainter") { SmallIcon = ImageLoader.GetIcon("IconFormatPainter16") },
 				new BarSeparatorViewModel(),
-				new BarToggleButtonViewModel("Bold") { KeyTipText = "1", SmallIcon = ImageLoader.GetIcon("Bold16.png") },
-				new BarToggleButtonViewModel("Italic") { KeyTipText = "2", SmallIcon = ImageLoader.GetIcon("Italic16.png") },
-				new BarToggleButtonViewModel("Underline") { KeyTipText = "3", SmallIcon = ImageLoader.GetIcon("Underline16.png") },
+				new BarToggleButtonViewModel("Bold") { KeyTipText = "1", SmallIcon = ImageLoader.GetIcon("IconBold16") },
+				new BarToggleButtonViewModel("Italic") { KeyTipText = "2", SmallIcon = ImageLoader.GetIcon("IconItalic16") },
+				new BarToggleButtonViewModel("Underline") { KeyTipText = "3", SmallIcon = ImageLoader.GetIcon("IconUnderline16") },
 				new BarSeparatorViewModel(),
-				new BarButtonViewModel("IncreaseFontSize") { KeyTipText = "FG", SmallIcon = ImageLoader.GetIcon("GrowFont16.png") },
-				new BarButtonViewModel("DecreaseFontSize") { KeyTipText = "FK", SmallIcon = ImageLoader.GetIcon("ShrinkFont16.png") },
-				new BarButtonViewModel("Subscript") { KeyTipText = "5", SmallIcon = ImageLoader.GetIcon("Subscript16.png") },
-				new BarButtonViewModel("Superscript") { KeyTipText = "6", SmallIcon = ImageLoader.GetIcon("Superscript16.png") },
+				new BarButtonViewModel("IncreaseFontSize") { KeyTipText = "FG", SmallIcon = ImageLoader.GetIcon("IconGrowFont16") },
+				new BarButtonViewModel("DecreaseFontSize") { KeyTipText = "FK", SmallIcon = ImageLoader.GetIcon("IconShrinkFont16") },
+				new BarButtonViewModel("Subscript") { KeyTipText = "5", SmallIcon = ImageLoader.GetIcon("IconSubscript16") },
+				new BarButtonViewModel("Superscript") { KeyTipText = "6", SmallIcon = ImageLoader.GetIcon("IconSuperscript16") },
 			}
 		};
 	}

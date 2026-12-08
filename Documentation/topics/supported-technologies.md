@@ -30,12 +30,15 @@ The assemblies have dependencies on the Avalonia framework as follows:
 <tbody>
 
 <tr>
-<td>Actipro Controls v26.2.0</td>
+<td>Actipro Controls v26.2.x</td>
 <td>
 
 - Avalonia v12.1.2 or later
-- Native themes compatible up to Avalonia v12.1.3
+- Native themes compatible up to Avalonia v12.1.6
 - *Minor updates to Avalonia are expected to be supported and will be verified as they are released*
+
+</td>
+</tr>
 
 <tr>
 <td>Actipro Controls v26.1.0</td>

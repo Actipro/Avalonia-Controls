@@ -70,12 +70,12 @@
 
 					<actipro:RibbonTabItem Key="SampleTab">
 
-						<actipro:RibbonGroup Key="SampleGroup" SmallIcon="/Images/Icons/ColorPicker16.png">
+						<actipro:RibbonGroup Key="SampleGroup" SmallIcon="{StaticResource IconColorPicker16}">
 
 							<actipro:RibbonControlGroup>
 								<actipro:BarPopupButton Key="ColorPicker"
-									LargeIcon="/Images/Icons/ColorPicker32.png"
-									SmallIcon="/Images/Icons/ColorPicker16.png"
+									LargeIcon="{StaticResource IconColorPicker32}"
+									SmallIcon="{StaticResource IconColorPicker16}"
 									ToolBarItemVariantBehavior="All"
 									>
 									<actipro:BarMenuGallery Key="ColorPickerGallery"
@@ -158,8 +158,8 @@
 			<actipro:RibbonControlGroup ... >
 			
 				<actipro:BarPopupButton Key="ColorPicker"
-					LargeIcon="/Images/Icons/ColorPicker32.png"
-					SmallIcon="/Images/Icons/ColorPicker16.png"
+					LargeIcon="{StaticResource IconColorPicker32}"
+					SmallIcon="{StaticResource IconColorPicker16}"
 					ToolBarItemVariantBehavior="All">
 
 					<actipro:BarMenuGallery Key="ColorPickerGallery"$(UseAccentedItemBorderAttribute)
@@ -238,8 +238,8 @@ public partial class SampleRootControl : UserControl {
 						new RibbonGroupViewModel("SampleGroup") {
 							Items = {
 								new BarPopupButtonViewModel("ColorPicker") {
-									LargeIcon = ImageLoader.GetIcon("ColorPicker32.png"),
-									SmallIcon = ImageLoader.GetIcon("ColorPicker16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconColorPicker32"),
+									SmallIcon = ImageLoader.GetIcon("IconColorPicker16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 									MenuItems = {
 
@@ -332,12 +332,12 @@ public partial class SampleRootControl : UserControl {
 
 					<actipro:RibbonTabItem Key="SampleTab">
 
-						<actipro:RibbonGroup Key="SampleGroup" SmallIcon="/Images/Icons/ColorPicker16.png">
+						<actipro:RibbonGroup Key="SampleGroup" SmallIcon="{StaticResource IconColorPicker16}">
 
 							<actipro:RibbonControlGroup>
 								<actipro:BarPopupButton Key="ColorPicker"
-									LargeIcon="/Images/Icons/ColorPicker32.png"
-									SmallIcon="/Images/Icons/ColorPicker16.png"
+									LargeIcon="{StaticResource IconColorPicker32}"
+									SmallIcon="{StaticResource IconColorPicker16}"
 									ToolBarItemVariantBehavior="All">
 
 									<!-- MinColumnCount/MaxColumnCount must be set to the number of colors per grouped row for proper layout -->
@@ -579,12 +579,12 @@ public partial class SampleRootControl : UserControl {
 
 					<actipro:RibbonTabItem Key="SampleTab">
 
-						<actipro:RibbonGroup Key="SampleGroup" SmallIcon="/Images/Icons/ColorPicker16.png">
+						<actipro:RibbonGroup Key="SampleGroup" SmallIcon="{StaticResource IconColorPicker16}">
 
 							<actipro:RibbonControlGroup>
 								<actipro:BarPopupButton Key="ColorPicker"
-									LargeIcon="/Images/Icons/ColorPicker32.png"
-									SmallIcon="/Images/Icons/ColorPicker16.png"
+									LargeIcon="{StaticResource IconColorPicker32}"
+									SmallIcon="{StaticResource IconColorPicker16}"
 									ToolBarItemVariantBehavior="All">
 
 									<!-- MinColumnCount/MaxColumnCount must be set to the number of colors per grouped row for proper layout -->
@@ -762,12 +762,12 @@ public partial class SampleRootControl : UserControl {
 
 					<actipro:RibbonTabItem Key="SampleTab">
 
-						<actipro:RibbonGroup Key="SampleGroup" SmallIcon="/Images/Icons/ColorPicker16.png">
+						<actipro:RibbonGroup Key="SampleGroup" SmallIcon="{StaticResource IconColorPicker16}">
 
 							<actipro:RibbonControlGroup>
 								<actipro:BarPopupButton Key="ColorPicker"
-									LargeIcon="/Images/Icons/ColorPicker32.png"
-									SmallIcon="/Images/Icons/ColorPicker16.png"
+									LargeIcon="{StaticResource IconColorPicker32}"
+									SmallIcon="{StaticResource IconColorPicker16}"
 									ToolBarItemVariantBehavior="All">
 
 									<!-- MinColumnCount/MaxColumnCount must be set to the number of colors per grouped row for proper layout -->
@@ -1013,12 +1013,12 @@ public partial class SampleRootControl : UserControl {
 
 					<actipro:RibbonTabItem Key="SampleTab">
 
-						<actipro:RibbonGroup Key="SampleGroup" SmallIcon="/Images/Icons/ColorPicker16.png">
+						<actipro:RibbonGroup Key="SampleGroup" SmallIcon="{StaticResource IconColorPicker16}">
 
 							<actipro:RibbonControlGroup>
 								<actipro:BarPopupButton Key="ColorPicker"
-									LargeIcon="/Images/Icons/ColorPicker32.png"
-									SmallIcon="/Images/Icons/ColorPicker16.png"
+									LargeIcon="{StaticResource IconColorPicker32}"
+									SmallIcon="{StaticResource IconColorPicker16}"
 									ToolBarItemVariantBehavior="All">
 
 									<actipro:BarMenuGallery Label="ColorPickerGallery"
@@ -1287,12 +1287,12 @@ public partial class SampleRootControl : UserControl {
 
 					<actipro:RibbonTabItem Key="SampleTab">
 
-						<actipro:RibbonGroup Key="SampleGroup" SmallIcon="/Images/Icons/ColorPicker16.png">
+						<actipro:RibbonGroup Key="SampleGroup" SmallIcon="{StaticResource IconColorPicker16}">
 
 							<actipro:RibbonControlGroup>
 								<actipro:BarPopupButton Key="ColorPicker"
-									LargeIcon="/Images/Icons/ColorPicker32.png"
-									SmallIcon="/Images/Icons/ColorPicker16.png"
+									LargeIcon="{StaticResource IconColorPicker32}"
+									SmallIcon="{StaticResource IconColorPicker16}"
 									ToolBarItemVariantBehavior="All">
 
 									<!-- Menu item (before)-->
@@ -1314,7 +1314,7 @@ public partial class SampleRootControl : UserControl {
 									</actipro:BarMenuGallery>
 									
 									<!-- Menu item (after)-->
-									<actipro:BarMenuItem Key="MoreColors" Label="More colors..." Command="{Binding #sampleRootControl.NotImplementedCommand}" SmallIcon="/Images/Icons/ColorPicker16.png" />
+									<actipro:BarMenuItem Key="MoreColors" Label="More colors..." Command="{Binding #sampleRootControl.NotImplementedCommand}" SmallIcon="{StaticResource IconColorPicker16}" />
 
 								</actipro:BarPopupButton>
 							</actipro:RibbonControlGroup>
@@ -1515,12 +1515,12 @@ public partial class SampleRootControl : UserControl {
 
 					<actipro:RibbonTabItem Key="SampleTab">
 
-						<actipro:RibbonGroup Key="SampleGroup" SmallIcon="/Images/Icons/ColorPicker16.png">
+						<actipro:RibbonGroup Key="SampleGroup" SmallIcon="{StaticResource IconColorPicker16}">
 
 							<actipro:RibbonControlGroup>
 								<actipro:BarPopupButton Key="ColorPicker"
-									LargeIcon="/Images/Icons/ColorPicker32.png"
-									SmallIcon="/Images/Icons/ColorPicker16.png"
+									LargeIcon="{StaticResource IconColorPicker32}"
+									SmallIcon="{StaticResource IconColorPicker16}"
 									ToolBarItemVariantBehavior="All">
 
 									<actipro:BarMenuGallery Label="ColorPickerGallery"

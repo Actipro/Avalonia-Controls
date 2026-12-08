@@ -216,3 +216,30 @@ When the [AdvancedTabControl](xref:@ActiproUIRoot.Controls.Docking.AdvancedTabCo
 > [!TIP]
 > Use the [ActivateNormalTabKeyModifiers](xref:@ActiproUIRoot.Controls.Docking.AdvancedTabControl.ActivateNormalTabKeyModifiers), [ActivatePinnedTabKeyModifiers](xref:@ActiproUIRoot.Controls.Docking.AdvancedTabControl.ActivatePinnedTabKeyModifiers), and [ActivatePreviewTabKeyModifiers](xref:@ActiproUIRoot.Controls.Docking.AdvancedTabControl.ActivatePreviewTabKeyModifiers) properties to customize the key modifiers that are used to activate each tab.
 }
+
+## Tab Content Persistence
+
+By default, most tab controls keeps only the selected tab's content attached to the UI.  When you switch tabs, it detaches the old content and attches the newly selected content.  When you return, the view may need to be rebuilt, or it may need to restart work that stopped when it was detached/unloaded.
+
+When configured to be persistent, a tab's content attaches after the first time it is selected and simply hides it while another tab is active.  This is useful for views that are expensive to initialize or that benefit from staying attached.
+
+The tradeoff is that hidden views still use memory and may continue background work. For this reason, we recommend you enable persistence just for the tabs that benefit.
+
+The [AdvancedTabControl](xref:@ActiproUIRoot.Controls.Docking.AdvancedTabControl).[IsTabContentPersistent](xref:@ActiproUIRoot.Controls.Docking.AdvancedTabControl.IsTabContentPersistent) property defaults to `false`. Set it to `true` to enable content peristence for all tabs by default.
+
+To configure individual tabs, use [AdvancedTabItem.IsContentPersistent](xref:@ActiproUIRoot.Controls.Docking.AdvancedTabItem.IsContentPersistent). Set it to `true` to retain the content, `false` to release it on deselection, or `null` to use the tab control's current default.
+
+### Custom Tempalates
+
+@if (avalonia) {
+A custom [AdvancedTabControl](xref:@ActiproUIRoot.Controls.Docking.AdvancedTabControl) template that supports persistence must contain a `Panel` named `PART_ContentHost` whose only declared child is a `ContentPresenter` named `PART_SelectedContentPresenter`. Leave the presenter's `Content`, `ContentTemplate`, and `DataContext` unset and unbound so the control can manage them.
+
+The default template places the panel inside the content border. Do not include `ContentPresenter` parts named `PART_SelectedContentHost` or `PART_SelectedContentHost2`.
+}
+@if (wpf) {
+A custom [AdvancedTabControl](xref:@ActiproUIRoot.Controls.Docking.AdvancedTabControl) template that supports persistence must contain a `Panel` named `PART_ContentHost` whose only declared child is a `ContentPresenter` named `PART_SelectedContentPresenter`. Leave that presenter's `Content`, `ContentTemplate`, `ContentTemplateSelector`, and `ContentStringFormat` unset and unbound so the control can manage them.
+
+If the template includes a `ContentPresenter` named `PART_SelectedContentHost`, set its `Content` directly to the `PART_ContentHost` panel. The default template uses this arrangement for native keyboard navigation and automation. It sets `ContentSource` to an empty string on both presenters to prevent automatic content aliasing.
+}
+
+A custom template that presents selected content through its own bindings can continue to display only the selected tab when persistence is disabled for all tabs. If any tab requests persistence with an incompatible template, the control throws an `InvalidOperationException`.

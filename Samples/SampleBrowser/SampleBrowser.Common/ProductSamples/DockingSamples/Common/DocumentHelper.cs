@@ -50,7 +50,7 @@ public static class DocumentHelper {
 		};
 
 		// Create the document
-		var documentWindow = new DocumentWindow(dockSite, name, title, ImageLoader.GetIcon("TextDocument16.png"), textBox) {
+		var documentWindow = new DocumentWindow(dockSite, name, title, ImageLoader.GetIcon("IconTextDocument16"), textBox) {
 			Description = "Text document",
 			FileName = fileName,
 		};

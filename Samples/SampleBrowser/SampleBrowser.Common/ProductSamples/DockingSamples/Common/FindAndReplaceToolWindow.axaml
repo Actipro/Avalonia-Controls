@@ -5,7 +5,7 @@
 	xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
 	xmlns:actipro="http://schemas.actiprosoftware.com/avaloniaui"
 	xmlns:sampleBrowser="using:ActiproSoftware.SampleBrowser"
-	Icon="/Images/Icons/Find16.png"
+	Icon="{StaticResource IconFind16}"
 	SerializationId="FindAndReplace"
 	Title="Find &amp; Replace"
 	Description="Finds or replaces text within the primary document"

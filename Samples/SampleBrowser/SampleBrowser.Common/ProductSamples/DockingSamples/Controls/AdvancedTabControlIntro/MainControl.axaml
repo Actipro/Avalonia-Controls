@@ -5,6 +5,7 @@
 	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
 	xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
 	xmlns:actipro="http://schemas.actiprosoftware.com/avaloniaui"
+	xmlns:local="using:ActiproSoftware.ProductSamples.DockingSamples.Controls.AdvancedTabControlIntro"
 	xmlns:sampleBrowser="using:ActiproSoftware.SampleBrowser"
 	>
 	<UserControl.Resources>
@@ -31,7 +32,7 @@
 				CanTabsDrag="True">
 				<actipro:AdvancedTabControl.ItemContainerTheme>
 					<ControlTheme TargetType="actipro:AdvancedTabItem" BasedOn="{StaticResource {x:Type actipro:AdvancedTabItem}}">
-						<Setter Property="Icon" Value="/Images/Icons/RichTextDocument16.png" />
+						<Setter Property="Icon" Value="{StaticResource IconRichTextDocument16}" />
 						<Setter Property="CanClose" Value="True" />
 						<Setter Property="CanPin" Value="True" />
 						<Setter Property="CanPromote" Value="True" />
@@ -100,7 +101,7 @@
 															   Value=" CanClose=&quot;True&quot;" />
 						<sampleBrowser:CodeExampleSubstitution Key="TabItemIconAttribute"
 															   IsEnabled="{Binding HasTabIcons}"
-															   Value=" Icon=&quot;/Images/Icons/RichTextDocument16.png&quot;" />
+															   Value=" Icon=&quot;{StaticResource IconRichTextDocument16}&quot;" />
 					</sampleBrowser:CodeExample.Substitutions>
 				</sampleBrowser:CodeExample>
 			</sampleBrowser:ControlExample.CodeExamples>
@@ -666,13 +667,13 @@ default values for informational purposes only and can be deleted if unchanged.
 
 			<StackPanel>
 				<actipro:AdvancedTabControl x:Name="tabStylingUsage" TabSpacing="-5" TabNearSlantExtent="10">
-					<actipro:AdvancedTabItem Header="Document1.txt" Icon="/Images/Icons/RichTextDocument16.png">
+					<actipro:AdvancedTabItem Header="Document1.txt" Icon="{StaticResource IconRichTextDocument16}">
 						<TextBox Text="Content 1" Margin="10" AcceptsReturn="True" />
 					</actipro:AdvancedTabItem>
-					<actipro:AdvancedTabItem Header="Document2.txt" Icon="/Images/Icons/RichTextDocument16.png">
+					<actipro:AdvancedTabItem Header="Document2.txt" Icon="{StaticResource IconRichTextDocument16}">
 						<TextBox Text="Content 2" Margin="10" AcceptsReturn="True" />
 					</actipro:AdvancedTabItem>
-					<actipro:AdvancedTabItem Header="Document3.txt" Icon="/Images/Icons/RichTextDocument16.png">
+					<actipro:AdvancedTabItem Header="Document3.txt" Icon="{StaticResource IconRichTextDocument16}">
 						<TextBox Text="Content 3" Margin="10" AcceptsReturn="True" />
 					</actipro:AdvancedTabItem>
 				</actipro:AdvancedTabControl>
@@ -723,6 +724,55 @@ default values for informational purposes only and can be deleted if unchanged.
 						<sampleBrowser:CodeExampleSubstitution Key="TabFarSlantExtent" Value="{Binding TabFarSlantExtent}" />
 						<sampleBrowser:CodeExampleSubstitution Key="MinTabExtent" Value="{Binding MinTabExtent}" />
 						<sampleBrowser:CodeExampleSubstitution Key="MaxTabExtent" Value="{Binding MaxTabExtent}" />
+					</sampleBrowser:CodeExample.Substitutions>
+				</sampleBrowser:CodeExample>
+			</sampleBrowser:ControlExample.CodeExamples>
+		</sampleBrowser:ControlExample>
+
+
+		<sampleBrowser:ControlExample
+			Header="Tab persistence"
+			Footer="Typically, only the content of a selected tab is loaded in the visual tree.  For large, complex, or interop content, it may be desireable to keep the tab content persisted in the visual tree and hide it instead. The tradeoff is that hidden views still use memory and may continue background work.  You can enable persistence just for the tabs that benefit."
+			DataContext="{Binding #tabPersistenceUsage}"
+			>
+
+			<actipro:AdvancedTabControl x:Name="tabPersistenceUsage">
+				<actipro:AdvancedTabItem x:Name="persistenceTab1" Header="Tab 1">
+					<local:TabPersistenceView DataContext="{Binding #persistenceTab1}" />
+				</actipro:AdvancedTabItem>
+				<actipro:AdvancedTabItem x:Name="persistenceTab2" Header="Tab 2" IsContentPersistent="True">
+					<local:TabPersistenceView DataContext="{Binding #persistenceTab2}" />
+				</actipro:AdvancedTabItem>
+				<actipro:AdvancedTabItem x:Name="persistenceTab3" Header="Tab 3" IsContentPersistent="False">
+					<local:TabPersistenceView DataContext="{Binding #persistenceTab3}" />
+				</actipro:AdvancedTabItem>
+			</actipro:AdvancedTabControl>
+
+			<sampleBrowser:ControlExample.Options>
+				<CheckBox IsChecked="{Binding IsTabContentPersistent, Mode=TwoWay}">Persist tab content (default)</CheckBox>
+			</sampleBrowser:ControlExample.Options>
+			<sampleBrowser:ControlExample.CodeExamples>
+				<sampleBrowser:CodeExample xml:space="preserve">
+					<![CDATA[
+<actipro:AdvancedTabControl$(IsTabContentPersistentAttribute) ...>
+	<actipro:AdvancedTabItem Header="Tab 1"$(Tab1IsContentPersistentAttribute) .../>
+	<actipro:AdvancedTabItem Header="Tab 2"$(Tab2IsContentPersistentAttribute) .../>
+	<actipro:AdvancedTabItem Header="Tab 3"$(Tab3IsContentPersistentAttribute) .../>
+</actipro:AdvancedTabControl>
+					]]>
+					<sampleBrowser:CodeExample.Substitutions>
+						<sampleBrowser:CodeExampleSubstitution Key="IsTabContentPersistentAttribute"
+															   IsEnabled="{Binding IsTabContentPersistent}"
+															   Value=" IsTabContentPersistent=&quot;True&quot;" />
+						<sampleBrowser:CodeExampleSubstitution Key="Tab1IsContentPersistentAttribute"
+															   IsEnabled="{Binding #persistenceTab1.IsContentPersistent, Converter={x:Static ObjectConverters.IsNotNull}}"
+															   Value="{Binding #persistenceTab1.IsContentPersistent, StringFormat=' IsContentPersistent=&quot;{0}&quot;'}" />
+						<sampleBrowser:CodeExampleSubstitution Key="Tab2IsContentPersistentAttribute"
+															   IsEnabled="{Binding #persistenceTab2.IsContentPersistent, Converter={x:Static ObjectConverters.IsNotNull}}"
+															   Value="{Binding #persistenceTab2.IsContentPersistent, StringFormat=' IsContentPersistent=&quot;{0}&quot;'}" />
+						<sampleBrowser:CodeExampleSubstitution Key="Tab3IsContentPersistentAttribute"
+															   IsEnabled="{Binding #persistenceTab3.IsContentPersistent, Converter={x:Static ObjectConverters.IsNotNull}}"
+															   Value="{Binding #persistenceTab3.IsContentPersistent, StringFormat=' IsContentPersistent=&quot;{0}&quot;'}" />
 					</sampleBrowser:CodeExample.Substitutions>
 				</sampleBrowser:CodeExample>
 			</sampleBrowser:ControlExample.CodeExamples>

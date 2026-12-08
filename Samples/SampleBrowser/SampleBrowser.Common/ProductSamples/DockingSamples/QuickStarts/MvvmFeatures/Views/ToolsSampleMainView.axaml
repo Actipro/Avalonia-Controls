@@ -61,7 +61,7 @@
 		<actipro:Workspace>
 			<actipro:TabbedMdiHost>
 				<actipro:TabbedMdiContainer>
-					<actipro:DocumentWindow Title="Tools List" Icon="/Images/Icons/DocumentOutline16.png">
+					<actipro:DocumentWindow Title="Tools List" Icon="{StaticResource IconDocumentOutline16}">
 						<DataGrid
 							BorderThickness="0"
 							SelectedIndex="0"

@@ -57,39 +57,39 @@ public partial class MainControl : UserControl {
 				Command = new DelegateCommand<TextBox>(p => p?.Undo(), p => p?.CanUndo == true),
 				CommandParameter = textBox,
 				InputGesture = keymap?.Undo.FirstOrDefault(),
-				SmallIcon = ImageLoader.GetIcon("Undo16.png")
+				SmallIcon = ImageLoader.GetIcon("IconUndo16")
 			},
 			new BarButtonViewModel("Redo") {
 				Command = new DelegateCommand<TextBox>(p => p?.Redo(), p => p?.CanRedo == true),
 				CommandParameter = textBox,
 				InputGesture = keymap?.Redo.FirstOrDefault(),
-				SmallIcon = ImageLoader.GetIcon("Redo16.png")
+				SmallIcon = ImageLoader.GetIcon("IconRedo16")
 			},
 			new BarSeparatorViewModel(),
 			new BarButtonViewModel("Cut") {
 				Command = new DelegateCommand<TextBox>(p => p?.Cut(), p => p?.CanCut == true),
 				CommandParameter = textBox,
 				InputGesture = keymap?.Cut.FirstOrDefault(),
-				SmallIcon = ImageLoader.GetIcon("Cut16.png"),
+				SmallIcon = ImageLoader.GetIcon("IconCut16"),
 			},
 			new BarButtonViewModel("Copy") {
 				Command = new DelegateCommand<TextBox>(p => p?.Copy(), p => p?.CanCopy == true),
 				CommandParameter = textBox,
 				InputGesture = keymap?.Copy.FirstOrDefault(),
-				SmallIcon = ImageLoader.GetIcon("Copy16.png")
+				SmallIcon = ImageLoader.GetIcon("IconCopy16")
 			},
 			new BarButtonViewModel("Paste") {
 				Command = new DelegateCommand<TextBox>(p => p?.Paste(), p => p?.CanPaste== true),
 				CommandParameter = textBox,
 				InputGesture = keymap?.Paste.FirstOrDefault(),
-				SmallIcon = ImageLoader.GetIcon("Paste16.png")
+				SmallIcon = ImageLoader.GetIcon("IconPaste16")
 			},
 			new BarSeparatorViewModel(),
 			new BarButtonViewModel("SelectAll") {
 				Command = new DelegateCommand<TextBox>(p => p?.SelectAll()),
 				CommandParameter = textBox,
 				InputGesture = keymap?.SelectAll.FirstOrDefault(),
-				SmallIcon = ImageLoader.GetIcon("SelectAll16.png")
+				SmallIcon = ImageLoader.GetIcon("IconSelectAll16")
 			},
 		];
 	}
@@ -111,8 +111,8 @@ public partial class MainControl : UserControl {
 							Items = {
 
 								new BarPopupButtonViewModel("PopupMenu") {
-									LargeIcon = ImageLoader.GetIcon("Height32.png"),
-									SmallIcon = ImageLoader.GetIcon("Height16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconHeight32"),
+									SmallIcon = ImageLoader.GetIcon("IconHeight16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 									MenuItems = {
 
@@ -247,8 +247,8 @@ public partial class MainControl : UserControl {
 
 								new BarPopupButtonViewModel("PopupMenu") {
 									Description = "Common menu controls shown in states and configurations based on the sample options.",
-									LargeIcon = ImageLoader.GetIcon("Menu32.png"),
-									SmallIcon = ImageLoader.GetIcon("Menu16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconMenu32"),
+									SmallIcon = ImageLoader.GetIcon("IconMenu16"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
 									MenuItems = {
 
@@ -310,10 +310,10 @@ public partial class MainControl : UserControl {
 	}
 
 	private static IImage? GetViewModelLargeIcon(string key)
-		=> ImageLoader.GetIcon($"{key}32.png");
+		=> ImageLoader.GetIcon($"Icon{key}32");
 
 	private static IImage? GetViewModelSmallIcon(string key)
-		=> ImageLoader.GetIcon($"{key}16.png");
+		=> ImageLoader.GetIcon($"Icon{key}16");
 
 	private DelegateCommand<object> PopupMenuSampleCommand {
 		// The enabled state of a view model is dictated by the associated command, so the CanExecute result

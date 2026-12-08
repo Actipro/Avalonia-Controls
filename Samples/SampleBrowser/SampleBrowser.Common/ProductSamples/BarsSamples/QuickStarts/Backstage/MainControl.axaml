@@ -57,8 +57,8 @@
 
 							<!-- Introduction Tab -->
 							<actipro:RibbonBackstageTabItem Key="Introduction"
-								LargeIcon="/Images/Icons/HomeMono32.png"
-								SmallIcon="/Images/Icons/HomeMono16.png"
+								LargeIcon="{StaticResource IconHomeMono32}"
+								SmallIcon="{StaticResource IconHomeMono16}"
 								VariantSize="{Binding PrimaryBackstageTabVariantSize}">
 
 								<ScrollViewer>
@@ -97,8 +97,8 @@
 
 							<!-- Appearance Tab -->
 							<actipro:RibbonBackstageTabItem Key="Appearance" KeyTipText="P"
-								LargeIcon="/Images/Icons/ColorPicker32.png"
-								SmallIcon="/Images/Icons/ColorPicker16.png"
+								LargeIcon="{StaticResource IconColorPicker32}"
+								SmallIcon="{StaticResource IconColorPicker16}"
 								VariantSize="{Binding PrimaryBackstageTabVariantSize}">
 
 								<ScrollViewer Margin="{actipro:ScaledThickness '6+16,0'}">
@@ -157,7 +157,7 @@
 										Margin="{actipro:ScaledThickness '0,3+8,0,0'}"
 										TabStripPlacement="Left"
 										>
-										<actipro:TaskTabItem Label="TaskTabControl" KeyTipText="T" LargeIcon="/Images/Icons/New32.png">
+										<actipro:TaskTabItem Label="TaskTabControl" KeyTipText="T" LargeIcon="{StaticResource IconNew32}">
 											<ScrollViewer>
 												<Grid RowDefinitions="Auto,Auto,Auto,Auto" ColumnDefinitions="Auto,*">
 													<TextBlock Classes="backstage-subheading" Grid.ColumnSpan="2" Text="TaskTabControl" />
@@ -174,7 +174,7 @@
 
 										</actipro:TaskTabItem>
 
-										<actipro:TaskTabItem Label="Button Backstage Styles" KeyTipText="B" LargeIcon="/Images/Icons/Print32.png">
+										<actipro:TaskTabItem Label="Button Backstage Styles" KeyTipText="B" LargeIcon="{StaticResource IconPrint32}">
 										
 											<ScrollViewer>
 												<Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto" ColumnDefinitions="Auto,*">
@@ -192,16 +192,16 @@
 													<StackPanel Grid.Row="5" Grid.ColumnSpan="2" Margin="{actipro:ScaledThickness '0,3+8,0,0'}" Orientation="Horizontal" Spacing="10">
 														<actipro:BarButton Label="Create PDF" KeyTipText="A"
 															Theme="{actipro:ControlTheme RibbonBackstageBarButtonOutline}"
-															LargeIcon="/Images/Icons/PdfDocument32.png"
+															LargeIcon="{StaticResource IconPdfDocument32}"
 															/>
 
 														<actipro:BarPopupButton Label="Manage Document" KeyTipText="M"
 															Theme="{actipro:ControlTheme RibbonBackstageBarPopupButtonOutline}"
-															LargeIcon="/Images/Icons/ManageVersions32.png">
+															LargeIcon="{StaticResource IconManageVersions32}">
 
-															<actipro:BarMenuItem UseLargeSize="True" LargeIcon="/Images/Icons/RecoverUnsavedDocuments32.png" Label="Recover Unsaved Documents"
+															<actipro:BarMenuItem UseLargeSize="True" LargeIcon="{StaticResource IconRecoverUnsavedDocuments32}" Label="Recover Unsaved Documents"
 																				 Description="Browse recent copies of unsaved files." KeyTipText="B" />
-															<actipro:BarMenuItem UseLargeSize="True" LargeIcon="/Images/Icons/DeleteUnsavedDocuments32.png" Label="Delete All Unsaved Documents"
+															<actipro:BarMenuItem UseLargeSize="True" LargeIcon="{StaticResource IconDeleteUnsavedDocuments32}" Label="Delete All Unsaved Documents"
 																				 Description="Delete all recent copies of unsaved files." KeyTipText="D" />
 
 														</actipro:BarPopupButton>
@@ -286,8 +286,8 @@
 
 					<actipro:RibbonTabItem Key="Home">
 						<actipro:RibbonGroup Key="Documents">
-							<actipro:BarButton Key="Open" IsEnabled="False" Label="Open Document" SmallIcon="/Images/Icons/Open16.png" LargeIcon="/Images/Icons/Open32.png" ToolBarItemVariantBehavior="All" />
-							<actipro:BarButton Key="Save" IsEnabled="False" Label="Save Document" SmallIcon="/Images/Icons/Save16.png" LargeIcon="/Images/Icons/Save32.png" ToolBarItemVariantBehavior="All" />
+							<actipro:BarButton Key="Open" IsEnabled="False" Label="Open Document" SmallIcon="{StaticResource IconOpen16}" LargeIcon="{StaticResource IconOpen32}" ToolBarItemVariantBehavior="All" />
+							<actipro:BarButton Key="Save" IsEnabled="False" Label="Save Document" SmallIcon="{StaticResource IconSave16}" LargeIcon="{StaticResource IconSave32}" ToolBarItemVariantBehavior="All" />
 						</actipro:RibbonGroup>
 					</actipro:RibbonTabItem>
 

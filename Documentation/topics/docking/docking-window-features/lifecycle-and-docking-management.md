@@ -28,6 +28,8 @@ While being tracked by a [DockSite](xref:@ActiproUIRoot.Controls.Docking.DockSit
 Use this code to create a tool window.  It is recommended to always use a constructor that accepts a [DockSite](xref:@ActiproUIRoot.Controls.Docking.DockSite) parameter since this associates the tool window with that [DockSite](xref:@ActiproUIRoot.Controls.Docking.DockSite).
 
 @if (avalonia) {
+These examples use the Sample Browser's `ImageLoader.GetIcon` helper to retrieve shared `DrawingImage` resources by key. In your application, supply an image from your own resources.
+
 ```csharp
 var tb = new TextBox() {
 	BorderThickness = new Thickness(0),
@@ -35,7 +37,7 @@ var tb = new TextBox() {
 var window = new ToolWindow(dockSite,
 	serializationId: "MyToolWindow1",
 	title: "My First Tool Window",
-	icon: "avares://SampleBrowser/Images/Icons/Properties16.png",
+	icon: ImageLoader.GetIcon("IconProperties16"),
 	content: tb
 );
 ```
@@ -77,7 +79,7 @@ var tb = new TextBox() {
 var window = new DocumentWindow(dockSite,
 	serializationId: "MyDocumentWindow1",
 	title: "My First Document Window",
-	icon: "avares://SampleBrowser/Images/Icons/TextDocument16.png",
+	icon: ImageLoader.GetIcon("IconTextDocument16"),
 	content: tb);
 ```
 }

@@ -24,7 +24,7 @@ public partial class MainControl : UserControl {
 		InitializeComponent();
 
 		// Cache image for use with the custom action
-		_customCommandSmallImage = ImageLoader.GetIcon("QuickStartGreen16.png");
+		_customCommandSmallImage = ImageLoader.GetIcon("IconQuickStartGreen16");
 
 		// Listen for ribbon menus are opening
 		ribbon.MenuOpening += OnRibbonMenuOpening;

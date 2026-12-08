@@ -4,7 +4,7 @@
 	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
 	xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
 	xmlns:actipro="http://schemas.actiprosoftware.com/avaloniaui"
-	Icon="/Images/Icons/SolutionExplorer16.png"
+	Icon="{StaticResource IconSolutionExplorer16}"
 	SerializationId="SolutionExplorer"
 	Title="Solution Explorer"
 	Description="Displays the current project"
@@ -28,21 +28,21 @@
 		<TreeViewItem>
 			<TreeViewItem.Header>
 				<StackPanel Orientation="Horizontal">
-					<actipro:DynamicImage Source="/Images/Icons/Solution16.png" />
+					<actipro:DynamicImage Source="{StaticResource IconSolution16}" />
 					<TextBlock Text="Solution 'Actipro Controls'" />
 				</StackPanel>
 			</TreeViewItem.Header>
 			<TreeViewItem>
 				<TreeViewItem.Header>
 					<StackPanel Orientation="Horizontal">
-						<actipro:DynamicImage Source="/Images/Icons/ProjectCSharp16.png" />
+						<actipro:DynamicImage Source="{StaticResource IconProjectCSharp16}" />
 						<TextBlock Text="ControlsSample" />
 					</StackPanel>
 				</TreeViewItem.Header>
 				<TreeViewItem>
 					<TreeViewItem.Header>
 						<StackPanel Orientation="Horizontal">
-							<actipro:DynamicImage Source="/Images/Icons/Wrench16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconWrench16}" />
 							<TextBlock Text="Properties" />
 						</StackPanel>
 					</TreeViewItem.Header>
@@ -50,7 +50,7 @@
 				<TreeViewItem>
 					<TreeViewItem.Header>
 						<StackPanel Orientation="Horizontal">
-							<actipro:DynamicImage Source="/Images/Icons/Reference16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconReference16}" />
 							<TextBlock Text="References" />
 						</StackPanel>
 					</TreeViewItem.Header>
@@ -58,7 +58,7 @@
 				<TreeViewItem>
 					<TreeViewItem.Header>
 						<StackPanel Orientation="Horizontal">
-							<actipro:DynamicImage Source="/Images/Icons/TextDocument16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconTextDocument16}" />
 							<TextBlock Text="About.txt" />
 						</StackPanel>
 					</TreeViewItem.Header>

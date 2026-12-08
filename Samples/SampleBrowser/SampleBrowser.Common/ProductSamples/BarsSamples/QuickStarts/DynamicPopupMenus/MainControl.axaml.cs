@@ -75,17 +75,17 @@ public partial class MainControl : UserControl {
 								new BarSplitButtonViewModel(BarControlKeys.OpenDocument) {
 									Description = "The recent documents in this popup menu are dynamically generated.",
 									Label = "Open Document",
-									LargeIcon = ImageLoader.GetIcon("Open32.png"),
+									LargeIcon = ImageLoader.GetIcon("IconOpen32"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
-									SmallIcon = ImageLoader.GetIcon("Open16.png"),
+									SmallIcon = ImageLoader.GetIcon("IconOpen16"),
 									MenuItems = { CreateChildPlaceholderMvvm() }
 								},
 								new BarPopupButtonViewModel(BarControlKeys.DynamicPopupButton) {
 									Description = "The menu of this popup button is dynamically generated when the popup is opened.",
 									Label = "Popup Button with Dynamic Menu",
-									LargeIcon = ImageLoader.GetIcon("QuickStart32.png"),
+									LargeIcon = ImageLoader.GetIcon("IconQuickStart32"),
 									ToolBarItemVariantBehavior = ItemVariantBehavior.All,
-									SmallIcon = ImageLoader.GetIcon("QuickStart16.png"),
+									SmallIcon = ImageLoader.GetIcon("IconQuickStart16"),
 									MenuItems = { CreateChildPlaceholderMvvm() }
 								},
 							},
@@ -96,9 +96,9 @@ public partial class MainControl : UserControl {
 							Items = {
 								new BarPopupButtonViewModel(BarControlKeys.DynamicPopupOverflowButton) {
 									Label = "Popup Button Overflowed in Simplified Layout",
-									LargeIcon = ImageLoader.GetIcon("QuickStartGreen32.png"),
+									LargeIcon = ImageLoader.GetIcon("IconQuickStartGreen32"),
 									ToolBarItemCollapseBehavior = ItemCollapseBehavior.Always,
-									SmallIcon = ImageLoader.GetIcon("QuickStartGreen16.png"),
+									SmallIcon = ImageLoader.GetIcon("IconQuickStartGreen16"),
 									MenuItems = { CreateChildPlaceholderMvvm() }
 								},
 							}
@@ -126,15 +126,15 @@ public partial class MainControl : UserControl {
 				new BarSplitButtonViewModel(BarControlKeys.OpenDocument) {
 					Description = "The recent documents in this popup menu are dynamically generated.",
 					Label = "Open Document",
-					LargeIcon = ImageLoader.GetIcon("Open32.png"),
-					SmallIcon = ImageLoader.GetIcon("Open16.png"),
+					LargeIcon = ImageLoader.GetIcon("IconOpen32"),
+					SmallIcon = ImageLoader.GetIcon("IconOpen16"),
 					MenuItems = { CreateChildPlaceholderMvvm() }
 				},
 				new BarPopupButtonViewModel(BarControlKeys.DynamicPopupButton) {
 					Description = "The menu of this popup button is dynamically generated when the popup is opened.",
 					Label = "Popup Button with Dynamic Menu",
-					LargeIcon = ImageLoader.GetIcon("QuickStart32.png"),
-					SmallIcon = ImageLoader.GetIcon("QuickStart16.png"),
+					LargeIcon = ImageLoader.GetIcon("IconQuickStart32"),
+					SmallIcon = ImageLoader.GetIcon("IconQuickStart16"),
 					MenuItems = { CreateChildPlaceholderMvvm() }
 				},
 			}
@@ -252,8 +252,8 @@ public partial class MainControl : UserControl {
 		menuItems.Add(new BarSeparatorViewModel());
 		menuItems.Add(new BarButtonViewModel(key: "Browse", label: "Browse...") {
 			CanCloneToRibbonQuickAccessToolBar = false,
-			LargeIcon = ImageLoader.GetIcon("Open32.png"),
-			SmallIcon = ImageLoader.GetIcon("Open16.png"),
+			LargeIcon = ImageLoader.GetIcon("IconOpen32"),
+			SmallIcon = ImageLoader.GetIcon("IconOpen16"),
 		});
 	}
 
@@ -297,8 +297,8 @@ public partial class MainControl : UserControl {
 		menuItems.Add(new BarMenuSeparator());
 		menuItems.Add(new BarMenuItem("Browse...") {
 			CanCloneToRibbonQuickAccessToolBar = false,
-			LargeIcon = ImageLoader.GetIcon("Open32.png"),
-			SmallIcon = ImageLoader.GetIcon("Open16.png"),
+			LargeIcon = ImageLoader.GetIcon("IconOpen32"),
+			SmallIcon = ImageLoader.GetIcon("IconOpen16"),
 		});
 	}
 

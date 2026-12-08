@@ -41,7 +41,7 @@
 					</StackPanel>
 					<Button Command="{Binding #sampleRootControl.OpenCommand}">
 						<StackPanel Orientation="Horizontal" Spacing="{actipro:ScaledDouble 1}">
-							<actipro:DynamicImage Source="/Images/Icons/Open16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconOpen16}" />
 							<AccessText Text="_Open Document" />
 						</StackPanel>
 					</Button>
@@ -86,8 +86,8 @@ public partial class SampleRootControl : UserControl {
 	public SampleRootControl() {
 		// Populate the collection of recent documents
 		var recentDocumentItem = new RecentDocumentItem() {
-			LargeIcon = ImageLoader.GetIcon("BlankPage32.png"),
-			SmallIcon = ImageLoader.GetIcon("BlankPage16.png"),
+			LargeIcon = ImageLoader.GetIcon("IconBlankPage32"),
+			SmallIcon = ImageLoader.GetIcon("IconBlankPage16"),
 			Location = new Uri(@"C:\Documents\Work\Software\Release Notes.rtf"),
 			...
 		};
@@ -127,8 +127,8 @@ public partial class SampleRootControl : UserControl {
 			var recentDocumentItem = RecentDocuments.FirstOrDefault(x => x.Location == location);
 			if (recentDocumentItem is null) {
 				recentDocumentItem = new RecentDocumentItem() {
-					LargeIcon = ImageLoader.GetIcon("BlankPage32.png"),
-					SmallIcon = ImageLoader.GetIcon("BlankPage16.png"),
+					LargeIcon = ImageLoader.GetIcon("IconBlankPage32"),
+					SmallIcon = ImageLoader.GetIcon("IconBlankPage16"),
 					Location = location;
 				};
 				RecentDocuments.Add(recentDocumentItem);
@@ -181,8 +181,8 @@ public partial class SampleRootControl : UserControl {
 
 							<!-- Open Tab -->
 							<actipro:RibbonBackstageTabItem Key="Open"
-								LargeIcon="/Images/Icons/OpenMono32.png"
-								SmallIcon="/Images/Icons/OpenMono16.png">
+								LargeIcon="{StaticResource IconOpenMono32}"
+								SmallIcon="{StaticResource IconOpenMono16}">
 
 								<Grid Margin="40,30" RowDefinitions="Auto,*">
 									<Grid.ColumnDefinitions>
@@ -207,8 +207,8 @@ public partial class SampleRootControl : UserControl {
 
 					<actipro:RibbonTabItem Key="Home">
 						<actipro:RibbonGroup Key="Documents">
-							<actipro:BarButton Key="Open" IsEnabled="False" Label="Open Document" SmallIcon="/Images/Icons/Open16.png" LargeIcon="/Images/Icons/Open32.png" ToolBarItemVariantBehavior="All" />
-							<actipro:BarButton Key="Save" IsEnabled="False" Label="Save Document" SmallIcon="/Images/Icons/Save16.png" LargeIcon="/Images/Icons/Save32.png" ToolBarItemVariantBehavior="All" />
+							<actipro:BarButton Key="Open" IsEnabled="False" Label="Open Document" SmallIcon="{StaticResource IconOpen16}" LargeIcon="{StaticResource IconOpen32}" ToolBarItemVariantBehavior="All" />
+							<actipro:BarButton Key="Save" IsEnabled="False" Label="Save Document" SmallIcon="{StaticResource IconSave16}" LargeIcon="{StaticResource IconSave32}" ToolBarItemVariantBehavior="All" />
 						</actipro:RibbonGroup>
 					</actipro:RibbonTabItem>
 
@@ -242,13 +242,13 @@ public partial class SampleRootControl : UserControl {
 					</StackPanel>
 					<Button Command="{Binding #sampleRootControl.OpenCommandMvvm}">
 						<StackPanel Orientation="Horizontal" Spacing="{actipro:ScaledDouble 1}">
-							<actipro:DynamicImage Source="/Images/Icons/Open16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconOpen16}" />
 							<AccessText Text="_Open Document" />
 						</StackPanel>
 					</Button>
 					<Button Command="{Binding #sampleRootControl.ClearCommandMvvm}">
 						<StackPanel Orientation="Horizontal" Spacing="{actipro:ScaledDouble 1}">
-							<actipro:DynamicImage Source="/Images/Icons/Delete16.png" />
+							<actipro:DynamicImage Source="{StaticResource IconDelete16}" />
 							<AccessText Text="_Clear Documents" />
 						</StackPanel>
 					</Button>
@@ -294,8 +294,8 @@ public partial class SampleRootControl : UserControl {
 		// Populate the collection of recent document view models
 		// NOTE: See the source code of this sample for the definition of RecentDocumentViewModel class
 		var recentDocumentViewModel = new RecentDocumentViewModel() {
-			LargeIcon = ImageLoader.GetIcon("BlankPage32.png"),
-			SmallIcon = ImageLoader.GetIcon("BlankPage16.png"),
+			LargeIcon = ImageLoader.GetIcon("IconBlankPage32"),
+			SmallIcon = ImageLoader.GetIcon("IconBlankPage16"),
 			Location = new Uri(@"C:\Documents\Work\Software\Release Notes.rtf"),
 			...
 		};
@@ -353,8 +353,8 @@ public partial class SampleRootControl : UserControl {
 			var recentDocumentViewModel = RecentDocumentViewModels.FirstOrDefault(x => x.Location == location);
 			if (recentDocumentViewModel is null) {
 				recentDocumentViewModel = new RecentDocumentViewModel() {
-					LargeIcon = ImageLoader.GetIcon("BlankPage32.png"),
-					SmallIcon = ImageLoader.GetIcon("BlankPage16.png"),
+					LargeIcon = ImageLoader.GetIcon("IconBlankPage32"),
+					SmallIcon = ImageLoader.GetIcon("IconBlankPage16"),
 					Location = storageFile.Path;
 				};
 

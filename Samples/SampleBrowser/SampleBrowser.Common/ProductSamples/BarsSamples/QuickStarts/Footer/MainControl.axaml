@@ -36,14 +36,14 @@
 
 					<actipro:Ribbon.QuickAccessToolBarContent>
 						<actipro:RibbonQuickAccessToolBar IsCustomizeButtonVisible="False">
-							<actipro:BarButton Key="Save" IsEnabled="False" Label="Save Document" SmallIcon="/Images/Icons/Save16.png" LargeIcon="/Images/Icons/Save32.png" ToolBarItemVariantBehavior="All" />
+							<actipro:BarButton Key="Save" IsEnabled="False" Label="Save Document" SmallIcon="{StaticResource IconSave16}" LargeIcon="{StaticResource IconSave32}" ToolBarItemVariantBehavior="All" />
 						</actipro:RibbonQuickAccessToolBar>
 					</actipro:Ribbon.QuickAccessToolBarContent>
 
 					<actipro:RibbonTabItem Key="Home">
 						<actipro:RibbonGroup Key="Documents">
-							<actipro:BarButton Key="Open" IsEnabled="False" Label="Open Document" SmallIcon="/Images/Icons/Open16.png" LargeIcon="/Images/Icons/Open32.png" ToolBarItemVariantBehavior="All" />
-							<actipro:BarButton Key="Save" IsEnabled="False" Label="Save Document" SmallIcon="/Images/Icons/Save16.png" LargeIcon="/Images/Icons/Save32.png" ToolBarItemVariantBehavior="All" />
+							<actipro:BarButton Key="Open" IsEnabled="False" Label="Open Document" SmallIcon="{StaticResource IconOpen16}" LargeIcon="{StaticResource IconOpen32}" ToolBarItemVariantBehavior="All" />
+							<actipro:BarButton Key="Save" IsEnabled="False" Label="Save Document" SmallIcon="{StaticResource IconSave16}" LargeIcon="{StaticResource IconSave32}" ToolBarItemVariantBehavior="All" />
 						</actipro:RibbonGroup>
 					</actipro:RibbonTabItem>
 
@@ -51,7 +51,7 @@
 						<actipro:RibbonFooterControl x:Name="footerXaml" Kind="{Binding #footerKindComboBox.SelectedItem}">
 							<DockPanel>
 								<actipro:DynamicImage DockPanel.Dock="Left" Width="16" Height="16" Margin="0,0,5,0"
-									Stretch="Uniform" StretchDirection="DownOnly" Source="/Images/Icons/InformationClear16.png"
+									Stretch="Uniform" StretchDirection="DownOnly" Source="{StaticResource IconInformationClear16}"
 									HorizontalAlignment="Center" VerticalAlignment="Center" UseLayoutRounding="True" />
 								<TextBlock VerticalAlignment="Center" TextWrapping="Wrap" Text="The footer can be set to any content and is great for tips or notifications." />
 							</DockPanel>
@@ -102,7 +102,7 @@ $(FooterContent)$(NoFooterContent)
 			<DockPanel>
 				<actipro:DynamicImage DockPanel.Dock="Left" Margin="0,0,5,0"
 					Width="16" Height="16"
-					Source="/Images/Icons/InformationClear16.png"
+					Source="{StaticResource IconInformationClear16}"
 					HorizontalAlignment="Center" VerticalAlignment="Center"
 					UseLayoutRounding="True" />
 				<TextBlock VerticalAlignment="Center"
@@ -177,7 +177,7 @@ $(FooterContent)$(NoFooterContent)
 				// with an image to the left of a text message
 				Content = new RibbonFooterSimpleContentViewModel() {
 					Text = "The footer can be set to any content and is great for tips or notifications.",
-					Icon = ImageLoader.GetIcon("InformationClear16.png"),
+					Icon = ImageLoader.GetIcon("IconInformationClear16"),
 				},
 
 			};
@@ -236,17 +236,17 @@ $(FooterContent)$(NoFooterContent)
 
 					<actipro:Ribbon.QuickAccessToolBarContent>
 						<actipro:RibbonQuickAccessToolBar IsCustomizeButtonVisible="False">
-							<actipro:BarButton Key="Save" IsEnabled="False" Label="Save Document" SmallIcon="/Images/Icons/Save16.png" LargeIcon="/Images/Icons/Save32.png" />
+							<actipro:BarButton Key="Save" IsEnabled="False" Label="Save Document" SmallIcon="{StaticResource IconSave16}" LargeIcon="{StaticResource IconSave32}" />
 						</actipro:RibbonQuickAccessToolBar>
 					</actipro:Ribbon.QuickAccessToolBarContent>
 
 					<actipro:RibbonTabItem Key="Home">
 						<actipro:RibbonGroup Key="Documents">
-							<actipro:BarButton Key="Open" IsEnabled="False" Label="Open Document" SmallIcon="/Images/Icons/Open16.png" LargeIcon="/Images/Icons/Open32.png" />
-							<actipro:BarButton Key="Save" IsEnabled="False" Label="Save Document" SmallIcon="/Images/Icons/Save16.png" LargeIcon="/Images/Icons/Save32.png" />
+							<actipro:BarButton Key="Open" IsEnabled="False" Label="Open Document" SmallIcon="{StaticResource IconOpen16}" LargeIcon="{StaticResource IconOpen32}" />
+							<actipro:BarButton Key="Save" IsEnabled="False" Label="Save Document" SmallIcon="{StaticResource IconSave16}" LargeIcon="{StaticResource IconSave32}" />
 						</actipro:RibbonGroup>
 						<actipro:RibbonGroup Key="Sample">
-							<actipro:BarButton Key="ShowFooter" Command="{Binding #sampleRootControl.InfoBarUsageOptions.ShowFooterXamlCommand}" SmallIcon="/Images/Icons/QuickStart16.png" LargeIcon="/Images/Icons/QuickStart32.png" ToolBarItemVariantBehavior="All" />
+							<actipro:BarButton Key="ShowFooter" Command="{Binding #sampleRootControl.InfoBarUsageOptions.ShowFooterXamlCommand}" SmallIcon="{StaticResource IconQuickStart16}" LargeIcon="{StaticResource IconQuickStart32}" ToolBarItemVariantBehavior="All" />
 						</actipro:RibbonGroup>
 					</actipro:RibbonTabItem>
 

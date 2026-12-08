@@ -29,28 +29,28 @@
 				<!-- XAML-based sample -->
 				<actipro:BarMainMenu>
 					<actipro:BarMenuItem Key="File">
-						<actipro:BarMenuItem Key="New" SmallIcon="/Images/Icons/New16.png" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
-						<actipro:BarMenuItem Key="Open" SmallIcon="/Images/Icons/Open16.png" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
-						<actipro:BarMenuItem Key="Save" SmallIcon="/Images/Icons/Save16.png" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
+						<actipro:BarMenuItem Key="New" SmallIcon="{StaticResource IconNew16}" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
+						<actipro:BarMenuItem Key="Open" SmallIcon="{StaticResource IconOpen16}" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
+						<actipro:BarMenuItem Key="Save" SmallIcon="{StaticResource IconSave16}" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
 						<actipro:BarSeparator />
 						<actipro:BarMenuItem Key="Exit" KeyTipText="X" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
 					</actipro:BarMenuItem>
 					<actipro:BarMenuItem Key="Edit">
-						<actipro:BarMenuItem Key="Cut" KeyTipText="X" SmallIcon="/Images/Icons/Cut16.png" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
-						<actipro:BarMenuItem Key="Copy" KeyTipText="C" SmallIcon="/Images/Icons/Copy16.png" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
-						<actipro:BarMenuItem Key="Paste" KeyTipText="V" SmallIcon="/Images/Icons/Paste16.png" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
+						<actipro:BarMenuItem Key="Cut" KeyTipText="X" SmallIcon="{StaticResource IconCut16}" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
+						<actipro:BarMenuItem Key="Copy" KeyTipText="C" SmallIcon="{StaticResource IconCopy16}" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
+						<actipro:BarMenuItem Key="Paste" KeyTipText="V" SmallIcon="{StaticResource IconPaste16}" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
 						<actipro:BarSeparator />
-						<actipro:BarMenuItem Key="SelectAll" SmallIcon="/Images/Icons/SelectAll16.png" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
+						<actipro:BarMenuItem Key="SelectAll" SmallIcon="{StaticResource IconSelectAll16}" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
 					</actipro:BarMenuItem>
 					<actipro:BarMenuItem Key="Format" KeyTipText="M">
-						<actipro:BarMenuItem Key="Bold" SmallIcon="/Images/Icons/Bold16.png" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
-						<actipro:BarMenuItem Key="Italic" SmallIcon="/Images/Icons/Italic16.png" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
-						<actipro:BarMenuItem Key="Underline" SmallIcon="/Images/Icons/Underline16.png" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
+						<actipro:BarMenuItem Key="Bold" SmallIcon="{StaticResource IconBold16}" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
+						<actipro:BarMenuItem Key="Italic" SmallIcon="{StaticResource IconItalic16}" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
+						<actipro:BarMenuItem Key="Underline" SmallIcon="{StaticResource IconUnderline16}" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
 						<actipro:BarSeparator />
-						<actipro:BarMenuItem Key="IncreaseFontSize" KeyTipText="SI" SmallIcon="/Images/Icons/GrowFont16.png" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
-						<actipro:BarMenuItem Key="DecreaseFontSize" KeyTipText="SD" SmallIcon="/Images/Icons/ShrinkFont16.png" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
-						<actipro:BarMenuItem Key="Subscript" KeyTipText="SB" SmallIcon="/Images/Icons/Subscript16.png" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
-						<actipro:BarMenuItem Key="Superscript" KeyTipText="SP" SmallIcon="/Images/Icons/Superscript16.png" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
+						<actipro:BarMenuItem Key="IncreaseFontSize" KeyTipText="SI" SmallIcon="{StaticResource IconGrowFont16}" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
+						<actipro:BarMenuItem Key="DecreaseFontSize" KeyTipText="SD" SmallIcon="{StaticResource IconShrinkFont16}" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
+						<actipro:BarMenuItem Key="Subscript" KeyTipText="SB" SmallIcon="{StaticResource IconSubscript16}" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
+						<actipro:BarMenuItem Key="Superscript" KeyTipText="SP" SmallIcon="{StaticResource IconSuperscript16}" Command="{Binding #sampleRootControl.NotImplementedCommand}" />
 					</actipro:BarMenuItem>
 				</actipro:BarMainMenu>
 
@@ -70,9 +70,9 @@
 				<![CDATA[
 <actipro:BarMainMenu>
 	<actipro:BarMenuItem Key="File">
-		<actipro:BarMenuItem Key="New" SmallIcon="/Images/Icons/New16.png" />
-		<actipro:BarMenuItem Key="Open" SmallIcon="/Images/Icons/Open16.png" />
-		<actipro:BarMenuItem Key="Save" SmallIcon="/Images/Icons/Save16.png" />
+		<actipro:BarMenuItem Key="New" SmallIcon="{StaticResource IconNew16}" />
+		<actipro:BarMenuItem Key="Open" SmallIcon="{StaticResource IconOpen16}" />
+		<actipro:BarMenuItem Key="Save" SmallIcon="{StaticResource IconSave16}" />
 		<actipro:BarSeparator />
 		<actipro:BarMenuItem Key="Exit" KeyTipText="X" />
 	</actipro:BarMenuItem>
@@ -108,9 +108,9 @@ public partial class SampleRootControl : UserControl {
 			Items = {
 				new BarPopupButtonViewModel("File") {
 					MenuItems = {
-						new BarButtonViewModel("New") { SmallIcon = ImageLoader.GetIcon("New16.png") },
-						new BarButtonViewModel("Open") { SmallIcon = ImageLoader.GetIcon("Open16.png") },
-						new BarButtonViewModel("Save") { SmallIcon = ImageLoader.GetIcon("Save16.png") },
+						new BarButtonViewModel("New") { SmallIcon = ImageLoader.GetIcon("IconNew16") },
+						new BarButtonViewModel("Open") { SmallIcon = ImageLoader.GetIcon("IconOpen16") },
+						new BarButtonViewModel("Save") { SmallIcon = ImageLoader.GetIcon("IconSave16") },
 						new BarSeparatorViewModel(),
 						new BarButtonViewModel("Exit") { KeyTipText = "X"},
 					}

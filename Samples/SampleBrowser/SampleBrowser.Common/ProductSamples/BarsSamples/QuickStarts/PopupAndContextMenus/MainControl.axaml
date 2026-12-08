@@ -54,7 +54,7 @@
 					<actipro:RibbonTabItem Key="SampleTab">
 						<actipro:RibbonGroup Key="SampleGroup">
 						
-							<actipro:BarPopupButton Key="PopupMenu" SmallIcon="/Images/Icons/Menu16.png" LargeIcon="/Images/Icons/Menu32.png"
+							<actipro:BarPopupButton Key="PopupMenu" SmallIcon="{StaticResource IconMenu16}" LargeIcon="{StaticResource IconMenu32}"
 								ToolBarItemVariantBehavior="All"
 								ToolTip.Tip="Common menu controls shown in states and configurations based on the sample options.">
 							
@@ -78,9 +78,9 @@
 									<actipro:BarMenuItem Label="BarMenuItem (Child 1)" />
 									<actipro:BarMenuItem Label="BarMenuItem (Child 2)" />
 								</actipro:BarMenuItem>
-								<actipro:BarMenuItem Classes="icon" Label="BarMenuItem" SmallIcon="/Images/Icons/New16.png" />
-								<actipro:BarMenuItem Classes="icon" Label="BarMenuItem (Checkable)" ToggleType="CheckBox" IsChecked="True" SmallIcon="/Images/Icons/QuickStart16.png" />
-								<actipro:BarMenuItem Classes="icon" Label="BarMenuItem (With Children)" SmallIcon="/Images/Icons/Open16.png" >
+								<actipro:BarMenuItem Classes="icon" Label="BarMenuItem" SmallIcon="{StaticResource IconNew16}" />
+								<actipro:BarMenuItem Classes="icon" Label="BarMenuItem (Checkable)" ToggleType="CheckBox" IsChecked="True" SmallIcon="{StaticResource IconQuickStart16}" />
+								<actipro:BarMenuItem Classes="icon" Label="BarMenuItem (With Children)" SmallIcon="{StaticResource IconOpen16}" >
 									<actipro:BarMenuItem Label="BarMenuItem (Child 1)" />
 									<actipro:BarMenuItem Label="BarMenuItem (Child 2)" />
 								</actipro:BarMenuItem>
@@ -96,11 +96,11 @@
 									<actipro:BarMenuItem Label="BarMenuItem (Child 1)" />
 									<actipro:BarMenuItem Label="BarMenuItem (Child 2)" />
 								</actipro:BarSplitMenuItem>
-								<actipro:BarSplitMenuItem Classes="icon" Label="BarSplitMenuItem" SmallIcon="/Images/Icons/Save16.png" >
+								<actipro:BarSplitMenuItem Classes="icon" Label="BarSplitMenuItem" SmallIcon="{StaticResource IconSave16}" >
 									<actipro:BarMenuItem Label="BarMenuItem (Child 1)" />
 									<actipro:BarMenuItem Label="BarMenuItem (Child 2)" />
 								</actipro:BarSplitMenuItem>
-								<actipro:BarSplitMenuItem Classes="icon" Label="BarSplitMenuItem (Checkable)" ToggleType="CheckBox" IsChecked="True" SmallIcon="/Images/Icons/Print16.png" >
+								<actipro:BarSplitMenuItem Classes="icon" Label="BarSplitMenuItem (Checkable)" ToggleType="CheckBox" IsChecked="True" SmallIcon="{StaticResource IconPrint16}" >
 									<actipro:BarMenuItem Label="BarMenuItem (Child 1)" />
 									<actipro:BarMenuItem Label="BarMenuItem (Child 2)" />
 								</actipro:BarSplitMenuItem>
@@ -174,19 +174,19 @@
 															   Value=" StaysOpenOnClick=&quot;True&quot;" />
 						<sampleBrowser:CodeExampleSubstitution Key="SmallIcon1Attribute"
 															   IsEnabled="{Binding #basicUsagePopupMenuShowIconsCheckBox.IsChecked}"
-															   Value=" SmallIcon=&quot;/Images/Icons/New16.png&quot;" />
+															   Value=" SmallIcon=&quot;{StaticResource IconNew16}&quot;" />
 						<sampleBrowser:CodeExampleSubstitution Key="SmallIcon2Attribute"
 															   IsEnabled="{Binding #basicUsagePopupMenuShowIconsCheckBox.IsChecked}"
-															   Value=" SmallIcon=&quot;/Images/Icons/QuickStart16.png&quot;" />
+															   Value=" SmallIcon=&quot;{StaticResource IconQuickStart16}&quot;" />
 						<sampleBrowser:CodeExampleSubstitution Key="SmallIcon3Attribute"
 															   IsEnabled="{Binding #basicUsagePopupMenuShowIconsCheckBox.IsChecked}"
-															   Value=" SmallIcon=&quot;/Images/Icons/Open16.png&quot;" />
+															   Value=" SmallIcon=&quot;{StaticResource IconOpen16}&quot;" />
 						<sampleBrowser:CodeExampleSubstitution Key="SmallIcon4Attribute"
 															   IsEnabled="{Binding #basicUsagePopupMenuShowIconsCheckBox.IsChecked}"
-															   Value=" SmallIcon=&quot;/Images/Icons/Save16.png&quot;" />
+															   Value=" SmallIcon=&quot;{StaticResource IconSave16}&quot;" />
 						<sampleBrowser:CodeExampleSubstitution Key="SmallIcon5Attribute"
 															   IsEnabled="{Binding #basicUsagePopupMenuShowIconsCheckBox.IsChecked}"
-															   Value=" SmallIcon=&quot;/Images/Icons/Print16.png&quot;" />
+															   Value=" SmallIcon=&quot;{StaticResource IconPrint16}&quot;" />
 					</sampleBrowser:CodeExample.Substitutions>
 				</sampleBrowser:CodeExample>
 				<sampleBrowser:CodeExample Kind="Mvvm" xml:space="preserve">
@@ -221,8 +221,8 @@ public partial class SampleRootControl : UserControl {
 
 								new BarPopupButtonViewModel("PopupMenu") {
 									Description = "Common menu controls shown in states and configurations based on the sample options.",
-									LargeIcon = ImageLoader.GetIcon("Menu32.png"),
-									SmallIcon = ImageLoader.GetIcon("Menu16.png"),
+									LargeIcon = ImageLoader.GetIcon("IconMenu32"),
+									SmallIcon = ImageLoader.GetIcon("IconMenu16"),
 									MenuItems = {
 
 										new BarHeadingViewModel("Standard Button Samples"),
@@ -292,19 +292,19 @@ public partial class SampleRootControl : UserControl {
 															   Value=", StaysOpenOnClick = true" />
 						<sampleBrowser:CodeExampleSubstitution Key="SmallIcon1Setter"
 															   IsEnabled="{Binding #basicUsagePopupMenuShowIconsCheckBox.IsChecked}"
-															   Value="&#xD;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;SmallIcon = ImageLoader.GetIcon(&quot;New16.png&quot;)," />
+															   Value="&#xD;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;SmallIcon = ImageLoader.GetIcon(&quot;IconNew16&quot;)," />
 						<sampleBrowser:CodeExampleSubstitution Key="SmallIcon2Setter"
 															   IsEnabled="{Binding #basicUsagePopupMenuShowIconsCheckBox.IsChecked}"
-															   Value="&#xD;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;SmallIcon = ImageLoader.GetIcon(&quot;QuickStart16.png&quot;)," />
+															   Value="&#xD;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;SmallIcon = ImageLoader.GetIcon(&quot;IconQuickStart16&quot;)," />
 						<sampleBrowser:CodeExampleSubstitution Key="SmallIcon3Setter"
 															   IsEnabled="{Binding #basicUsagePopupMenuShowIconsCheckBox.IsChecked}"
-															   Value="&#xD;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;SmallIcon = ImageLoader.GetIcon(&quot;Open16.png&quot;)," />
+															   Value="&#xD;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;SmallIcon = ImageLoader.GetIcon(&quot;IconOpen16&quot;)," />
 						<sampleBrowser:CodeExampleSubstitution Key="SmallIcon4Setter"
 															   IsEnabled="{Binding #basicUsagePopupMenuShowIconsCheckBox.IsChecked}"
-															   Value="&#xD;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;SmallIcon = ImageLoader.GetIcon(&quot;Save16.png&quot;)," />
+															   Value="&#xD;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;SmallIcon = ImageLoader.GetIcon(&quot;IconSave16&quot;)," />
 						<sampleBrowser:CodeExampleSubstitution Key="SmallIcon5Setter"
 															   IsEnabled="{Binding #basicUsagePopupMenuShowIconsCheckBox.IsChecked}"
-															   Value="&#xD;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;SmallIcon = ImageLoader.GetIcon(&quot;Print16.png&quot;)," />
+															   Value="&#xD;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;SmallIcon = ImageLoader.GetIcon(&quot;IconPrint16&quot;)," />
 					</sampleBrowser:CodeExample.Substitutions>
 				</sampleBrowser:CodeExample>
 			</sampleBrowser:ControlExample.CodeExamples>
@@ -321,27 +321,27 @@ public partial class SampleRootControl : UserControl {
 				<TextBox Text="Right-click on this TextBox to show a custom BarMenuFlyout defined in XAML.">
 					<TextBox.ContextFlyout>
 						<actipro:BarMenuFlyout>
-							<actipro:BarMenuItem Key="Undo" SmallIcon="/Images/Icons/Undo16.png"
+							<actipro:BarMenuItem Key="Undo" SmallIcon="{StaticResource IconUndo16}"
 								Command="{Binding $parent[TextBox].Undo}"
 								IsEnabled="{Binding $parent[TextBox].CanUndo}" />
-							<actipro:BarMenuItem Key="Redo" SmallIcon="/Images/Icons/Redo16.png"
+							<actipro:BarMenuItem Key="Redo" SmallIcon="{StaticResource IconRedo16}"
 								Command="{Binding $parent[TextBox].Redo}"
 								IsEnabled="{Binding $parent[TextBox].CanRedo}" />
 							<actipro:BarMenuSeparator />
-							<actipro:BarMenuItem Key="Cut" SmallIcon="/Images/Icons/Cut16.png"
+							<actipro:BarMenuItem Key="Cut" SmallIcon="{StaticResource IconCut16}"
 								Command="{Binding $parent[TextBox].Cut}"
 								IsEnabled="{Binding $parent[TextBox].CanCut}"
 								InputGesture="{x:Static TextBox.CutGesture}" />
-							<actipro:BarMenuItem Key="Copy" SmallIcon="/Images/Icons/Copy16.png"
+							<actipro:BarMenuItem Key="Copy" SmallIcon="{StaticResource IconCopy16}"
 								Command="{Binding $parent[TextBox].Copy}"
 								IsEnabled="{Binding $parent[TextBox].CanCopy}"
 								InputGesture="{x:Static TextBox.CopyGesture}"/>
-							<actipro:BarMenuItem Key="Paste" SmallIcon="/Images/Icons/Paste16.png"
+							<actipro:BarMenuItem Key="Paste" SmallIcon="{StaticResource IconPaste16}"
 								Command="{Binding $parent[TextBox].Paste}"
 								IsEnabled="{Binding $parent[TextBox].CanPaste}"
 								InputGesture="{x:Static TextBox.PasteGesture}" />
 							<actipro:BarMenuSeparator />
-							<actipro:BarMenuItem Key="SelectAll" SmallIcon="/Images/Icons/SelectAll16.png"
+							<actipro:BarMenuItem Key="SelectAll" SmallIcon="{StaticResource IconSelectAll16}"
 								Command="{Binding $parent[TextBox].SelectAll}"
 								IsEnabled="{Binding $parent[TextBox].Text, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
 						</actipro:BarMenuFlyout>
@@ -375,34 +375,34 @@ public partial class SampleRootControl : UserControl {
 	<TextBox.ContextFlyout>
 		<actipro:BarMenuFlyout>
 
-			<actipro:BarMenuItem Key="Undo" SmallIcon="/Images/Icons/Undo16.png"
+			<actipro:BarMenuItem Key="Undo" SmallIcon="{StaticResource IconUndo16}"
 				Command="{Binding $parent[TextBox].Undo}"
 				IsEnabled="{Binding $parent[TextBox].CanUndo}" />
 
-			<actipro:BarMenuItem Key="Redo" SmallIcon="/Images/Icons/Redo16.png"
+			<actipro:BarMenuItem Key="Redo" SmallIcon="{StaticResource IconRedo16}"
 				Command="{Binding $parent[TextBox].Redo}"
 				IsEnabled="{Binding $parent[TextBox].CanRedo}" />
 
 			<actipro:BarMenuSeparator />
 
-			<actipro:BarMenuItem Key="Cut" SmallIcon="/Images/Icons/Cut16.png"
+			<actipro:BarMenuItem Key="Cut" SmallIcon="{StaticResource IconCut16}"
 				Command="{Binding $parent[TextBox].Cut}"
 				IsEnabled="{Binding $parent[TextBox].CanCut}"
 				InputGesture="{x:Static TextBox.CutGesture}" />
 
-			<actipro:BarMenuItem Key="Copy" SmallIcon="/Images/Icons/Copy16.png"
+			<actipro:BarMenuItem Key="Copy" SmallIcon="{StaticResource IconCopy16}"
 				Command="{Binding $parent[TextBox].Copy}"
 				IsEnabled="{Binding $parent[TextBox].CanCopy}"
 				InputGesture="{x:Static TextBox.CopyGesture}"/>
 
-			<actipro:BarMenuItem Key="Paste" SmallIcon="/Images/Icons/Paste16.png"
+			<actipro:BarMenuItem Key="Paste" SmallIcon="{StaticResource IconPaste16}"
 				Command="{Binding $parent[TextBox].Paste}"
 				IsEnabled="{Binding $parent[TextBox].CanPaste}"
 				InputGesture="{x:Static TextBox.PasteGesture}" />
 
 			<actipro:BarMenuSeparator />
 
-			<actipro:BarMenuItem Key="SelectAll" SmallIcon="/Images/Icons/SelectAll16.png"
+			<actipro:BarMenuItem Key="SelectAll" SmallIcon="{StaticResource IconSelectAll16}"
 				Command="{Binding $parent[TextBox].SelectAll}"
 				IsEnabled="{Binding $parent[TextBox].Text, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
 
@@ -451,39 +451,39 @@ public partial class MainControl : UserControl {
 				Command = new DelegateCommand<TextBox>(p => p?.Undo(), p => p?.CanUndo == true),
 				CommandParameter = textBox,
 				InputGesture = keymap?.Undo.FirstOrDefault(),
-				SmallIcon = ImageLoader.GetIcon("Undo16.png")
+				SmallIcon = ImageLoader.GetIcon("IconUndo16")
 			},
 			new BarButtonViewModel("Redo") {
 				Command = new DelegateCommand<TextBox>(p => p?.Redo(), p => p?.CanRedo == true),
 				CommandParameter = textBox,
 				InputGesture = keymap?.Redo.FirstOrDefault(),
-				SmallIcon = ImageLoader.GetIcon("Redo16.png")
+				SmallIcon = ImageLoader.GetIcon("IconRedo16")
 			},
 			new BarSeparatorViewModel(),
 			new BarButtonViewModel("Cut") {
 				Command = new DelegateCommand<TextBox>(p => p?.Cut(), p => p?.CanCut == true),
 				CommandParameter = textBox,
 				InputGesture = keymap?.Cut.FirstOrDefault(),
-				SmallIcon = ImageLoader.GetIcon("Cut16.png")
+				SmallIcon = ImageLoader.GetIcon("IconCut16")
 			},
 			new BarButtonViewModel("Copy") {
 				Command = new DelegateCommand<TextBox>(p => p?.Copy(), p => p?.CanCopy == true),
 				CommandParameter = textBox,
 				InputGesture = keymap?.Copy.FirstOrDefault(),
-				SmallIcon = ImageLoader.GetIcon("Copy16.png")
+				SmallIcon = ImageLoader.GetIcon("IconCopy16")
 			},
 			new BarButtonViewModel("Paste") {
 				Command = new DelegateCommand<TextBox>(p => p?.Paste(), p => p?.CanPaste== true),
 				CommandParameter = textBox,
 				InputGesture = keymap?.Paste.FirstOrDefault(),
-				SmallIcon = ImageLoader.GetIcon("Paste16.png")
+				SmallIcon = ImageLoader.GetIcon("IconPaste16")
 			},
 			new BarSeparatorViewModel(),
 			new BarButtonViewModel("SelectAll") {
 				Command = new DelegateCommand<TextBox>(p => p?.SelectAll()),
 				CommandParameter = textBox,
 				InputGesture = keymap?.SelectAll.FirstOrDefault(),
-				SmallIcon = ImageLoader.GetIcon("SelectAll16.png")
+				SmallIcon = ImageLoader.GetIcon("IconSelectAll16")
 			},
 		};
 			
@@ -513,47 +513,47 @@ public partial class MainControl : UserControl {
 					<actipro:RibbonTabItem Key="SampleTab">
 						<actipro:RibbonGroup Key="SampleGroup">
 
-							<actipro:BarPopupButton Key="PopupMenu" SmallIcon="/Images/Icons/Height16.png" LargeIcon="/Images/Icons/Height32.png" ToolBarItemVariantBehavior="All">
+							<actipro:BarPopupButton Key="PopupMenu" SmallIcon="{StaticResource IconHeight16}" LargeIcon="{StaticResource IconHeight32}" ToolBarItemVariantBehavior="All">
 
 								<actipro:BarMenuHeading Label="Large Items" />
-								<actipro:BarMenuItem Key="New" UseLargeSize="True" LargeIcon="/Images/Icons/New32.png" Description="Create a new document.">
+								<actipro:BarMenuItem Key="New" UseLargeSize="True" LargeIcon="{StaticResource IconNew32}" Description="Create a new document.">
 									<actipro:BarMenuItem Key="NewChild1" Label="BarMenuItem (Child 1)" />
 									<actipro:BarMenuItem Key="NewChild2" Label="BarMenuItem (Child 2)" />
 								</actipro:BarMenuItem>
-								<actipro:BarSplitMenuItem Key="Open" UseLargeSize="True" LargeIcon="/Images/Icons/Open32.png" Description="Open an existing document.">
+								<actipro:BarSplitMenuItem Key="Open" UseLargeSize="True" LargeIcon="{StaticResource IconOpen32}" Description="Open an existing document.">
 									<actipro:BarMenuItem Key="OpenChild1" Label="BarMenuItem (Child 1)" />
 									<actipro:BarMenuItem Key="OpenChild2" Label="BarMenuItem (Child 2)" />
 								</actipro:BarSplitMenuItem>
-								<actipro:BarMenuItem Key="Save" UseLargeSize="True" LargeIcon="/Images/Icons/Save32.png" Description="Save the current document." />
+								<actipro:BarMenuItem Key="Save" UseLargeSize="True" LargeIcon="{StaticResource IconSave32}" Description="Save the current document." />
 								<actipro:BarMenuSeparator />
 								<actipro:BarMenuHeading Label="Large Items (No Description)" />
-								<actipro:BarMenuItem Key="NewNoDesc" Label="New" UseLargeSize="True" LargeIcon="/Images/Icons/New32.png">
+								<actipro:BarMenuItem Key="NewNoDesc" Label="New" UseLargeSize="True" LargeIcon="{StaticResource IconNew32}">
 									<actipro:BarMenuItem Key="NewNoDescChild1" Label="BarMenuItem (Child 1)" />
 									<actipro:BarMenuItem Key="NewNoDescChild2" Label="BarMenuItem (Child 2)" />
 								</actipro:BarMenuItem>
-								<actipro:BarSplitMenuItem Key="OpenNoDesc" Label="Open" UseLargeSize="True" LargeIcon="/Images/Icons/Open32.png">
+								<actipro:BarSplitMenuItem Key="OpenNoDesc" Label="Open" UseLargeSize="True" LargeIcon="{StaticResource IconOpen32}">
 									<actipro:BarMenuItem Key="OpenNoDescChild1" Label="BarMenuItem (Child 1)" />
 									<actipro:BarMenuItem Key="OpenNoDescChild2" Label="BarMenuItem (Child 2)" />
 								</actipro:BarSplitMenuItem>
-								<actipro:BarMenuItem Key="SaveNoDesc" Label="Save" UseLargeSize="True" LargeIcon="/Images/Icons/Save32.png" />
+								<actipro:BarMenuItem Key="SaveNoDesc" Label="Save" UseLargeSize="True" LargeIcon="{StaticResource IconSave32}" />
 								<actipro:BarMenuSeparator />
 								<actipro:BarMenuHeading Label="Checkable (BarMenuItem)" />
 								<actipro:BarMenuItem Key="DefaultCheck" UseLargeSize="True" ToggleType="CheckBox" IsChecked="True" Description="A checkmark glyph is automatically used as image for checkable menu items." />
-								<actipro:BarMenuItem Key="ExplicitImage" UseLargeSize="True" ToggleType="CheckBox" IsChecked="True" LargeIcon="/Images/Icons/QuickStart32.png" Description="Explicit images also supported with a checked state." />
+								<actipro:BarMenuItem Key="ExplicitImage" UseLargeSize="True" ToggleType="CheckBox" IsChecked="True" LargeIcon="{StaticResource IconQuickStart32}" Description="Explicit images also supported with a checked state." />
 								<actipro:BarMenuSeparator />
 								<actipro:BarMenuHeading Label="Checkable (BarSplitMenuItem)" />
 								<actipro:BarSplitMenuItem Key="DefaultCheckSplit" Label="Default Check" UseLargeSize="True" ToggleType="CheckBox" IsChecked="True" Description="A checkmark glyph is automatically used as image for checkable menu items.">
 									<actipro:BarMenuItem Key="DefaultCheckSplitChild1" Label="BarMenuItem (Child 1)" />
 									<actipro:BarMenuItem Key="DefaultCheckSplitChild2" Label="BarMenuItem (Child 2)" />
 								</actipro:BarSplitMenuItem>
-								<actipro:BarSplitMenuItem Key="ExplicitImageSplit" Label="Explicit Image" UseLargeSize="True" ToggleType="CheckBox" IsChecked="True" LargeIcon="/Images/Icons/QuickStart32.png" Description="Explicit images also supported with a checked state.">
+								<actipro:BarSplitMenuItem Key="ExplicitImageSplit" Label="Explicit Image" UseLargeSize="True" ToggleType="CheckBox" IsChecked="True" LargeIcon="{StaticResource IconQuickStart32}" Description="Explicit images also supported with a checked state.">
 									<actipro:BarMenuItem Key="ExplicitImageSplitChild1" Label="BarMenuItem (Child 1)" />
 									<actipro:BarMenuItem Key="ExplicitImageSplitChild2" Label="BarMenuItem (Child 2)" />
 								</actipro:BarSplitMenuItem>
 								<actipro:BarMenuSeparator />
 								<actipro:BarMenuHeading Label="Small Items in Same Menu" />
-								<actipro:BarMenuItem Key="Undo" SmallIcon="/Images/Icons/Undo16.png" />
-								<actipro:BarMenuItem Key="Redo" SmallIcon="/Images/Icons/Redo16.png" />
+								<actipro:BarMenuItem Key="Undo" SmallIcon="{StaticResource IconUndo16}" />
+								<actipro:BarMenuItem Key="Redo" SmallIcon="{StaticResource IconRedo16}" />
 
 							</actipro:BarPopupButton>
 						</actipro:RibbonGroup>
@@ -582,10 +582,10 @@ public partial class MainControl : UserControl {
 				<!-- Set UseLargeSize="True" with optional Description and LargeIcon for large menu items -->
 
 				<actipro:BarMenuHeading Label="Large BarMenuItem Samples" />
-				<actipro:BarMenuItem UseLargeSize="True" Label="BarMenuItem" LargeIcon="/Images/Icons/New32.png" />
-				<actipro:BarMenuItem UseLargeSize="True" Label="BarMenuItem (Description)" Description="This is a large menu item." LargeIcon="/Images/Icons/New32.png" />
-				<actipro:BarMenuItem UseLargeSize="True" Label="BarMenuItem (Checkable)" ToggleType="CheckBox" IsChecked="True" LargeIcon="/Images/Icons/QuickStart32.png" />
-				<actipro:BarMenuItem UseLargeSize="True" Label="BarMenuItem (With Children)" LargeIcon="/Images/Icons/Open32.png">
+				<actipro:BarMenuItem UseLargeSize="True" Label="BarMenuItem" LargeIcon="{StaticResource IconNew32}" />
+				<actipro:BarMenuItem UseLargeSize="True" Label="BarMenuItem (Description)" Description="This is a large menu item." LargeIcon="{StaticResource IconNew32}" />
+				<actipro:BarMenuItem UseLargeSize="True" Label="BarMenuItem (Checkable)" ToggleType="CheckBox" IsChecked="True" LargeIcon="{StaticResource IconQuickStart32}" />
+				<actipro:BarMenuItem UseLargeSize="True" Label="BarMenuItem (With Children)" LargeIcon="{StaticResource IconOpen32}">
 					<actipro:BarMenuItem ... />
 					<actipro:BarMenuItem ... />
 				</actipro:BarMenuItem>
@@ -593,15 +593,15 @@ public partial class MainControl : UserControl {
 				<actipro:BarMenuSeparator />
 
 				<actipro:BarMenuHeading Label="Large BarSplitMenuItem Samples" />
-				<actipro:BarSplitMenuItem UseLargeSize="True" Label="BarSplitMenuItem" LargeIcon="/Images/Icons/Save32.png">
+				<actipro:BarSplitMenuItem UseLargeSize="True" Label="BarSplitMenuItem" LargeIcon="{StaticResource IconSave32}">
 					<actipro:BarMenuItem ... />
 					<actipro:BarMenuItem ... />
 				</actipro:BarSplitMenuItem>
-				<actipro:BarSplitMenuItem UseLargeSize="True" Label="BarSplitMenuItem (Description)" Description="This is a large menu item." LargeIcon="/Images/Icons/Save32.png">
+				<actipro:BarSplitMenuItem UseLargeSize="True" Label="BarSplitMenuItem (Description)" Description="This is a large menu item." LargeIcon="{StaticResource IconSave32}">
 					<actipro:BarMenuItem ... />
 					<actipro:BarMenuItem ... />
 				</actipro:BarSplitMenuItem>
-				<actipro:BarSplitMenuItem UseLargeSize="True" Label="BarSplitMenuItem (Checkable)" ToggleType="CheckBox" IsChecked="True" LargeIcon="/Images/Icons/Print32.png">
+				<actipro:BarSplitMenuItem UseLargeSize="True" Label="BarSplitMenuItem (Checkable)" ToggleType="CheckBox" IsChecked="True" LargeIcon="{StaticResource IconPrint32}">
 					<actipro:BarMenuItem ... />
 					<actipro:BarMenuItem ... />
 				</actipro:BarSplitMenuItem>
@@ -645,26 +645,26 @@ public partial class SampleRootControl : UserControl {
 								// Set UseLargeMenuItem = true with optional Description and LargeIcon for large menu items
 
 								new BarPopupButtonViewModel("PopupMenu") {
-									LargeIcon = ImageLoader.GetIcon("Menu32.png"),
+									LargeIcon = ImageLoader.GetIcon("IconMenu32"),
 									MenuItems = {
 
 										new BarButtonViewModel() {
 											Label = "BarButtonViewModel",
 											Description = "This is a large menu item.",
-											LargeIcon = "/Images/Icons/QuickStart32.png",
+											LargeIcon = ImageLoader.GetIcon("IconQuickStart32"),
 											UseLargeMenuItem = true,
 										},
 
 										new BarButtonViewModel() {
 											Label = "BarButtonViewModel (No Description)",
-											LargeIcon = "/Images/Icons/QuickStart32.png",
+											LargeIcon = ImageLoader.GetIcon("IconQuickStart32"),
 											UseLargeMenuItem = true,
 										},
 
 										new BarPopupButtonViewModel() {
 											Label = "BarPopupButtonViewModel",
 											Description = "This is a large menu item with children.",
-											LargeIcon = "/Images/Icons/QuickStart32.png",
+											LargeIcon = ImageLoader.GetIcon("IconQuickStart32"),
 											UseLargeMenuItem = true,
 											MenuItems = {
 												new BarButtonViewModel() { Label = "BarButtonViewModel (Child 1)" },
@@ -683,7 +683,7 @@ public partial class SampleRootControl : UserControl {
 											Label = "BarSplitToggleButtonViewModel (Explicit Image)",
 											Description = "Explicit images also supported with a checked state.",
 											IsChecked = true,
-											LargeIcon = "/Images/Icons/QuickStart32.png",
+											LargeIcon = ImageLoader.GetIcon("IconQuickStart32"),
 											UseLargeMenuItem = true,
 											MenuItems = {
 												new BarButtonViewModel() { Label = "BarButtonViewModel (Child 1)" },
@@ -724,17 +724,17 @@ public partial class SampleRootControl : UserControl {
 				<actipro:RibbonTabItem Key="SampleTab">
 					<actipro:RibbonGroup Key="SampleGroup">
 
-						<actipro:BarPopupButton Key="PopupMenu" SmallIcon="/Images/Icons/KeyboardShortcut16.png" LargeIcon="/Images/Icons/KeyboardShortcut32.png" ToolBarItemVariantBehavior="All">
+						<actipro:BarPopupButton Key="PopupMenu" SmallIcon="{StaticResource IconKeyboardShortcut16}" LargeIcon="{StaticResource IconKeyboardShortcut32}" ToolBarItemVariantBehavior="All">
 
 							<actipro:BarMenuHeading Label="From KeyGesture" />
-							<actipro:BarMenuItem Key="Cut" SmallIcon="/Images/Icons/Cut16.png" InputGesture="{x:Static TextBox.CutGesture}" />
-							<actipro:BarMenuItem Key="Copy" SmallIcon="/Images/Icons/Copy16.png" InputGesture="{x:Static TextBox.CopyGesture}" />
-							<actipro:BarMenuItem Key="Paste" SmallIcon="/Images/Icons/Paste16.png" InputGesture="{x:Static TextBox.PasteGesture}" />
+							<actipro:BarMenuItem Key="Cut" SmallIcon="{StaticResource IconCut16}" InputGesture="{x:Static TextBox.CutGesture}" />
+							<actipro:BarMenuItem Key="Copy" SmallIcon="{StaticResource IconCopy16}" InputGesture="{x:Static TextBox.CopyGesture}" />
+							<actipro:BarMenuItem Key="Paste" SmallIcon="{StaticResource IconPaste16}" InputGesture="{x:Static TextBox.PasteGesture}" />
 							<actipro:BarMenuSeparator />
 							<actipro:BarMenuHeading Label="Parsed From Text" />
-							<actipro:BarMenuItem Key="Custom" SmallIcon="/Images/Icons/QuickStart16.png" InputGesture="Ctrl+Shift+U" />
+							<actipro:BarMenuItem Key="Custom" SmallIcon="{StaticResource IconQuickStart16}" InputGesture="Ctrl+Shift+U" />
 							<actipro:BarMenuSeparator />
-							<actipro:BarMenuItem Key="PasteLarge" Label="Large Menu Item" UseLargeSize="True" Description="Gestures not shown on large menus" LargeIcon="/Images/Icons/Paste32.png" InputGesture="{x:Static TextBox.PasteGesture}" />
+							<actipro:BarMenuItem Key="PasteLarge" Label="Large Menu Item" UseLargeSize="True" Description="Gestures not shown on large menus" LargeIcon="{StaticResource IconPaste32}" InputGesture="{x:Static TextBox.PasteGesture}" />
 
 						</actipro:BarPopupButton>
 					</actipro:RibbonGroup>
@@ -787,7 +787,7 @@ public partial class SampleRootControl : UserControl {
 				<actipro:RibbonTabItem Key="SampleTab">
 					<actipro:RibbonGroup Key="SampleGroup">
 
-						<actipro:BarPopupButton Key="PopupMenu" SmallIcon="/Images/Icons/VerticalScroll16.png" LargeIcon="/Images/Icons/VerticalScroll32.png" ToolBarItemVariantBehavior="All">
+						<actipro:BarPopupButton Key="PopupMenu" SmallIcon="{StaticResource IconVerticalScroll16}" LargeIcon="{StaticResource IconVerticalScroll32}" ToolBarItemVariantBehavior="All">
 
 							<actipro:BarMenuHeading Label="Group A" />
 							<actipro:BarMenuItem Key="BarMenuItemA0" KeyTipText="A0" Label="BarMenuItem 0" />
@@ -890,10 +890,10 @@ public partial class SampleRootControl : UserControl {
 				<actipro:RibbonTabItem Key="SampleTab">
 					<actipro:RibbonGroup Key="SampleGroup">
 
-						<actipro:BarPopupButton Key="PopupMenu" SmallIcon="/Images/Icons/Paste16.png" LargeIcon="/Images/Icons/Paste32.png" ToolBarItemVariantBehavior="All">
+						<actipro:BarPopupButton Key="PopupMenu" SmallIcon="{StaticResource IconPaste16}" LargeIcon="{StaticResource IconPaste32}" ToolBarItemVariantBehavior="All">
 
-							<actipro:BarMenuItem Key="Cut" SmallIcon="/Images/Icons/Cut16.png" />
-							<actipro:BarMenuItem Key="Copy" SmallIcon="/Images/Icons/Copy16.png" />
+							<actipro:BarMenuItem Key="Cut" SmallIcon="{StaticResource IconCut16}" />
+							<actipro:BarMenuItem Key="Copy" SmallIcon="{StaticResource IconCopy16}" />
 							<actipro:BarMenuGallery Key="PasteOptions"
 								AreSurroundingSeparatorsAllowed="True"
 								IsSelectionSupported="False"
@@ -996,9 +996,9 @@ public class PasteOptionGalleryItem : BarGalleryItemViewModel<PasteSpecialKind> 
 	public static ICollectionView CreateDefaultCollectionView() {
 		// NOTE: An ICollectionView is necessary to support the display of categories
 		return BarGalleryViewModel.CreateCollectionView(new [] {
-			new PasteOptionGalleryItem(PasteSpecialKind.MergeFormatting) { Label = "Merge Formatting", KeyTipText = "M", Image = ImageLoader.GetIcon("PasteGalleryMerge24.png") },
-			new PasteOptionGalleryItem(PasteSpecialKind.TextOnly) { Label = "Keep Text Only", KeyTipText = "T", Image = ImageLoader.GetIcon("PasteGalleryTextOnly24.png") },
-			new PasteOptionGalleryItem(PasteSpecialKind.Picture) { Label = "Picture", KeyTipText = "U", Image = ImageLoader.GetIcon("PasteGalleryPicture24.png") },
+			new PasteOptionGalleryItem(PasteSpecialKind.MergeFormatting) { Label = "Merge Formatting", KeyTipText = "M", Image = ImageLoader.GetIcon("IconPasteGalleryMerge24") },
+			new PasteOptionGalleryItem(PasteSpecialKind.TextOnly) { Label = "Keep Text Only", KeyTipText = "T", Image = ImageLoader.GetIcon("IconPasteGalleryTextOnly24") },
+			new PasteOptionGalleryItem(PasteSpecialKind.Picture) { Label = "Picture", KeyTipText = "U", Image = ImageLoader.GetIcon("IconPasteGalleryPicture24") },
 		}, categorize: true);
 	}
 
@@ -1056,7 +1056,7 @@ public enum PasteSpecialKind {
 				<actipro:RibbonTabItem Key="SampleTab">
 					<actipro:RibbonGroup Key="SampleGroup">
 
-						<actipro:BarPopupButton Key="PopupMenu" SmallIcon="/Images/Icons/QuickStartGreen16.png" LargeIcon="/Images/Icons/QuickStartGreen32.png" ToolBarItemVariantBehavior="All">
+						<actipro:BarPopupButton Key="PopupMenu" SmallIcon="{StaticResource IconQuickStartGreen16}" LargeIcon="{StaticResource IconQuickStartGreen32}" ToolBarItemVariantBehavior="All">
 
 							<actipro:BarMenuItem Key="UseStacks" />
 							<actipro:BarMenuItem Key="SortBy" KeyTipText="B">

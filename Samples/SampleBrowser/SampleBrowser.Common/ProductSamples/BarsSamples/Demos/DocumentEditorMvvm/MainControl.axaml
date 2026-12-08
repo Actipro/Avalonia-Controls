@@ -29,19 +29,19 @@
 					<TextBox x:Name="textBox" AcceptsReturn="True" TextWrapping="Wrap" ClearSelectionOnLostFocus="False">
 						<TextBox.ContextFlyout>
 							<actipro:BarMenuFlyout OverlayDismissEventPassThrough="{OnFormFactor Default=False, Desktop=True}">
-								<actipro:BarMenuItem SmallIcon="/Images/Icons/Undo16.png" Label="Undo" Command="{Binding $parent[TextBox].Undo}"
+								<actipro:BarMenuItem SmallIcon="{StaticResource IconUndo16}" Label="Undo" Command="{Binding $parent[TextBox].Undo}"
 									IsEnabled="{Binding $parent[TextBox].CanUndo}" />
-								<actipro:BarMenuItem SmallIcon="/Images/Icons/Redo16.png" Label="Redo" Command="{Binding $parent[TextBox].Redo}"
+								<actipro:BarMenuItem SmallIcon="{StaticResource IconRedo16}" Label="Redo" Command="{Binding $parent[TextBox].Redo}"
 									IsEnabled="{Binding $parent[TextBox].CanRedo}" />
 								<actipro:BarMenuSeparator />
-								<actipro:BarMenuItem SmallIcon="/Images/Icons/Cut16.png" Label="Cut" Command="{Binding $parent[TextBox].Cut}"
+								<actipro:BarMenuItem SmallIcon="{StaticResource IconCut16}" Label="Cut" Command="{Binding $parent[TextBox].Cut}"
 									IsEnabled="{Binding $parent[TextBox].CanCut}" InputGesture="{x:Static TextBox.CutGesture}" />
-								<actipro:BarMenuItem SmallIcon="/Images/Icons/Copy16.png" Label="Copy" Command="{Binding $parent[TextBox].Copy}"
+								<actipro:BarMenuItem SmallIcon="{StaticResource IconCopy16}" Label="Copy" Command="{Binding $parent[TextBox].Copy}"
 									IsEnabled="{Binding $parent[TextBox].CanCopy}" InputGesture="{x:Static TextBox.CopyGesture}" />
-								<actipro:BarMenuItem SmallIcon="/Images/Icons/Paste16.png" Label="Paste" Command="{Binding $parent[TextBox].Paste}"
+								<actipro:BarMenuItem SmallIcon="{StaticResource IconPaste16}" Label="Paste" Command="{Binding $parent[TextBox].Paste}"
 									IsEnabled="{Binding $parent[TextBox].CanPaste}" InputGesture="{x:Static TextBox.PasteGesture}" />
 								<actipro:BarMenuSeparator />
-								<actipro:BarMenuItem SmallIcon="/Images/Icons/SelectAll16.png" Label="Select All" Command="{Binding $parent[TextBox].SelectAll}" />
+								<actipro:BarMenuItem SmallIcon="{StaticResource IconSelectAll16}" Label="Select All" Command="{Binding $parent[TextBox].SelectAll}" />
 							</actipro:BarMenuFlyout>
 						</TextBox.ContextFlyout>
 					</TextBox>

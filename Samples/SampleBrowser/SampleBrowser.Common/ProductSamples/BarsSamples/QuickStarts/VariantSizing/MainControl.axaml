@@ -40,32 +40,32 @@
 					
 					<actipro:RibbonTabItem x:Name="SimplifiedOverflowTab" Label="Sample Tab">
 						<actipro:RibbonGroup Key="Undo">
-							<actipro:BarButton Key="Undo" SmallIcon="/Images/Icons/Undo16.png" />
-							<actipro:BarButton Key="Redo" SmallIcon="/Images/Icons/Redo16.png" />
+							<actipro:BarButton Key="Undo" SmallIcon="{StaticResource IconUndo16}" />
+							<actipro:BarButton Key="Redo" SmallIcon="{StaticResource IconRedo16}" />
 						</actipro:RibbonGroup>
 						<actipro:RibbonGroup Key="File">
-							<actipro:BarButton Key="New" SmallIcon="/Images/Icons/New16.png" />
-							<actipro:BarButton Key="Open" SmallIcon="/Images/Icons/Open16.png" />
-							<actipro:BarButton Key="Save" SmallIcon="/Images/Icons/Save16.png" />
+							<actipro:BarButton Key="New" SmallIcon="{StaticResource IconNew16}" />
+							<actipro:BarButton Key="Open" SmallIcon="{StaticResource IconOpen16}" />
+							<actipro:BarButton Key="Save" SmallIcon="{StaticResource IconSave16}" />
 						</actipro:RibbonGroup>
 						<actipro:RibbonGroup Key="Clipboard" ChildOverflowTarget="Group">
 							<actipro:RibbonControlGroup>
-								<actipro:BarButton Key="Cut" SmallIcon="/Images/Icons/Cut16.png" />
-								<actipro:BarButton Key="Copy" SmallIcon="/Images/Icons/Copy16.png" />
-								<actipro:BarButton Key="Paste" SmallIcon="/Images/Icons/Paste16.png" />
-								<actipro:BarButton Key="FormatPainter" SmallIcon="/Images/Icons/FormatPainter16.png" />
+								<actipro:BarButton Key="Cut" SmallIcon="{StaticResource IconCut16}" />
+								<actipro:BarButton Key="Copy" SmallIcon="{StaticResource IconCopy16}" />
+								<actipro:BarButton Key="Paste" SmallIcon="{StaticResource IconPaste16}" />
+								<actipro:BarButton Key="FormatPainter" SmallIcon="{StaticResource IconFormatPainter16}" />
 							</actipro:RibbonControlGroup>
 						</actipro:RibbonGroup>
 						<actipro:RibbonGroup Key="Format">
-							<actipro:BarButton Key="Bold" SmallIcon="/Images/Icons/Bold16.png" />
-							<actipro:BarButton Key="Underline" SmallIcon="/Images/Icons/Underline16.png" />
-							<actipro:BarButton Key="Italic" SmallIcon="/Images/Icons/Italic16.png" />
+							<actipro:BarButton Key="Bold" SmallIcon="{StaticResource IconBold16}" />
+							<actipro:BarButton Key="Underline" SmallIcon="{StaticResource IconUnderline16}" />
+							<actipro:BarButton Key="Italic" SmallIcon="{StaticResource IconItalic16}" />
 						</actipro:RibbonGroup>
 						<actipro:RibbonGroup Key="Font">
-							<actipro:BarButton Key="IncreaseFontSize" SmallIcon="/Images/Icons/GrowFont16.png" />
-							<actipro:BarButton Key="DecreaseFontSize" SmallIcon="/Images/Icons/ShrinkFont16.png" />
-							<actipro:BarButton Key="Subscript" SmallIcon="/Images/Icons/Subscript16.png" />
-							<actipro:BarButton Key="Superscript" SmallIcon="/Images/Icons/Superscript16.png" />
+							<actipro:BarButton Key="IncreaseFontSize" SmallIcon="{StaticResource IconGrowFont16}" />
+							<actipro:BarButton Key="DecreaseFontSize" SmallIcon="{StaticResource IconShrinkFont16}" />
+							<actipro:BarButton Key="Subscript" SmallIcon="{StaticResource IconSubscript16}" />
+							<actipro:BarButton Key="Superscript" SmallIcon="{StaticResource IconSuperscript16}" />
 						</actipro:RibbonGroup>
 					</actipro:RibbonTabItem>
 
@@ -152,22 +152,22 @@
 						-->
 						<actipro:RibbonGroup Key="AllowMediumSize">
 							<!-- The following buttons will appear in the Medium size (e.g., with label) if there is space, then shift to Small size before moving to the Overflow menu -->
-							<actipro:BarButton Key="MaxMedium1" Label="(Max Medium)" KeyTipText="M" SmallIcon="/Images/Icons/New16.png" ToolBarItemVariantBehavior="All" />
-							<actipro:BarButton Key="MaxMedium2" Label="(Max Medium)" KeyTipText="M" SmallIcon="/Images/Icons/New16.png" ToolBarItemVariantBehavior="All" />
-							<actipro:BarButton Key="MaxMedium3" Label="(Max Medium)" KeyTipText="M" SmallIcon="/Images/Icons/New16.png" ToolBarItemVariantBehavior="All" />
-							<actipro:BarButton Key="MaxMedium4" Label="(Max Medium)" KeyTipText="M" SmallIcon="/Images/Icons/New16.png" ToolBarItemVariantBehavior="All" />
+							<actipro:BarButton Key="MaxMedium1" Label="(Max Medium)" KeyTipText="M" SmallIcon="{StaticResource IconNew16}" ToolBarItemVariantBehavior="All" />
+							<actipro:BarButton Key="MaxMedium2" Label="(Max Medium)" KeyTipText="M" SmallIcon="{StaticResource IconNew16}" ToolBarItemVariantBehavior="All" />
+							<actipro:BarButton Key="MaxMedium3" Label="(Max Medium)" KeyTipText="M" SmallIcon="{StaticResource IconNew16}" ToolBarItemVariantBehavior="All" />
+							<actipro:BarButton Key="MaxMedium4" Label="(Max Medium)" KeyTipText="M" SmallIcon="{StaticResource IconNew16}" ToolBarItemVariantBehavior="All" />
 						</actipro:RibbonGroup>
 						<actipro:RibbonGroup Label="Always Small Size (Default)">
 							<!-- The following buttons will appear in the Small size (default) before moving to the Overflow menu -->
-							<actipro:BarButton Key="MaxSmall1" Label="(Max Small)" KeyTipText="S" SmallIcon="/Images/Icons/Open16.png"/>
-							<actipro:BarButton Key="MaxSmall2" Label="(Max Small)" KeyTipText="S" SmallIcon="/Images/Icons/Open16.png"/>
-							<actipro:BarButton Key="MaxSmall3" Label="(Max Small)" KeyTipText="S" SmallIcon="/Images/Icons/Open16.png"/>
-							<actipro:BarButton Key="MaxSmall4" Label="(Max Small)" KeyTipText="S" SmallIcon="/Images/Icons/Open16.png"/>
+							<actipro:BarButton Key="MaxSmall1" Label="(Max Small)" KeyTipText="S" SmallIcon="{StaticResource IconOpen16}"/>
+							<actipro:BarButton Key="MaxSmall2" Label="(Max Small)" KeyTipText="S" SmallIcon="{StaticResource IconOpen16}"/>
+							<actipro:BarButton Key="MaxSmall3" Label="(Max Small)" KeyTipText="S" SmallIcon="{StaticResource IconOpen16}"/>
+							<actipro:BarButton Key="MaxSmall4" Label="(Max Small)" KeyTipText="S" SmallIcon="{StaticResource IconOpen16}"/>
 						</actipro:RibbonGroup>
 						<actipro:RibbonGroup Label="Always Collapsed Size">
 							<!-- The following buttons will always appear in the Overflow menu even if there is space in the Ribbon -->
-							<actipro:BarButton Key="AlwaysCollapsed1" Label="(Always Collapsed)" KeyTipText="C" SmallIcon="/Images/Icons/Save16.png" ToolBarItemCollapseBehavior="Always" />
-							<actipro:BarButton Key="AlwaysCollapsed2" Label="(Always Collapsed)" KeyTipText="C" SmallIcon="/Images/Icons/Save16.png" ToolBarItemCollapseBehavior="Always" />
+							<actipro:BarButton Key="AlwaysCollapsed1" Label="(Always Collapsed)" KeyTipText="C" SmallIcon="{StaticResource IconSave16}" ToolBarItemCollapseBehavior="Always" />
+							<actipro:BarButton Key="AlwaysCollapsed2" Label="(Always Collapsed)" KeyTipText="C" SmallIcon="{StaticResource IconSave16}" ToolBarItemCollapseBehavior="Always" />
 						</actipro:RibbonGroup>
 					</actipro:RibbonTabItem>
 
@@ -261,32 +261,32 @@
 						</actipro:VariantCollection>
 					</actipro:RibbonTabItem.ControlVariants>
 					<actipro:RibbonGroup Label="Undo">
-						<actipro:BarButton Key="Undo" SmallIcon="/Images/Icons/Undo16.png" />
-						<actipro:BarButton Key="Redo" SmallIcon="/Images/Icons/Redo16.png" />
+						<actipro:BarButton Key="Undo" SmallIcon="{StaticResource IconUndo16}" />
+						<actipro:BarButton Key="Redo" SmallIcon="{StaticResource IconRedo16}" />
 					</actipro:RibbonGroup>
 					<actipro:RibbonGroup Label="File">
-						<actipro:BarButton Key="New" SmallIcon="/Images/Icons/New16.png" ToolBarItemVariantBehavior="All" />
-						<actipro:BarButton Key="Open" SmallIcon="/Images/Icons/Open16.png" />
-						<actipro:BarButton Key="Save" SmallIcon="/Images/Icons/Save16.png" />
+						<actipro:BarButton Key="New" SmallIcon="{StaticResource IconNew16}" ToolBarItemVariantBehavior="All" />
+						<actipro:BarButton Key="Open" SmallIcon="{StaticResource IconOpen16}" />
+						<actipro:BarButton Key="Save" SmallIcon="{StaticResource IconSave16}" />
 					</actipro:RibbonGroup>
 					<actipro:RibbonGroup Label="Clipboard" ChildOverflowTarget="Group">
 						<actipro:RibbonControlGroup>
-							<actipro:BarButton Key="Cut" SmallIcon="/Images/Icons/Cut16.png" />
-							<actipro:BarButton Key="Copy" SmallIcon="/Images/Icons/Copy16.png" />
-							<actipro:BarButton Key="Paste" SmallIcon="/Images/Icons/Paste16.png" />
-							<actipro:BarButton Key="FormatPainter" SmallIcon="/Images/Icons/FormatPainter16.png" />
+							<actipro:BarButton Key="Cut" SmallIcon="{StaticResource IconCut16}" />
+							<actipro:BarButton Key="Copy" SmallIcon="{StaticResource IconCopy16}" />
+							<actipro:BarButton Key="Paste" SmallIcon="{StaticResource IconPaste16}" />
+							<actipro:BarButton Key="FormatPainter" SmallIcon="{StaticResource IconFormatPainter16}" />
 						</actipro:RibbonControlGroup>
 					</actipro:RibbonGroup>
 					<actipro:RibbonGroup Label="Format">
-						<actipro:BarButton Key="Bold" SmallIcon="/Images/Icons/Bold16.png" />
-						<actipro:BarButton Key="Underline" SmallIcon="/Images/Icons/Underline16.png" />
-						<actipro:BarButton Key="Italic" SmallIcon="/Images/Icons/Italic16.png" />
+						<actipro:BarButton Key="Bold" SmallIcon="{StaticResource IconBold16}" />
+						<actipro:BarButton Key="Underline" SmallIcon="{StaticResource IconUnderline16}" />
+						<actipro:BarButton Key="Italic" SmallIcon="{StaticResource IconItalic16}" />
 					</actipro:RibbonGroup>
 					<actipro:RibbonGroup Label="Font">
-						<actipro:BarButton Key="IncreaseFontSize" SmallIcon="/Images/Icons/GrowFont16.png" />
-						<actipro:BarButton Key="DecreaseFontSize" SmallIcon="/Images/Icons/ShrinkFont16.png" />
-						<actipro:BarButton Key="Subscript" SmallIcon="/Images/Icons/Subscript16.png" />
-						<actipro:BarButton Key="Superscript" SmallIcon="/Images/Icons/Superscript16.png" />
+						<actipro:BarButton Key="IncreaseFontSize" SmallIcon="{StaticResource IconGrowFont16}" />
+						<actipro:BarButton Key="DecreaseFontSize" SmallIcon="{StaticResource IconShrinkFont16}" />
+						<actipro:BarButton Key="Subscript" SmallIcon="{StaticResource IconSubscript16}" />
+						<actipro:BarButton Key="Superscript" SmallIcon="{StaticResource IconSuperscript16}" />
 					</actipro:RibbonGroup>
 				</actipro:RibbonTabItem>
 
@@ -398,45 +398,45 @@
 
 						<actipro:RibbonGroup Key="Large" CanAutoCollapse="False">
 							<actipro:RibbonControlGroup ItemVariantBehavior="AlwaysLarge">
-								<actipro:BarButton Key="One" KeyTipText="L" LargeIcon="/Images/Icons/Save32.png" SmallIcon="/Images/Icons/Save16.png" />
-								<actipro:BarButton Key="Two" KeyTipText="L" LargeIcon="/Images/Icons/Open32.png" SmallIcon="/Images/Icons/Open16.png" />
-								<actipro:BarButton Key="Three" KeyTipText="L" LargeIcon="/Images/Icons/Paste32.png" SmallIcon="/Images/Icons/Paste16.png" />
+								<actipro:BarButton Key="One" KeyTipText="L" LargeIcon="{StaticResource IconSave32}" SmallIcon="{StaticResource IconSave16}" />
+								<actipro:BarButton Key="Two" KeyTipText="L" LargeIcon="{StaticResource IconOpen32}" SmallIcon="{StaticResource IconOpen16}" />
+								<actipro:BarButton Key="Three" KeyTipText="L" LargeIcon="{StaticResource IconPaste32}" SmallIcon="{StaticResource IconPaste16}" />
 							</actipro:RibbonControlGroup>
 						</actipro:RibbonGroup>
 
 						<actipro:RibbonGroup Key="Medium" CanAutoCollapse="False">
 							<actipro:RibbonControlGroup ItemVariantBehavior="AlwaysMedium">
-								<actipro:BarButton Key="One" KeyTipText="M" LargeIcon="/Images/Icons/Save32.png" SmallIcon="/Images/Icons/Save16.png" />
-								<actipro:BarButton Key="Two" KeyTipText="M" LargeIcon="/Images/Icons/Open32.png" SmallIcon="/Images/Icons/Open16.png" />
-								<actipro:BarButton Key="Three" KeyTipText="M" LargeIcon="/Images/Icons/Paste32.png" SmallIcon="/Images/Icons/Paste16.png" />
-								<actipro:BarButton Key="Four" KeyTipText="M" LargeIcon="/Images/Icons/CoverPage32.png" SmallIcon="/Images/Icons/CoverPage16.png" />
-								<actipro:BarButton Key="Five" KeyTipText="M" LargeIcon="/Images/Icons/PageBreak32.png" SmallIcon="/Images/Icons/PageBreak16.png" />
+								<actipro:BarButton Key="One" KeyTipText="M" LargeIcon="{StaticResource IconSave32}" SmallIcon="{StaticResource IconSave16}" />
+								<actipro:BarButton Key="Two" KeyTipText="M" LargeIcon="{StaticResource IconOpen32}" SmallIcon="{StaticResource IconOpen16}" />
+								<actipro:BarButton Key="Three" KeyTipText="M" LargeIcon="{StaticResource IconPaste32}" SmallIcon="{StaticResource IconPaste16}" />
+								<actipro:BarButton Key="Four" KeyTipText="M" LargeIcon="{StaticResource IconCoverPage32}" SmallIcon="{StaticResource IconCoverPage16}" />
+								<actipro:BarButton Key="Five" KeyTipText="M" LargeIcon="{StaticResource IconPageBreak32}" SmallIcon="{StaticResource IconPageBreak16}" />
 							</actipro:RibbonControlGroup>
 						</actipro:RibbonGroup>
 
 						<actipro:RibbonGroup Key="Small" CanAutoCollapse="False">
 							<actipro:RibbonControlGroup ItemVariantBehavior="AlwaysSmall">
-								<actipro:BarButton Key="One" KeyTipText="S" LargeIcon="/Images/Icons/Save32.png" SmallIcon="/Images/Icons/Save16.png" />
-								<actipro:BarButton Key="Two" KeyTipText="S" LargeIcon="/Images/Icons/Open32.png" SmallIcon="/Images/Icons/Open16.png" />
-								<actipro:BarButton Key="Three" KeyTipText="S" LargeIcon="/Images/Icons/Paste32.png" SmallIcon="/Images/Icons/Paste16.png" />
-								<actipro:BarButton Key="Four" KeyTipText="S" LargeIcon="/Images/Icons/CoverPage32.png" SmallIcon="/Images/Icons/CoverPage16.png" />
-								<actipro:BarButton Key="Five" KeyTipText="S" LargeIcon="/Images/Icons/PageBreak32.png" SmallIcon="/Images/Icons/PageBreak16.png" />
+								<actipro:BarButton Key="One" KeyTipText="S" LargeIcon="{StaticResource IconSave32}" SmallIcon="{StaticResource IconSave16}" />
+								<actipro:BarButton Key="Two" KeyTipText="S" LargeIcon="{StaticResource IconOpen32}" SmallIcon="{StaticResource IconOpen16}" />
+								<actipro:BarButton Key="Three" KeyTipText="S" LargeIcon="{StaticResource IconPaste32}" SmallIcon="{StaticResource IconPaste16}" />
+								<actipro:BarButton Key="Four" KeyTipText="S" LargeIcon="{StaticResource IconCoverPage32}" SmallIcon="{StaticResource IconCoverPage16}" />
+								<actipro:BarButton Key="Five" KeyTipText="S" LargeIcon="{StaticResource IconPageBreak32}" SmallIcon="{StaticResource IconPageBreak16}" />
 							</actipro:RibbonControlGroup>
 						</actipro:RibbonGroup>
 
 						<!-- Multiple RibbonControlGroup instances can be used within the same RibbonGroup -->
 						<actipro:RibbonGroup Key="Mixed" CanAutoCollapse="False">
 							<actipro:RibbonControlGroup ItemVariantBehavior="AlwaysLarge">
-								<actipro:BarButton Key="One (Large)" KeyTipText="L" LargeIcon="/Images/Icons/Save32.png" SmallIcon="/Images/Icons/Save16.png" />
+								<actipro:BarButton Key="One (Large)" KeyTipText="L" LargeIcon="{StaticResource IconSave32}" SmallIcon="{StaticResource IconSave16}" />
 							</actipro:RibbonControlGroup>
 							<actipro:RibbonControlGroup ItemVariantBehavior="AlwaysMedium">
-								<actipro:BarButton Key="Two (Medium)" KeyTipText="M" LargeIcon="/Images/Icons/Open32.png" SmallIcon="/Images/Icons/Open16.png" />
-								<actipro:BarButton Key="Three (Medium)" KeyTipText="M" LargeIcon="/Images/Icons/Paste32.png" SmallIcon="/Images/Icons/Paste16.png" />
-								<actipro:BarButton Key="Four (Medium)" KeyTipText="M" LargeIcon="/Images/Icons/CoverPage32.png" SmallIcon="/Images/Icons/CoverPage16.png" />
+								<actipro:BarButton Key="Two (Medium)" KeyTipText="M" LargeIcon="{StaticResource IconOpen32}" SmallIcon="{StaticResource IconOpen16}" />
+								<actipro:BarButton Key="Three (Medium)" KeyTipText="M" LargeIcon="{StaticResource IconPaste32}" SmallIcon="{StaticResource IconPaste16}" />
+								<actipro:BarButton Key="Four (Medium)" KeyTipText="M" LargeIcon="{StaticResource IconCoverPage32}" SmallIcon="{StaticResource IconCoverPage16}" />
 							</actipro:RibbonControlGroup>
 							<actipro:RibbonControlGroup ItemVariantBehavior="AlwaysSmall">
-								<actipro:BarButton Key="Five (Small)" KeyTipText="S" LargeIcon="/Images/Icons/PageBreak32.png" SmallIcon="/Images/Icons/PageBreak16.png" />
-								<actipro:BarButton Key="Size (Small)" KeyTipText="S" LargeIcon="/Images/Icons/Chart32.png" SmallIcon="/Images/Icons/Chart16.png" />
+								<actipro:BarButton Key="Five (Small)" KeyTipText="S" LargeIcon="{StaticResource IconPageBreak32}" SmallIcon="{StaticResource IconPageBreak16}" />
+								<actipro:BarButton Key="Size (Small)" KeyTipText="S" LargeIcon="{StaticResource IconChart32}" SmallIcon="{StaticResource IconChart16}" />
 							</actipro:RibbonControlGroup>
 						</actipro:RibbonGroup>
 
@@ -513,53 +513,53 @@
 
 				<actipro:Ribbon LayoutMode="Classic" CanChangeLayoutMode="False">
 					<actipro:RibbonTabItem x:Name="ClassicVariantTab" Label="Sample Tab">
-						<actipro:RibbonGroup x:Name="ClassicVariantDefaultGroup" Key="All" SmallIcon="/Images/Icons/QuickStart16.png">
+						<actipro:RibbonGroup x:Name="ClassicVariantDefaultGroup" Key="All" SmallIcon="{StaticResource IconQuickStart16}">
 							<actipro:RibbonControlGroup ItemVariantBehavior="All">
-								<actipro:BarButton Key="One" KeyTipText="D" LargeIcon="/Images/Icons/Save32.png" SmallIcon="/Images/Icons/Save16.png" />
-								<actipro:BarButton Key="Two" KeyTipText="D" LargeIcon="/Images/Icons/Open32.png" SmallIcon="/Images/Icons/Open16.png" />
-								<actipro:BarButton Key="Three" KeyTipText="D" LargeIcon="/Images/Icons/Paste32.png" SmallIcon="/Images/Icons/Paste16.png" />
-								<actipro:BarButton Key="Four" KeyTipText="D" LargeIcon="/Images/Icons/CoverPage32.png" SmallIcon="/Images/Icons/CoverPage16.png" />
-								<actipro:BarButton Key="Five" KeyTipText="D" LargeIcon="/Images/Icons/PageBreak32.png" SmallIcon="/Images/Icons/PageBreak16.png" />
+								<actipro:BarButton Key="One" KeyTipText="D" LargeIcon="{StaticResource IconSave32}" SmallIcon="{StaticResource IconSave16}" />
+								<actipro:BarButton Key="Two" KeyTipText="D" LargeIcon="{StaticResource IconOpen32}" SmallIcon="{StaticResource IconOpen16}" />
+								<actipro:BarButton Key="Three" KeyTipText="D" LargeIcon="{StaticResource IconPaste32}" SmallIcon="{StaticResource IconPaste16}" />
+								<actipro:BarButton Key="Four" KeyTipText="D" LargeIcon="{StaticResource IconCoverPage32}" SmallIcon="{StaticResource IconCoverPage16}" />
+								<actipro:BarButton Key="Five" KeyTipText="D" LargeIcon="{StaticResource IconPageBreak32}" SmallIcon="{StaticResource IconPageBreak16}" />
 							</actipro:RibbonControlGroup>
 						</actipro:RibbonGroup>
-						<actipro:RibbonGroup x:Name="ClassicVariantAlwaysLargeGroup" Label="Always Large" SmallIcon="/Images/Icons/QuickStart16.png">
+						<actipro:RibbonGroup x:Name="ClassicVariantAlwaysLargeGroup" Label="Always Large" SmallIcon="{StaticResource IconQuickStart16}">
 							<actipro:RibbonControlGroup ItemVariantBehavior="AlwaysLarge">
-								<actipro:BarButton Key="One" KeyTipText="L" LargeIcon="/Images/Icons/Save32.png" SmallIcon="/Images/Icons/Save16.png" />
+								<actipro:BarButton Key="One" KeyTipText="L" LargeIcon="{StaticResource IconSave32}" SmallIcon="{StaticResource IconSave16}" />
 							</actipro:RibbonControlGroup>
 						</actipro:RibbonGroup>
-						<actipro:RibbonGroup x:Name="ClassicVariantAlwaysMediumGroup" Label="Always Medium" SmallIcon="/Images/Icons/QuickStart16.png">
+						<actipro:RibbonGroup x:Name="ClassicVariantAlwaysMediumGroup" Label="Always Medium" SmallIcon="{StaticResource IconQuickStart16}">
 							<actipro:RibbonControlGroup ItemVariantBehavior="AlwaysMedium">
-								<actipro:BarButton Key="One" KeyTipText="M" LargeIcon="/Images/Icons/Save32.png" SmallIcon="/Images/Icons/Save16.png" />
-								<actipro:BarButton Key="Two" KeyTipText="M" LargeIcon="/Images/Icons/Open32.png" SmallIcon="/Images/Icons/Open16.png" />
-								<actipro:BarButton Key="Three" KeyTipText="M" LargeIcon="/Images/Icons/Paste32.png" SmallIcon="/Images/Icons/Paste16.png" />
+								<actipro:BarButton Key="One" KeyTipText="M" LargeIcon="{StaticResource IconSave32}" SmallIcon="{StaticResource IconSave16}" />
+								<actipro:BarButton Key="Two" KeyTipText="M" LargeIcon="{StaticResource IconOpen32}" SmallIcon="{StaticResource IconOpen16}" />
+								<actipro:BarButton Key="Three" KeyTipText="M" LargeIcon="{StaticResource IconPaste32}" SmallIcon="{StaticResource IconPaste16}" />
 							</actipro:RibbonControlGroup>
 						</actipro:RibbonGroup>
-						<actipro:RibbonGroup x:Name="ClassicVariantAlwaysSmallGroup" Label="Always Small" SmallIcon="/Images/Icons/QuickStart16.png">
+						<actipro:RibbonGroup x:Name="ClassicVariantAlwaysSmallGroup" Label="Always Small" SmallIcon="{StaticResource IconQuickStart16}">
 							<actipro:RibbonControlGroup ItemVariantBehavior="AlwaysSmall">
-								<actipro:BarButton Key="One" KeyTipText="S" LargeIcon="/Images/Icons/Save32.png" SmallIcon="/Images/Icons/Save16.png" />
-								<actipro:BarButton Key="Two" KeyTipText="S" LargeIcon="/Images/Icons/Open32.png" SmallIcon="/Images/Icons/Open16.png" />
-								<actipro:BarButton Key="Three" KeyTipText="S" LargeIcon="/Images/Icons/Paste32.png" SmallIcon="/Images/Icons/Paste16.png" />
+								<actipro:BarButton Key="One" KeyTipText="S" LargeIcon="{StaticResource IconSave32}" SmallIcon="{StaticResource IconSave16}" />
+								<actipro:BarButton Key="Two" KeyTipText="S" LargeIcon="{StaticResource IconOpen32}" SmallIcon="{StaticResource IconOpen16}" />
+								<actipro:BarButton Key="Three" KeyTipText="S" LargeIcon="{StaticResource IconPaste32}" SmallIcon="{StaticResource IconPaste16}" />
 							</actipro:RibbonControlGroup>
 						</actipro:RibbonGroup>
-						<actipro:RibbonGroup x:Name="ClassicVariantNeverLargeGroup" Label="Never Large" SmallIcon="/Images/Icons/QuickStart16.png">
+						<actipro:RibbonGroup x:Name="ClassicVariantNeverLargeGroup" Label="Never Large" SmallIcon="{StaticResource IconQuickStart16}">
 							<actipro:RibbonControlGroup ItemVariantBehavior="NeverLarge">
-								<actipro:BarButton Key="One" KeyTipText="G" LargeIcon="/Images/Icons/Save32.png" SmallIcon="/Images/Icons/Save16.png" />
-								<actipro:BarButton Key="Two" KeyTipText="G" LargeIcon="/Images/Icons/Open32.png" SmallIcon="/Images/Icons/Open16.png" />
-								<actipro:BarButton Key="Three" KeyTipText="G" LargeIcon="/Images/Icons/Paste32.png" SmallIcon="/Images/Icons/Paste16.png" />
+								<actipro:BarButton Key="One" KeyTipText="G" LargeIcon="{StaticResource IconSave32}" SmallIcon="{StaticResource IconSave16}" />
+								<actipro:BarButton Key="Two" KeyTipText="G" LargeIcon="{StaticResource IconOpen32}" SmallIcon="{StaticResource IconOpen16}" />
+								<actipro:BarButton Key="Three" KeyTipText="G" LargeIcon="{StaticResource IconPaste32}" SmallIcon="{StaticResource IconPaste16}" />
 							</actipro:RibbonControlGroup>
 						</actipro:RibbonGroup>
-						<actipro:RibbonGroup x:Name="ClassicVariantNeverMediumGroup" Label="Never Medium" SmallIcon="/Images/Icons/QuickStart16.png">
+						<actipro:RibbonGroup x:Name="ClassicVariantNeverMediumGroup" Label="Never Medium" SmallIcon="{StaticResource IconQuickStart16}">
 							<actipro:RibbonControlGroup ItemVariantBehavior="NeverMedium">
-								<actipro:BarButton Key="One" KeyTipText="U" LargeIcon="/Images/Icons/Save32.png" SmallIcon="/Images/Icons/Save16.png" />
-								<actipro:BarButton Key="Two" KeyTipText="U" LargeIcon="/Images/Icons/Open32.png" SmallIcon="/Images/Icons/Open16.png" />
-								<actipro:BarButton Key="Three" KeyTipText="U" LargeIcon="/Images/Icons/Paste32.png" SmallIcon="/Images/Icons/Paste16.png" />
+								<actipro:BarButton Key="One" KeyTipText="U" LargeIcon="{StaticResource IconSave32}" SmallIcon="{StaticResource IconSave16}" />
+								<actipro:BarButton Key="Two" KeyTipText="U" LargeIcon="{StaticResource IconOpen32}" SmallIcon="{StaticResource IconOpen16}" />
+								<actipro:BarButton Key="Three" KeyTipText="U" LargeIcon="{StaticResource IconPaste32}" SmallIcon="{StaticResource IconPaste16}" />
 							</actipro:RibbonControlGroup>
 						</actipro:RibbonGroup>
-						<actipro:RibbonGroup x:Name="ClassicVariantNeverSmallGroup" Label="Never Small" SmallIcon="/Images/Icons/QuickStart16.png">
+						<actipro:RibbonGroup x:Name="ClassicVariantNeverSmallGroup" Label="Never Small" SmallIcon="{StaticResource IconQuickStart16}">
 							<actipro:RibbonControlGroup ItemVariantBehavior="NeverSmall">
-								<actipro:BarButton Key="One" KeyTipText="A" LargeIcon="/Images/Icons/Save32.png" SmallIcon="/Images/Icons/Save16.png" />
-								<actipro:BarButton Key="Two" KeyTipText="A" LargeIcon="/Images/Icons/Open32.png" SmallIcon="/Images/Icons/Open16.png" />
-								<actipro:BarButton Key="Three" KeyTipText="A" LargeIcon="/Images/Icons/Paste32.png" SmallIcon="/Images/Icons/Paste16.png" />
+								<actipro:BarButton Key="One" KeyTipText="A" LargeIcon="{StaticResource IconSave32}" SmallIcon="{StaticResource IconSave16}" />
+								<actipro:BarButton Key="Two" KeyTipText="A" LargeIcon="{StaticResource IconOpen32}" SmallIcon="{StaticResource IconOpen16}" />
+								<actipro:BarButton Key="Three" KeyTipText="A" LargeIcon="{StaticResource IconPaste32}" SmallIcon="{StaticResource IconPaste16}" />
 							</actipro:RibbonControlGroup>
 						</actipro:RibbonGroup>
 					</actipro:RibbonTabItem>
@@ -664,39 +664,39 @@
 
 				<actipro:Ribbon LayoutMode="Classic" CanChangeLayoutMode="False">
 					<actipro:RibbonTabItem x:Name="ClassicMultiRowTab" Label="Sample Tab">
-						<actipro:RibbonGroup Key="Default" SmallIcon="/Images/Icons/QuickStart16.png" CanAutoCollapse="False">
+						<actipro:RibbonGroup Key="Default" SmallIcon="{StaticResource IconQuickStart16}" CanAutoCollapse="False">
 							<actipro:RibbonMultiRowControlGroup>
 								<actipro:RibbonControlGroup SeparatorMode="{Binding #separatorModeComboBox.SelectedItem}">
-									<actipro:BarButton Key="Undo" SmallIcon="/Images/Icons/Undo16.png" />
-									<actipro:BarButton Key="Redo" SmallIcon="/Images/Icons/Redo16.png" />
+									<actipro:BarButton Key="Undo" SmallIcon="{StaticResource IconUndo16}" />
+									<actipro:BarButton Key="Redo" SmallIcon="{StaticResource IconRedo16}" />
 								</actipro:RibbonControlGroup>
 								<actipro:RibbonControlGroup SeparatorMode="{Binding #separatorModeComboBox.SelectedItem}">
-									<actipro:BarButton Key="New" SmallIcon="/Images/Icons/New16.png" />
-									<actipro:BarButton Key="Open" SmallIcon="/Images/Icons/Open16.png" />
+									<actipro:BarButton Key="New" SmallIcon="{StaticResource IconNew16}" />
+									<actipro:BarButton Key="Open" SmallIcon="{StaticResource IconOpen16}" />
 								</actipro:RibbonControlGroup>
 								<actipro:RibbonControlGroup SeparatorMode="{Binding #separatorModeComboBox.SelectedItem}">
-									<actipro:BarButton Key="Cut" SmallIcon="/Images/Icons/Cut16.png" />
-									<actipro:BarButton Key="Copy" SmallIcon="/Images/Icons/Copy16.png" />
-									<actipro:BarButton Key="Paste" SmallIcon="/Images/Icons/Paste16.png" />
-									<actipro:BarButton Key="Format Painter" SmallIcon="/Images/Icons/FormatPainter16.png" />
+									<actipro:BarButton Key="Cut" SmallIcon="{StaticResource IconCut16}" />
+									<actipro:BarButton Key="Copy" SmallIcon="{StaticResource IconCopy16}" />
+									<actipro:BarButton Key="Paste" SmallIcon="{StaticResource IconPaste16}" />
+									<actipro:BarButton Key="Format Painter" SmallIcon="{StaticResource IconFormatPainter16}" />
 								</actipro:RibbonControlGroup>
 								<actipro:RibbonControlGroup SeparatorMode="{Binding #separatorModeComboBox.SelectedItem}">
-									<actipro:BarButton Key="Bold" SmallIcon="/Images/Icons/Bold16.png" />
-									<actipro:BarButton Key="Underline" SmallIcon="/Images/Icons/Underline16.png" />
-									<actipro:BarButton Key="Italic" SmallIcon="/Images/Icons/Italic16.png" />
+									<actipro:BarButton Key="Bold" SmallIcon="{StaticResource IconBold16}" />
+									<actipro:BarButton Key="Underline" SmallIcon="{StaticResource IconUnderline16}" />
+									<actipro:BarButton Key="Italic" SmallIcon="{StaticResource IconItalic16}" />
 								</actipro:RibbonControlGroup>
 								<actipro:RibbonControlGroup SeparatorMode="{Binding #separatorModeComboBox.SelectedItem}">
-									<actipro:BarButton Key="Save" SmallIcon="/Images/Icons/Save16.png" />
+									<actipro:BarButton Key="Save" SmallIcon="{StaticResource IconSave16}" />
 								</actipro:RibbonControlGroup>
 							</actipro:RibbonMultiRowControlGroup>
 						</actipro:RibbonGroup>
 
 						<actipro:RibbonGroup Key="Filler Buttons to Take Up Space" VariantSize="Large" CanAutoCollapse="False">
-							<actipro:BarButton Label="Filler Button" IsEnabled="False" SmallIcon="/Images/Icons/QuickStart32.png" />
-							<actipro:BarButton Label="Filler Button" IsEnabled="False" SmallIcon="/Images/Icons/QuickStart32.png" />
-							<actipro:BarButton Label="Filler Button" IsEnabled="False" SmallIcon="/Images/Icons/QuickStart32.png" />
-							<actipro:BarButton Label="Filler Button" IsEnabled="False" SmallIcon="/Images/Icons/QuickStart32.png" />
-							<actipro:BarButton Label="Filler Button" IsEnabled="False" SmallIcon="/Images/Icons/QuickStart32.png" />
+							<actipro:BarButton Label="Filler Button" IsEnabled="False" SmallIcon="{StaticResource IconQuickStart32}" />
+							<actipro:BarButton Label="Filler Button" IsEnabled="False" SmallIcon="{StaticResource IconQuickStart32}" />
+							<actipro:BarButton Label="Filler Button" IsEnabled="False" SmallIcon="{StaticResource IconQuickStart32}" />
+							<actipro:BarButton Label="Filler Button" IsEnabled="False" SmallIcon="{StaticResource IconQuickStart32}" />
+							<actipro:BarButton Label="Filler Button" IsEnabled="False" SmallIcon="{StaticResource IconQuickStart32}" />
 						</actipro:RibbonGroup>
 					</actipro:RibbonTabItem>
 				</actipro:Ribbon>
@@ -790,32 +790,32 @@
 								<actipro:SizeVariant TargetKey="GroupC" Size="Collapsed" />
 							</actipro:VariantCollection>
 						</actipro:RibbonTabItem.GroupVariants>
-						<actipro:RibbonGroup Key="GroupA1" Label="Group A1" CollapsedButtonKeyTipText="ZA1" SmallIcon="/Images/Icons/QuickStart16.png">
+						<actipro:RibbonGroup Key="GroupA1" Label="Group A1" CollapsedButtonKeyTipText="ZA1" SmallIcon="{StaticResource IconQuickStart16}">
 							<actipro:RibbonControlGroup>
-								<actipro:BarButton Key="One" LargeIcon="/Images/Icons/Save32.png" SmallIcon="/Images/Icons/Save16.png" />
-								<actipro:BarButton Key="Two" LargeIcon="/Images/Icons/Open32.png" SmallIcon="/Images/Icons/Open16.png" />
-								<actipro:BarButton Key="Three" LargeIcon="/Images/Icons/Paste32.png" SmallIcon="/Images/Icons/Paste16.png" />
-								<actipro:BarButton Key="Four" LargeIcon="/Images/Icons/CoverPage32.png" SmallIcon="/Images/Icons/CoverPage16.png" />
-								<actipro:BarButton Key="Five" LargeIcon="/Images/Icons/PageBreak32.png" SmallIcon="/Images/Icons/PageBreak16.png" />
+								<actipro:BarButton Key="One" LargeIcon="{StaticResource IconSave32}" SmallIcon="{StaticResource IconSave16}" />
+								<actipro:BarButton Key="Two" LargeIcon="{StaticResource IconOpen32}" SmallIcon="{StaticResource IconOpen16}" />
+								<actipro:BarButton Key="Three" LargeIcon="{StaticResource IconPaste32}" SmallIcon="{StaticResource IconPaste16}" />
+								<actipro:BarButton Key="Four" LargeIcon="{StaticResource IconCoverPage32}" SmallIcon="{StaticResource IconCoverPage16}" />
+								<actipro:BarButton Key="Five" LargeIcon="{StaticResource IconPageBreak32}" SmallIcon="{StaticResource IconPageBreak16}" />
 							</actipro:RibbonControlGroup>
 						</actipro:RibbonGroup>
-						<actipro:RibbonGroup Key="GroupA2" Label="Group A2" CollapsedButtonKeyTipText="ZA2" SmallIcon="/Images/Icons/QuickStart16.png">
+						<actipro:RibbonGroup Key="GroupA2" Label="Group A2" CollapsedButtonKeyTipText="ZA2" SmallIcon="{StaticResource IconQuickStart16}">
 							<actipro:RibbonControlGroup>
-								<actipro:BarButton Key="One" LargeIcon="/Images/Icons/Save32.png" SmallIcon="/Images/Icons/Save16.png" />
-								<actipro:BarButton Key="Two" LargeIcon="/Images/Icons/Open32.png" SmallIcon="/Images/Icons/Open16.png" />
-								<actipro:BarButton Key="Three" LargeIcon="/Images/Icons/Paste32.png" SmallIcon="/Images/Icons/Paste16.png" />
-								<actipro:BarButton Key="Four" LargeIcon="/Images/Icons/CoverPage32.png" SmallIcon="/Images/Icons/CoverPage16.png" />
-								<actipro:BarButton Key="Five" LargeIcon="/Images/Icons/PageBreak32.png" SmallIcon="/Images/Icons/PageBreak16.png" />
+								<actipro:BarButton Key="One" LargeIcon="{StaticResource IconSave32}" SmallIcon="{StaticResource IconSave16}" />
+								<actipro:BarButton Key="Two" LargeIcon="{StaticResource IconOpen32}" SmallIcon="{StaticResource IconOpen16}" />
+								<actipro:BarButton Key="Three" LargeIcon="{StaticResource IconPaste32}" SmallIcon="{StaticResource IconPaste16}" />
+								<actipro:BarButton Key="Four" LargeIcon="{StaticResource IconCoverPage32}" SmallIcon="{StaticResource IconCoverPage16}" />
+								<actipro:BarButton Key="Five" LargeIcon="{StaticResource IconPageBreak32}" SmallIcon="{StaticResource IconPageBreak16}" />
 							</actipro:RibbonControlGroup>
 						</actipro:RibbonGroup>
-						<actipro:RibbonGroup Key="GroupB" Label="Group B" CollapsedButtonKeyTipText="ZB" SmallIcon="/Images/Icons/QuickStart16.png">
+						<actipro:RibbonGroup Key="GroupB" Label="Group B" CollapsedButtonKeyTipText="ZB" SmallIcon="{StaticResource IconQuickStart16}">
 							<actipro:RibbonControlGroup>
-								<actipro:BarButton Key="One" LargeIcon="/Images/Icons/Save32.png" SmallIcon="/Images/Icons/Save16.png" />
-								<actipro:BarButton Key="Two" LargeIcon="/Images/Icons/Open32.png" SmallIcon="/Images/Icons/Open16.png" />
-								<actipro:BarButton Key="Three" LargeIcon="/Images/Icons/Paste32.png" SmallIcon="/Images/Icons/Paste16.png" />
+								<actipro:BarButton Key="One" LargeIcon="{StaticResource IconSave32}" SmallIcon="{StaticResource IconSave16}" />
+								<actipro:BarButton Key="Two" LargeIcon="{StaticResource IconOpen32}" SmallIcon="{StaticResource IconOpen16}" />
+								<actipro:BarButton Key="Three" LargeIcon="{StaticResource IconPaste32}" SmallIcon="{StaticResource IconPaste16}" />
 							</actipro:RibbonControlGroup>
 						</actipro:RibbonGroup>
-						<actipro:RibbonGroup Key="GroupC" Label="Group C (Multi-Row)" CollapsedButtonKeyTipText="ZC" SmallIcon="/Images/Icons/QuickStart16.png">
+						<actipro:RibbonGroup Key="GroupC" Label="Group C (Multi-Row)" CollapsedButtonKeyTipText="ZC" SmallIcon="{StaticResource IconQuickStart16}">
 							<actipro:RibbonMultiRowControlGroup>
 								<actipro:RibbonMultiRowControlGroup.ThreeRowItemSortOrder>
 									<generic:List x:TypeArguments="x:Int32">
@@ -834,26 +834,26 @@
 								Clipboard commands (index 2) is moved to the end when in three-row mode.
 								-->
 								<actipro:RibbonControlGroup>
-									<actipro:BarButton Key="Undo" SmallIcon="/Images/Icons/Undo16.png" />
-									<actipro:BarButton Key="Redo" SmallIcon="/Images/Icons/Redo16.png" />
+									<actipro:BarButton Key="Undo" SmallIcon="{StaticResource IconUndo16}" />
+									<actipro:BarButton Key="Redo" SmallIcon="{StaticResource IconRedo16}" />
 								</actipro:RibbonControlGroup>
 								<actipro:RibbonControlGroup>
-									<actipro:BarButton Key="New" SmallIcon="/Images/Icons/New16.png" />
-									<actipro:BarButton Key="Open" SmallIcon="/Images/Icons/Open16.png" />
+									<actipro:BarButton Key="New" SmallIcon="{StaticResource IconNew16}" />
+									<actipro:BarButton Key="Open" SmallIcon="{StaticResource IconOpen16}" />
 								</actipro:RibbonControlGroup>
 								<actipro:RibbonControlGroup>
-									<actipro:BarButton Key="Cut" SmallIcon="/Images/Icons/Cut16.png" />
-									<actipro:BarButton Key="Copy" SmallIcon="/Images/Icons/Copy16.png" />
-									<actipro:BarButton Key="Paste" SmallIcon="/Images/Icons/Paste16.png" />
-									<actipro:BarButton Key="FormatPainter" SmallIcon="/Images/Icons/FormatPainter16.png" />
+									<actipro:BarButton Key="Cut" SmallIcon="{StaticResource IconCut16}" />
+									<actipro:BarButton Key="Copy" SmallIcon="{StaticResource IconCopy16}" />
+									<actipro:BarButton Key="Paste" SmallIcon="{StaticResource IconPaste16}" />
+									<actipro:BarButton Key="FormatPainter" SmallIcon="{StaticResource IconFormatPainter16}" />
 								</actipro:RibbonControlGroup>
 								<actipro:RibbonControlGroup>
-									<actipro:BarButton Key="Bold" SmallIcon="/Images/Icons/Bold16.png" />
-									<actipro:BarButton Key="Underline" SmallIcon="/Images/Icons/Underline16.png" />
-									<actipro:BarButton Key="Italic" SmallIcon="/Images/Icons/Italic16.png" />
+									<actipro:BarButton Key="Bold" SmallIcon="{StaticResource IconBold16}" />
+									<actipro:BarButton Key="Underline" SmallIcon="{StaticResource IconUnderline16}" />
+									<actipro:BarButton Key="Italic" SmallIcon="{StaticResource IconItalic16}" />
 								</actipro:RibbonControlGroup>
 								<actipro:RibbonControlGroup>
-									<actipro:BarButton Key="Save" SmallIcon="/Images/Icons/Save16.png" />
+									<actipro:BarButton Key="Save" SmallIcon="{StaticResource IconSave16}" />
 								</actipro:RibbonControlGroup>
 							</actipro:RibbonMultiRowControlGroup>
 						</actipro:RibbonGroup>

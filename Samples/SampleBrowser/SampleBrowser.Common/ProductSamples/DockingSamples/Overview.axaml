@@ -47,19 +47,19 @@
 								</actipro:TabbedMdiHost.EmptyContentTemplate>
 
 								<actipro:TabbedMdiContainer>
-									<actipro:DocumentWindow Title="Pinned.txt" Icon="/Images/Icons/TextDocument16.png" CanClose="False" TabbedMdiLayoutKind="Pinned" >
+									<actipro:DocumentWindow Title="Pinned.txt" Icon="{StaticResource IconTextDocument16}" CanClose="False" TabbedMdiLayoutKind="Pinned" >
 										<TextBox IsReadOnly="True" TextWrapping="Wrap" BorderThickness="0"
 											Text="This document was originally pinned." />
 									</actipro:DocumentWindow>
-									<actipro:DocumentWindow Title="Document1.txt" Icon="/Images/Icons/TextDocument16.png" CanClose="False">
+									<actipro:DocumentWindow Title="Document1.txt" Icon="{StaticResource IconTextDocument16}" CanClose="False">
 										<TextBox IsReadOnly="True" TextWrapping="Wrap" BorderThickness="0"
 											Text="This is a normal document." />
 									</actipro:DocumentWindow>
-									<actipro:DocumentWindow Title="Document2.txt" Icon="/Images/Icons/TextDocument16.png" CanClose="False">
+									<actipro:DocumentWindow Title="Document2.txt" Icon="{StaticResource IconTextDocument16}" CanClose="False">
 										<TextBox IsReadOnly="True" TextWrapping="Wrap" BorderThickness="0"
 											Text="This is a normal document." />
 									</actipro:DocumentWindow>
-									<actipro:DocumentWindow Title="Preview.txt" Icon="/Images/Icons/TextDocument16.png" CanClose="False" TabbedMdiLayoutKind="Preview" >
+									<actipro:DocumentWindow Title="Preview.txt" Icon="{StaticResource IconTextDocument16}" CanClose="False" TabbedMdiLayoutKind="Preview" >
 										<TextBox IsReadOnly="True" TextWrapping="Wrap" BorderThickness="0"
 											Text="This document was originally in a preview state." />
 									</actipro:DocumentWindow>

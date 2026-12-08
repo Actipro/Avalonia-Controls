@@ -98,7 +98,7 @@ public partial class MainControl : UserControl {
 	}
 
 	private void UpdateBasicFooterSampleImage()
-		=> BasicFooterSampleImage = ShowBasicFooterSampleImage ? ImageLoader.GetIcon("Help16.png") : null;
+		=> BasicFooterSampleImage = ShowBasicFooterSampleImage ? ImageLoader.GetIcon("IconHelp16") : null;
 
 	// --------------------------------------------------------------------------------------------------
 	// PUBLIC PROCEDURES
@@ -270,7 +270,7 @@ public partial class MainControl : UserControl {
 		// SAMPLE: Use any content for buttons
 		//
 
-		var imageSource = ImageLoader.GetIcon("Save16.png");
+		var imageSource = ImageLoader.GetIcon("IconSave16");
 
 		// NOTE: This sample utilizes an extension method on UserPromptButtonBuilder to
 		//   easily define an icon for use with a button.  Extension methods are a great
@@ -370,7 +370,7 @@ public partial class MainControl : UserControl {
 					new GradientStop(UIColor.Parse("#066f5c"), 1),
 				}
 			})
-			.WithStatusIcon(ImageLoader.GetIcon("Save32.png"))
+			.WithStatusIcon(ImageLoader.GetIcon("IconSave32"))
 			.WithStandardButtons(MessageBoxButtons.Cancel)
 			.WithContent(new StackPanel() {
 				Children = {

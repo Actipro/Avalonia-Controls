@@ -99,7 +99,7 @@ public partial class MainControl : UserControl {
 			dockSite,
 			serializationId: $"DocumentWindow{++_windowIndex}",
 			title,
-			ImageLoader.GetIcon("TextDocument16.png"),
+			ImageLoader.GetIcon("IconTextDocument16"),
 			content: new TextBox() { ... }
 		);
 	}
@@ -114,7 +114,7 @@ public partial class MainControl : UserControl {
 			dockSite,
 			serializationId: $"ToolWindow{++_windowIndex}",
 			title,
-			ImageLoader.GetIcon("Properties16.png"),
+			ImageLoader.GetIcon("IconProperties16"),
 			content: new TextBox() { ... }
 		);
 	}

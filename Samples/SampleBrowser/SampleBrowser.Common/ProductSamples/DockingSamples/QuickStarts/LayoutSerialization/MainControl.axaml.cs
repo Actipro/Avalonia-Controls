@@ -97,7 +97,7 @@ public partial class MainControl : UserControl {
 
 		toolWindow.Name = ProgrammaticToolWindow1Name;
 		toolWindow.Title = "Programmatic ToolWindow 1";
-		toolWindow.Icon = ImageLoader.GetIcon("Properties16.png");
+		toolWindow.Icon = ImageLoader.GetIcon("IconProperties16");
 		toolWindow.Content = textBox;
 	}
 

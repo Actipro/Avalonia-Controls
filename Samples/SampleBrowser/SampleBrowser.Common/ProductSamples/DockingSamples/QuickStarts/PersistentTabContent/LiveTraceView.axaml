@@ -1,0 +1,26 @@
+<UserControl
+	xmlns="https://github.com/avaloniaui"
+	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+	xmlns:actipro="http://schemas.actiprosoftware.com/avaloniaui"
+	x:Class="ActiproSoftware.ProductSamples.DockingSamples.QuickStarts.PersistentTabContent.LiveTraceView"
+	>
+
+	<Grid Margin="16" RowDefinitions="Auto,*" RowSpacing="10">
+		<StackPanel Spacing="4">
+			<TextBlock Text="Batch 12 upload events" FontSize="16" FontWeight="SemiBold" />
+			<TextBlock x:Name="captureStartedAt" FontSize="12"
+				Foreground="{actipro:ThemeResource DefaultForegroundBrushSecondary}" />
+		</StackPanel>
+
+		<ScrollViewer Grid.Row="1">
+			<ItemsControl x:Name="traceEvents">
+				<ItemsControl.ItemTemplate>
+					<DataTemplate x:DataType="x:String">
+						<TextBlock Text="{Binding}" Margin="0,0,0,4" TextWrapping="Wrap" />
+					</DataTemplate>
+				</ItemsControl.ItemTemplate>
+			</ItemsControl>
+		</ScrollViewer>
+	</Grid>
+
+</UserControl>

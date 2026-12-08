@@ -5,7 +5,7 @@
 	xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
 	xmlns:actipro="http://schemas.actiprosoftware.com/avaloniaui"
 	Title="Programmatic ToolWindow 2"
-	Icon="/Images/Icons/Properties16.png"
+	Icon="{StaticResource IconProperties16}"
 	>
 
 	<TextBox BorderThickness="0" TextWrapping="Wrap" IsReadOnly="True">
